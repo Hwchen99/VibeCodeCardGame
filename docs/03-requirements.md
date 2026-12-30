@@ -1,6 +1,6 @@
 # Software requirements specification
 ID SRS-001 | Revision 0.4 | Draft | 2026-12-30
-C = owner-confirmed direction; P = proposed engineering constraint. All unimplemented. Verification IDs reference test plan. TBD details are not final requirements.
+C = owner-confirmed direction; P = proposed engineering constraint. Baseline requirements; prototype evidence is separate from production acceptance. Verification IDs reference test plan. TBD details are not final requirements.
 
 | ID | Status | Requirement | Test |
 |---|---|---|---|
@@ -21,13 +21,13 @@ C = owner-confirmed direction; P = proposed engineering constraint. All unimplem
 | FR-015 | C | Unlimited ordinary rounds; bosses may limit/escalate/counter healing. | T10 |
 | FR-016 | C | Restore HP and restock at home after raid victory. | T11 |
 | FR-017 | C | Eight Antes, linear raids, optional skips, no farming. | T11 |
-| FR-018 | C | Gold, thematic crates and direct listings, no paid rerolls, resale profits allowed. | T12 |
-| FR-019 | C | Interest on savings; rate/cap TBD. | T12 |
+| FR-018 | C | Digital dollars, thematic crates and direct listings, no paid rerolls, resale profits allowed. | T12 |
+| FR-019 | C | Interest unlocked by equipment or upgrades; item-specific rates/caps TBD. | T12 |
 | FR-020 | C | Selectable card upgrade paths and randomized upgrade rewards. | T12 |
 | FR-021 | C | Casual unlimited current-level retry; Classic resume, terminal death. | T13 |
 | FR-022 | C | Achievements/content unlocks, endless continuation and dedicated mode. | T14 |
 | FR-023 | C | No ordinary outgoing multiplier cap; boss overrides allowed. | T15 |
-| FR-024 | C | Refill hand to maximum each round; no opening redraw; allow free card sorting. | T02 |
+| FR-024 | C | Refill hand to maximum each round; no opening redraw; automatic card sorting by element then rank (Q257/Q260); manual ordered selection. | T02 |
 | FR-025 | C | Continue queued attacks against surviving enemies or subsequent waves; carry all player resources, effects and counters across waves. | T03, T10 |
 | FR-026 | C | Primary weapon provides passives and emergency fallback; no ordinary activated weapon abilities. | T09 |
 | FR-027 | C | Permit temporary home storage overflow, condition-based gear transformation and disclosed cursed unequip restrictions. | T07, T08 |
@@ -40,7 +40,7 @@ C = owner-confirmed direction; P = proposed engineering constraint. All unimplem
 | FR-034 | C | Retarget leftmost surviving enemy on target death; fixed fallback without multipliers/crit; allow abandonment. | T03, T09 |
 | FR-035 | C | Keep excess equipped gear active after in-raid capacity loss until home; reserve swaps home only except explicit effects. | T07, T08 |
 | FR-036 | C | Detailed or instant presentation of identical ordered internal resolution. | T16 |
-| FR-037 | C | Show recognized combo names without predicted damage; show small square gear counters. | T03, T16 |
+| FR-037 | C | Show recognized combo names without predicted damage; show numeric stacks, squares for countdowns up to five, bars above five (Q168). | T03, T16 |
 | FR-038 | C | No default rank wrap or negative ranks; immediate freeze preserves several playable player cards. | T03, T06 |
 | FR-039 | C | Reaction kill consumes current card and cancels its direct damage; next queued card retargets. | T05 |
 | FR-040 | C | Passing permits retention/refill; fallback once per round after exhaustion; abandonment resets Casual checkpoint or ends Classic with no rewards. | T02, T09, T13 |
@@ -55,3 +55,10 @@ C = owner-confirmed direction; P = proposed engineering constraint. All unimplem
 | NFR-008 | P | No required account, payment or remote commerce. | T16 |
 
 No verification claim until evidence exists. Product changes require owner approval and updates to GDD, requirements and tests. See decision register for blockers.
+
+## Scope reconciliation notice
+This controlled requirements baseline predates Q131–279. The later decisions are indexed in docs/07-decisions.md and their authoritative rules are in docs/14–20. FR-018/019/024/037 updated for direct conflicts; full new requirement IDs and acceptance tests must be allocated before corresponding implementation increments. No full production conformance claim.
+
+Q261–262 confirm minimum one card and no maximum deck size. Q263–269 acquisition, deck UI and upgrades require detailed traceability before implementation.
+
+Q270–279 card upgrade levels, per-instance changes, selection, visual treatment, resale and discovery require detailed traceability before their implementation increment.

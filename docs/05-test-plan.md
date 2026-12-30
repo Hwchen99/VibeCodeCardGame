@@ -1,7 +1,7 @@
 # Verification and validation plan
-ID VVP-001 | Revision 0.4 | Planned | 2026-12-30
+ID VVP-001 | Revision 0.5 | Planned | 2026-12-30
 
-Unit, property/invariant, integration, seeded balance simulations, browser/native smoke and manual playtests. Record build SHA, content version, platform, seed, commands, expected/actual, pass/fail and defects. No tests executed; no implementation exists.
+Unit, property/invariant, integration, seeded balance simulations, browser/native smoke and manual playtests. Record build SHA, content version, platform, seed, commands, expected/actual, pass/fail and defects. This plan describes planned production/demo tests. Existing feasibility tests are separate; no new Combat Alpha tests have been executed.
 
 | ID | Scenario and acceptance |
 |---|---|
@@ -40,3 +40,16 @@ Unit, property/invariant, integration, seeded balance simulations, browser/nativ
 
 ## Gates
 Prototype: T01–T06, T09, T17 against approved contract. Vertical slice: T07–T13, T18. Release: all applicable tests, platform matrix, accessibility review, balance tests and owner acceptance. Critical data-loss, hangs and progression blockers prevent release. Exact metrics TBD.
+
+## Combat Alpha automated suite (Q281)
+Proposed dependency-light TypeScript compilation plus Node built-in test runner, integrated into GitHub Actions. Keep deterministic engine tests independent of DOM, animation and audio. Test fixtures explicitly label provisional balance. Implement these groups alongside features, not merely a checklist:
+| ID | Coverage | Acceptance |
+|---|---|---|
+| T20 | Every weapon and gear registry entry, including Arrh9 | Each defined effect has positive, negative and disabled-state cases; unfinished concepts explicitly tracked; validate IDs and parameters. |
+| T21 | Four elements and six reactions, direct/reaction source filtering | Exact expected damage and stacks, dual-element and kill-before-direct scenarios; Arrh9 only affects approved sources. |
+| T22 | Seeded replay and randomized invariants | Same commands/seed produce identical state; no negative HP/stacks, card duplication or unbounded trigger chains. |
+| T23 | Pre-raid setup, multi-enemy/waves, outcome and retry | Valid deck/equipment selection, targeting, counters carried across waves, victory payout once, failed raid no payout, checkpoint restoration. |
+| T24 | Exact-number and event playback parity | Large integer fixtures, save serialization, identical results at 0/0.5/1/2x; no simulation dependence on CSS/audio. |
+| T25 | Economy gear isolated fixtures | Empty Wallet zero balance, Piggy Bank payout/cap, membership discount multiplication and rounding, Ugly Necklace persistence without requiring full shop UI. |
+| T26 | Browser and Android smoke | Touch, viewport, setup and combat, audio unlock, offline/saves; Android device acceptance remains manual/unverified until evidence. |
+Run suite on PR; report counts and failures, seed/reproduction data, unrun tests and build SHA. Do not equate passing unit tests with game balance or actual-device acceptance.

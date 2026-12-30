@@ -1,0 +1,11 @@
+---
+name: design-change
+description: Facilitate numbered owner design interviews and route approved Zombie Heist gameplay, layout, flow or economy decisions into controlled specifications.
+---
+# Design interview and specification change
+Read AGENTS.md, docs/07-decisions.md, docs/08-governance.md and owning spec. Use content-intake for named content.
+- Determine the current approved baseline and unresolved decisions. Resume pending questions without renumbering or re-asking answered questions; keep the next unused Q number for new questions.
+- Ask focused behavioural questions with options and recommendations where useful. Avoid unnecessary grilling for clear corrections; record explicit corrections immediately. Distinguish accepted answers, proposals, interpretations and TBDs.
+- Routing: weapon item records 14; gear item records 15; shared weapon and gear rules 21; cards/deck 16; layout/UI 17; flow/enemies/saves 18; economy/crates/upgrades 19; combat/elements 20; music/audio 10. Master content index and other named content 13. Architecture decisions 04 and ADR register 07. GDD 02 is overview only.
+- One authoritative home per rule. Link cross-system dependencies. Update decision register with Q number, status and authoritative document; preserve historical/superseded decisions. Reconcile conflicting baseline requirements and test plan, allocate new IDs before implementation; record outstanding traceability if still conceptual.
+- Keep design separate from implementation authorization. Do not finalize balance values, engine, release or licence without approval. Use existing related PR when appropriate, otherwise branch/PR; report what changed and actual verification.

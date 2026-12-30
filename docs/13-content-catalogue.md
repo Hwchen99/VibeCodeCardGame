@@ -1,0 +1,41 @@
+# Content catalogue
+ID CAT-001 | Revision 0.3 | 2026-12-30 | Owner concepts; implementation and balancing pending.
+
+This is the master content index. Detailed weapon and gear records are maintained in [weapons](14-weapons.md) and [gear](15-gear.md); shared rules are in [equipment mechanics](21-equipment-mechanics.md). Other named content remains here until a dedicated register exists. Do not duplicate item statistics or mechanics in this index.
+
+## Weapons
+| ID | Name | Detailed specification |
+|---|---|---|
+| WPN-001 | Christmas Tree Trunk | [Record](14-weapons.md#wpn-001--christmas-tree-trunk) |
+| WPN-002 | Frying Pan | [Record](14-weapons.md#wpn-002--frying-pan) |
+| WPN-003 | Katana | [Record](14-weapons.md#wpn-003--katana) |
+
+## Gear
+| ID | Name | Detailed specification |
+|---|---|---|
+| GEAR-001 | Lid | [Record](15-gear.md#gear-001--lid) |
+| GEAR-002 | Plastic Bag | [Record](15-gear.md#gear-002--plastic-bag) |
+| GEAR-003 | Wedding Rings | [Record](15-gear.md#gear-003--wedding-rings) |
+| GEAR-004 | Bag of Fruit | [Record](15-gear.md#gear-004--bag-of-fruit) |
+| GEAR-005 | Ugly Necklace | [Record](15-gear.md#gear-005--ugly-necklace) |
+| GEAR-006 | Empty Wallet | [Record](15-gear.md#gear-006--empty-wallet) |
+| GEAR-007 | Piggy Bank | [Record](15-gear.md#gear-007--piggy-bank) |
+| GEAR-008 | eShop Member Card | [Record](15-gear.md#gear-008--eshop-member-card) |
+| GEAR-009 | eShop Premium Member Card | [Record](15-gear.md#gear-009--eshop-premium-member-card) |
+
+| GEAR-010 | Arrh9 | [Record](15-gear.md#gear-010--arrh9) |
+
+[Unassigned gear concepts](15-gear.md#unassigned-concepts-not-finalized)
+
+## Enemies and sets
+| Concept | Direction | Open details |
+|---|---|---|
+| Drawer Zombie | Boss carrying lootable Painter Set | Set components, effects and drop rules |
+| Pot-transforming elite | Transforms frying pans into pots | Name, duration, reversibility and replacement effect |
+| Painter Set | Rare equipment set associated with Drawer Zombie | Exact family requirements and effects |
+
+## Cards, upgrades and crates
+Named production cards and crate/upgrade contents not finalized. Existing spike cards, illustrative UI cards and proposed upgrade examples are not approved production balance. Add named concepts here with stable IDs when approved.
+
+## Traceability
+Q134–259 system decisions now live in the subsystem specifications and [decision register](07-decisions.md). The pre-reorganization catalogue remains available in Git history (commit 064f5441c2d701c8542cfc14a8461492be6c4cd4593835b63e91c3b63d2ff0cc). 
