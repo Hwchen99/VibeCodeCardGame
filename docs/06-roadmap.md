@@ -1,5 +1,5 @@
 # Roadmap and risk register
-ID PLN-001 | Revision 0.4 | Proposed | 2026-12-30
+ID PLN-001 | Revision 0.5 | Proposed | 2026-12-30
 No dates or budget committed. Dependency-ordered gates.
 
 | Milestone | Deliverable | Exit |
@@ -7,8 +7,8 @@ No dates or budget committed. Dependency-ordered gates.
 | M0 | Design baseline and combat contract | Owner approval |
 | M1 | Engine/export, RNG, large-number and save spikes | Browser/native feasibility; engine ADR |
 | M2 | Finite deck, combos, elements, one enemy and simple gear | Prototype gate; fun demonstrated |
-| M3 | One Ante, safehouse, shop, rewards, boss, saves | Vertical slice gate |
-| M4 | Eight Antes, content, modes, endless | Full run playable |
+| M3 | One Chapter, safehouse, shop, rewards, boss, saves | Vertical slice gate |
+| M4 | Eight Chapters, content, modes, endless | Full run playable |
 | M5 | Polish, balance, packaging and accessibility | Release gate |
 
 | Risk | Likelihood/impact | Mitigation |
@@ -25,3 +25,5 @@ No dates or budget committed. Dependency-ordered gates.
 | R10 Hidden intent unfairness | Medium/medium | Playtest feedback and safeguards |
 
 Next: Q121–130 accepted; M1 mobile-first feasibility spike approved for testing only. See docs/09-mobile-spike.md. Remaining production balance and stack approval pending.
+
+M2 next gate: post-v0.3 presentation refinement and localization infrastructure (FR-059–064/T40–45), after documentation review and explicit owner authorization. Critical-HP breathing BGM belongs to future music work. Actual-device acceptance, full production discovery/shop/campaign and engine approval remain separate gates.

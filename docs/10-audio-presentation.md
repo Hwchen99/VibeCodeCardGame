@@ -1,5 +1,5 @@
 # Audio, presentation and numeric scale
-ID AV-001 | Draft | 2026-12-30
+ID AV-001 | Revision 0.2 | Draft | 2026-12-30
 
 ## Owner direction
 - Endless builds should support damage on the order of 10^23 and beyond (10e23 literally equals 10^24); this is a target, not a cap.
@@ -25,13 +25,48 @@ See [layout and UI](17-layout-and-ui.md) for approved Q177–179 and Q239 equipm
 Celebrate raid success with a dedicated earnings popup and original synthesized musical feedback. Animate existing reward categories sequentially, then total and resulting balance; instant mode shows complete summary immediately with brief optional cue. Music and SFX obey their independent controls and user-gesture unlock. Presentation is skippable and never credits rewards itself. No copied songs or samples.
 
 ## Raid impact and status feedback (v0.3, owner direction)
-Requirements captured 2026-12-30; implementation on hold pending explicit authorization. These effects are presentation-only and must be driven by resolved structured combat events, not inferred from preview or animation timing.
+Historical v0.3 requirements captured 2026-12-30; initial implementation merged in PR #14. The following post-v0.3 refinement supersedes conflicting cues. These effects are presentation-only and must be driven by resolved structured combat events, not inferred from preview or animation timing.
 
 | Event | Required visual feedback |
 |---|---|
 | Enemy takes a hit | Shake the affected enemy illustration briefly and flash that illustration red briefly. Show its actual resolved damage number and counting progression in sequence. Other enemies must not shake merely because a different target was hit. |
 | Critical hit lands | Add a short screen shake to the ordinary enemy-hit reaction and make the critical damage distinguishable. Trigger on a landed critical, not merely a queued critical or a card cancelled by a reaction kill. |
 | Frozen | Briefly dim the screen on a freeze event. Exact distinction between player freeze and enemy freeze cues remains TBD; keep frozen status legible. |
-| Burn | Display red gradients at the left and right screen edges to convey Burn. Proposed interpretation: player Burn is the screen-edge cue; enemy Burn remains locally indicated. Whether the edge effect persists while stacks remain or pulses on application/tick is TBD. |
+| Burn | Display orange-red gradients at the left and right screen edges while player Burn is active (Q289 refinement). Enemy Burn remains locally indicated. Do not confuse Burn with red danger warnings. |
 
 Keep the baseline raid background black. Do not let visual overlays obscure card controls, HP, targeting or debuff text. Animate actual event ordering and resolved values, including reaction kills and wave transitions; never invent intermediate damage or alter the engine result. Preserve existing original musical impact sounds and independent volume settings. Respect 0.5x/1x/2x/instant; instant and reduced-motion modes omit shaking and animated counting, retaining readable static values/status cues. Avoid rapid strobing, full-screen red flashes and excessive shaking; proposed bounded, short effects, exact duration/intensity TBD through playtest. The owner-approved v0.2 earnings popup stays unchanged.
+
+## Impact and enemy HP refinement after v0.3 playtest (2026-12-30)
+Owner reports existing attack feedback lacks punch, damage text covers enemy illustration, and HP bar decrease is not smooth. Preserve existing local red flash/shake, landed-critical screen shake, Frozen dim and Burn edge cues.
+
+Required: damage numbers become visibly larger during each impact sequence; position in dedicated free space beside/above the affected avatar, never over its illustration, intent, HP or another target. Enemy HP bar itself contains legible remaining/max HP and smoothly decreases following actual resolved damage. Sequential attacks use exact event values, not prediction.
+
+Proposed playback choreography (timing and scale subject to visual review):
+1. Start from displayed pre-hit HP and existing fill.
+2. Land the resolved hit, show the exact damage beside its target; grow number with bounded scale (e.g. 0.9x to 1.35x), with a stronger emphasis for landed criticals. Distinguish growth in size from changing the damage value; do not invent damage or apply an extra multiplier.
+3. Set remaining/max HP label to resolved post-hit HP; animate fill from previous to new fraction, optionally retain a short contrasting lost-HP trail. Numeric label is readable throughout; use contrasting text over both filled/unfilled portions.
+4. Complete the transition or intentionally aggregate long chains before next impact, then clear transient number. Wave transitions must not animate damage against the wrong enemy; final HP matches simulation exactly. Use exact integer event data for number/HP, clamp display fraction, no gameplay rounding changes.
+5. Respect 0.5x/1x/2x; instant/reduced-motion shows static resolved values and final bar without shaking, scaling or tweening. Prevent overlap at large-number formats and narrow landscape heights. Retain original audio and reward popup unchanged.
+
+![Hit sequence reference](ui-concepts/hit-sequence.svg)
+
+Documentation only; no animation implementation or acceptance claim.
+
+## Incoming player feedback (Q286–289, owner accepted)
+These are presentation classifications only, never new attack mechanics, critical chances, penalties or damage modifiers.
+
+| Condition | Required feedback |
+|---|---|
+| Q286 ordinary incoming hit | Severity-dependent impact (C), growing exact damage number near player HP, smooth HP drain from pre-event to post-event HP. Minor hits use subtle emphasis; ordinary hits below heavy threshold do not use full heavy-hit shake/flash. |
+| Q286 debuff application without damage | Minimal feedback (A); show status icon and actual stack change beneath player HP; long press/hover/keyboard reveals exact localized status name (RAID-UI-18 supersedes permanent text). No damage number, HP drain or heavy-hit shake unless a separate damaging event actually resolves. |
+| Q286 landed critical or heavy HP loss | Physical impact (B): brief bounded screen shake, red edge flash, growing damage numeral, smooth HP drain and distinct stronger incoming-hit sound. A critical flag must come from an actual resolved event, not invented for existing enemies. |
+| Q287 D heavy hit | A single resolved damaging hit removes at least 25% of maximum HP OR at least 40% of current HP immediately before that hit. Inclusive thresholds; use actual HP lost after mitigation and clamp at available HP, not theoretical overkill damage. Actual landed critical always receives heavy feedback even below thresholds. |
+| Q288 D low HP | At or below 30% of maximum HP show a gentle slow breathing red gradient around all four screen edges; below 15% intensify it, without rapid flashing. Stop on recovery above 30% or exit from active raid. |
+| Q289 C simultaneous Burn and low HP | Burn uses orange-red left/right edges; low HP uses breathing red top/bottom only while both active. When Burn clears, low HP returns to all four edges; when low HP clears, preserve Burn sides until stacks clear. |
+
+Use exact integer comparisons (loss*100 >= maxHP*25 OR loss*100 >= preHP*40; HP*100 <= maxHP*30; HP*100 < maxHP*15), never floating conversion of astronomical HP. Apply only to valid living pre-hit state. For HP playback consume structured resolved pre/post/max HP, source/target, damage, actual loss, status deltas and critical metadata in sequence. Existing event schema may require extension; do not parse localized logs to infer outcomes. Periodic/reaction damage also animates actual HP loss; applying heavy threshold to a damaging tick/reaction is a proposed consistent default, not a new mechanic. Healing updates HP and warnings immediately in event order. Multi-hit thresholds are per hit, not accumulated round damage. Zero loss must not create false damage. Keep status icons, stack counts and HP visible; exact localized status names available on inspection. Use independent bounded overlay layers, non-intercepting controls and no rapid strobe; transient heavy flash must not permanently replace persistent conditions. Instant/reduced-motion uses static gradients and exact values/status labels, without shake, breathing, scaling or drain animation. Existing outgoing critical behavior and victory popup remain unchanged. Exact timing, intensity, audio timbre and transition handling are playtest parameters; see T43. 
+
+![Incoming player feedback storyboard](ui-concepts/player-feedback.svg)
+
+## Critical-HP music layer (owner addition)
+When music is implemented, add original slow breathing audio as a background music layer during the intensified critical-HP state (below 15% maximum HP, Q288). Respect independent music mute/volume; fade in/out on state transitions, no repeated restart or overlapping breathing voices on each hit. Stop on recovery out of critical HP, raid exit, defeat or background suspension. Breathing remains distinct from incoming-hit SFX and Burn cues. Exact timbre, cadence and fades are proposals for audio playtest. This is future music scope, not required to synthesize in the next raid presentation increment. No gameplay effect.

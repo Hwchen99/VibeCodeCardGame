@@ -1,5 +1,5 @@
 # Project charter
-ID CHR-001 | Revision 0.1 | Draft for owner review | 2026-12-30
+ID CHR-001 | Revision 0.2 | Draft for owner review | 2026-12-30
 
 ## Objective
 Create a replayable, offense-first, single-player zombie heist card roguelike. Combine deliberate finite-deck construction, ordered card sequences, automatic elemental reactions and rule-changing equipment. Make powerful combinations discoverable without making individual rules cumbersome.
@@ -8,7 +8,7 @@ Create a replayable, offense-first, single-player zombie heist card roguelike. C
 Repository owner: product approval. Developers/agents: design, implementation and verification. Players: usability, fairness, replayability and performance. No sponsor, release commitment or budget established.
 
 ## Scope
-Eight Antes with small, big and boss raids; solo, group and wave encounters; safehouse recovery, deck editing, equipment and fictional e-shopping; gold economy; local saving and current-level retries in Casual; Classic permadeath; achievement and content unlocks; endless continuation and dedicated endless mode. Browser and native desktop target; mobile planned. Out of initial scope: multiplayer, real money, accounts, live commerce, cloud sync, online leaderboards and marketplace.
+Eight Chapters with small, big and boss raids; solo, group and wave encounters; safehouse recovery, deck editing, equipment and fictional e-shopping; gold economy; local saving and current-level retries in Casual; Classic permadeath; achievement and content unlocks; endless continuation and dedicated endless mode. Browser and native desktop target; mobile planned. Out of initial scope: multiplayer, real money, accounts, live commerce, cloud sync, online leaderboards and marketplace.
 
 ## Success criteria
 Complete run playable; browser and desktop share rules; identical seed and actions reproduce results; starter encounters beatable without mandatory recovery gear; different equipment strategies viable; fast animation does not change outcomes. Numerical performance/balance thresholds TBD.

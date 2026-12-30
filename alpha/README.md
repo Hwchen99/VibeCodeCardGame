@@ -4,7 +4,7 @@ Experimental increment under Q280–285. Production engine approval remains defe
 ## Play
 - Download the successful Combat Alpha Actions artifact (zombie-heist-combat-alpha-web), extract and open combat-alpha-offline.html in a modern browser; no server or network assets are required for that file. Local file storage and Android file-opening behavior vary by browser.
 - Alternatively serve dist locally: from repo root run node alpha/build.mjs, then python -m http.server 8000 --directory alpha/dist and open http://localhost:8000.
-- After PR #8 and #9 merge and successful Pages deployment, open the separate /alpha/ page. Existing index and comparison lab remain intact.
+- After successful Pages deployment, open the separate /alpha/ page. Existing index and comparison lab remain intact.
 - Choose weapon, ordered gear, deck, seed, digital balance, scenario and mode; tap Depart. Tap enemy then cards in desired order; commit. Choose cards to retain and end round; Pass retains selected cards without attacks. Fallback available when exhausted. Settings control speed, sound, music and notation.
 - All items are loaned in this sandbox, including seasonal items. Duplicate gear can be selected. The 30-instance safety ceiling and 24 available card instances are demo content/implementation bounds, not production capacity limits.
 
@@ -21,7 +21,7 @@ From repo root:
 node alpha/build.mjs
 node --test alpha/engine.test.mjs
 node --check alpha/ui.js
-npm install --prefix alpha --no-save --package-lock=false playwright@1.51.1
+npm install --prefix alpha --no-save --package-lock=false playwright@1.56.1
 npx --prefix alpha playwright install chromium
 node alpha/browser-smoke.mjs
 ```
@@ -31,3 +31,6 @@ Trace: FR-041–045; T20–26 and existing T01–18 as applicable. See docs/12-c
 
 ## Alpha 0.2 presentation increment
 FR-046–048 / T27–29. Compact portrait and landscape safehouse and combat; optional CSS atmosphere; icon slots, contextual mechanical/flavour inspection, tap reorder, side drawer, fixed hand/actions and victory earnings popup. No change to combat rules or save version. Home reserve is a five-slot sandbox selection, not campaign persistence; loaner catalogue provides all items separately. Full shop and upgrades remain labelled placeholders. Reward categories are derived from the existing credited total and active Piggy Bank accrual (enemy and boss rewards combined); popup cannot credit money. Existing local saves open as before. CSS art only, no decorative image asset yet. Actual device and audio quality acceptance pending.
+
+## Alpha 0.3 and next design increment
+PR #14 merged: black outline presentation, dedicated deck and preliminary Encyclopaedia, responsive layout options, Chapter/area/wave HUD and initial resource strings. Final pre-merge CI runs 52782120409 and 52782120451 passed. Owner screenshots confirm mobile layout playtest, not complete functional acceptance. Current playback and discovery remain experimental; see docs/23-pre-cook-review.md for planned event, localization, navigation and HP animation work. No new runtime implementation in PR #15.

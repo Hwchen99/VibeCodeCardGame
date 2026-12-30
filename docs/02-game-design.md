@@ -1,8 +1,8 @@
 # Game design document
-ID GDD-001 | Revision 0.6 | 2026-12-30 | Owner-confirmed direction with provisional implementation details.
+ID GDD-001 | Revision 0.7 | 2026-12-30 | Owner-confirmed direction with provisional implementation details.
 
 ## Product identity
-Zombie Heist is a mobile-first, single-player, finite-deck combat roguelike with dark comedy, ordered card combinations, elemental reactions, household weapons and gear, and zombie-infested raids. The survivor returns home to heal/restock, arrange the deck and equipment, shop through fictional eShop, and depart again. Eight Antes form the standard run; Endless Mode continues after victory or through its separate unlock. No real-money transactions, account stat progression or automatic recycling of spent cards. Power fantasy grows from readable early combat to astronomical postgame damage. Engine choice pending APK device validation and owner approval.
+Zombie Heist is a mobile-first, single-player, finite-deck combat roguelike with dark comedy, ordered card combinations, elemental reactions, household weapons and gear, and zombie-infested raids. The survivor returns home to heal/restock, arrange the deck and equipment, shop through fictional eShop, and depart again. Eight Chapters form the standard run; Endless Mode continues after victory or through its separate unlock. No real-money transactions, account stat progression or automatic recycling of spent cards. Power fantasy grows from readable early combat to astronomical postgame damage. Engine choice pending APK device validation and owner approval.
 
 ## Authoritative subsystem specifications
 - [Weapons item register](14-weapons.md)
@@ -14,6 +14,8 @@ Zombie Heist is a mobile-first, single-player, finite-deck combat roguelike with
 - [Economy and eShop](19-economy.md)
 - [Combat and elements](20-combat.md)
 - [Audio and presentation](10-audio-presentation.md)
+- [Language, terminology and content writing](22-localization.md)
+- [UI concepts](ui-concepts/README.md)
 - [Content catalogue](13-content-catalogue.md)
 - [Decision register](07-decisions.md)
 

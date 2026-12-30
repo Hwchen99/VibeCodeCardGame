@@ -1,8 +1,8 @@
 # VibeCodeCardGame
 
-**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.10 | **Documentation revision:** 0.6 (2026-12-30)
+**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.10 | **Documentation revision:** 0.7 (2026-12-30)
 
-A single-player finite-deck combat roguelike with ordered attack sequences, elemental reactions, absurd household equipment, zombie raids and safehouse e-shopping. Eight Antes form the standard run; endless play follows victory. Target: browser and cross-platform native builds from a shared codebase. Experimental browser and Android builds exist; production engine approval is pending.
+A single-player finite-deck combat roguelike with ordered attack sequences, elemental reactions, absurd household equipment, zombie raids and safehouse e-shopping. Eight Chapters form the standard run; endless play follows victory. Target: browser and cross-platform native builds from a shared codebase. Experimental browser and Android builds exist; production engine approval is pending.
 
 ## Start here
 
@@ -20,7 +20,7 @@ A single-player finite-deck combat roguelike with ordered attack sequences, elem
 | [Contributing](CONTRIBUTING.md) | Development workflow |
 | [Changelog](CHANGELOG.md) | Change history |
 
-Next: experimental Combat Alpha playtest; Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
+Next: post-v0.3 raid refinement (documentation review before owner-authorized implementation); Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
 
 ## Gameplay specifications
 
@@ -34,7 +34,10 @@ Next: experimental Combat Alpha playtest; Android device feasibility and product
 | [Game flow](docs/18-game-flow.md) | Encounters, progression and saves |
 | [Economy](docs/19-economy.md) | Currency, shop, crates and upgrades |
 | [Combat](docs/20-combat.md) | Elements and resolution |
-| [Audio](docs/10-audio-presentation.md) | Music and sound |
+| [Audio](docs/10-audio-presentation.md) | Music, sound and combat feedback |
+| [Localization](docs/22-localization.md) | Language and content writing standard |
+| [UI concepts](docs/ui-concepts/README.md) | Static layout and feedback references |
+| [Pre-cook review](docs/23-pre-cook-review.md) | Next implementation scope and remaining gates |
 | [Content catalogue](docs/13-content-catalogue.md) | Master content index and other concepts |
 | [M2 implementation plan](docs/12-combat-implementation-plan.md) | Development sequence and Android gate |
 

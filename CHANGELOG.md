@@ -5,10 +5,17 @@
 - Design v0.8: record Q82–98, update requirements and verification traceability, and narrow remaining combat blockers.
 - Documentation baseline for design v0.7: charter, GDD, requirements, architecture proposal, tests, roadmap, risks and decisions.
 - Agent instructions, governance and contribution process.
-- No game implementation or release yet.
+- At that historical design baseline, no game implementation or release yet.
 
 ## Unreleased — experimental Combat Alpha (PR #9)
 - Separate TypeScript BigInt combat sandbox, original CSS/SVG, pre-raid configuration and audio.
 - Four elements/six reactions, equipment registry and economy fixtures; undefined effects remain pending.
 - Automated deterministic test suite, offline HTML artifact and Chromium mobile-width smoke workflow.
 - Production engine, actual-device validation and full campaign remain pending. See alpha/README.md for provisional parameters and limitations.
+
+## Unreleased: Combat Alpha v0.3 (PR #14 merged)
+- Compact experimental black/outline raid and safehouse, orientation options, deck editor, preliminary discovery, Chapter/area/wave HUD, initial string resources.
+- Final PR CI passed; owner supplied mobile layout feedback. No complete production or APK acceptance.
+
+## Planned: post-v0.3 refinement (PR #15 documentation only)
+- Q286–290, compact header, settings relocation, hand anchor, outgoing/incoming HP playback, danger/Burn warnings, localization migration scope. No runtime changes yet.
