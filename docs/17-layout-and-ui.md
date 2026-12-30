@@ -1,5 +1,5 @@
 # Layout, navigation and presentation
-ID: UI-SPEC-001 | Revision 0.8 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: UI-SPEC-001 | Revision 0.9 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Mobile-first responsive interface. Show card values and recognized combination names, never live predicted damage. Same deterministic combat result at all playback speeds. Safehouse menu with decorative artwork. Art direction and exact screen layouts TBD. See [audio specification](10-audio-presentation.md) for sound design. Shop UI follows [economy](19-economy.md).
 
@@ -34,16 +34,16 @@ Mobile-first responsive interface. Show card values and recognized combination n
 
 ## Accepted Combat Alpha playtest corrections (2026-12-30)
 - Both safehouse and combat adapt to portrait and landscape; no forced rotation. CSS and original SVG first, decorative background images optional. No essential control or information depends on background imagery. Preserve unobstructed background flashes and minimize opaque panels.
-- Combat is a viewport-sized arena, not a scrolling dashboard. Keep hand and primary actions visible without vertical page scrolling in either orientation. Enemy name, intent icon, illustration, HP bar and debuffs in that order; no enclosing enemy card border. Use subtle target highlight.
+- Combat is a viewport-sized arena, not a scrolling dashboard. Keep hand and primary actions visible without vertical page scrolling in either orientation. Enemy name, intent icon, illustration, HP bar and debuffs in that order; no enclosing enemy card border. Use unmistakable target highlight (RAID-UI-06 supersedes earlier subtle highlight).
 - Compact icon-only equipment slots; hover or long press opens mechanical description; tap selects and exposes reorder controls if drag/drop unavailable. Show counters immediately beneath the relevant icon only, using Q168 squares/bars and activation colours. No rarity indication. No permanent description blocks.
 - Keep retention in the existing hand and action bar; eliminate separate large retention panel, retain up to five remains unchanged. A compact side chevron opens draw/deck, spent/discard and combat history views; viewing never changes simulation or draw order. Draw-order disclosure policy remains TBD; show counts/composition without revealing future draw order by default.
-- Home: icon-first equipped slots and separate reserve grid in two or more rows as actual capacity requires. Respect one primary weapon + three base universal slots and provisional reserve capacity five; mockup slot counts are illustrative, not approved capacity changes. Tap item to inspect both Description 1 (mechanical) and Description 2 (flavour/lore), with appropriate equip/remove/reorder actions. Preserve Arrh9 approved flavour verbatim. Hover/long press and accessible keyboard inspection alternatives. Phone/internet icon opens eShop; deck, upgrades and collection separate compact navigation, depart always accessible. In Alpha, unavailable full-shop/progression functions are labelled rather than simulated as complete.
+- Home: icon-first equipped slots and separate reserve grid in two or more rows as actual capacity requires. Respect one primary weapon + three base universal slots and provisional reserve capacity five; mockup slot counts are illustrative, not approved capacity changes. Earlier tap inspection superseded by HOME-UI-07: hover/hold inspects both descriptions, tap exposes contextual management. Preserve Arrh9 approved flavour verbatim. Hover/long press and accessible keyboard inspection alternatives. Phone/internet icon opens eShop; Deck and Encyclopaedia separate compact navigation; standalone Upgrades removed per HOME-UI-04, depart always accessible. In Alpha, unavailable full-shop/progression functions are labelled rather than simulated as complete.
 - Victory reward popup celebrates earned money with line-by-line animated breakdown and original music (Q239); final total and resulting balance visible, continue button. Respect 0.5x/1x/2x/instant and independent audio controls. No popup payout duplication on reload, skip or repeated continue. Failed/abandoned raids receive no earnings.
 - Fix stale capacity error after successful departure; show actual occupied/available slots, distinguish ordinary capacity from demo safety limit, prevent invalid departure and clear errors when corrected.
 - Mockups are visual references, not literal game assets or final content; examples of rarity colours, slots, ranks and effects do not override approved mechanics. No new gameplay balance decision.
 
 ## Raid screen polish v0.3 (owner feedback, 2026-12-30)
-Status: requirements captured; implementation explicitly on hold until owner authorizes it. Scope is raid presentation only. Preserve safehouse, economy, combat mechanics and the approved v0.2 reward popup. The landscape and portrait concept renderings are composition targets, not final assets.
+Historical v0.3 direction implemented experimentally in PR #14; remaining verification gaps tracked separately. Scope of that raid increment was raid presentation only. Preserve safehouse, economy, combat mechanics and the approved v0.2 reward popup. The landscape and portrait concept renderings are composition targets, not final assets.
 
 | ID | Owner requirement / acceptance direction |
 |---|---|
@@ -56,13 +56,13 @@ Status: requirements captured; implementation explicitly on hold until owner aut
 | RAID-UI-07 | Remove the separate Info button. Hover or long press equipment for mechanical details. Single tap selects and reveals only relevant sorting controls if drag/drop is unavailable; retain accessible keyboard inspection and move alternatives. Long press must not also reorder or trigger tap. Counters remain under applicable equipment. |
 | RAID-UI-08 | Anchor the drawer tab and drawer to the left screen edge, rather than the middle of the arena. Display actual card thumbnails in draw and spent views, not text lists. Preserve composition-only draw inspection (do not reveal upcoming order). Animate opening/closing at nonzero playback speeds; instant mode has no transition. Log may remain a separate drawer tab. |
 | RAID-UI-09 | Selected hand cards visibly lift above unselected cards, with clear ordered selection numbers. Hover/long press shows card details without selecting or changing sequence. Keep selected cards unclipped, hand accessible, and provide non-motion selection distinction in instant/reduced-motion mode. |
-| RAID-UI-10 | Place Attack and Pass/Keep controls closer to the approved rendering, with Attack as prominent primary action. Proposed portrait row Pass/Keep, Attack, Clear; landscape side action group beside arena with hand spanning bottom. Exact placement subject to visual review; do not change pass or retention semantics. |
+| RAID-UI-10 | Place Attack and Pass/Keep controls closer to the approved rendering, with Attack as prominent primary action. Keep the v0.3 bottom action row Pass / Keep, Attack, Clear and hand spanning bottom in both orientations for this refinement; earlier landscape side group proposal is superseded by latest composition. Exact placement subject to visual review; do not change pass or retention semantics. |
 | RAID-UI-11 | Retain the simple v0.2 victory earnings popup, which owner liked. No redesign of reward popup or payout logic in this increment. |
 
 Portrait and landscape must both allow play without vertical page scrolling. Provide horizontally scrollable hand/gear strips only where needed; overlays may scroll independently. Maintain prior Q155 description visibility, Q168 counters, Q178 playback speed and Q239 reward behavior. Exact visual sizes, transition durations, target marker design and layout-mode fallback are implementation proposals, not new approved gameplay parameters.
 
 ## Safehouse and collection navigation polish (owner feedback, 2026-12-30)
-Documentation only; implementation remains on hold. Separate from raid v0.3 acceptance. Earlier home tap-to-inspect and standalone Upgrades navigation direction is superseded by the following owner corrections.
+Historical home direction implemented experimentally in PR #14; full discovery/progression coverage remains incomplete. Separate from raid acceptance. Earlier home tap-to-inspect and standalone Upgrades navigation direction is superseded by the following owner corrections.
 
 | ID | Requirement |
 |---|---|
@@ -86,7 +86,7 @@ Owner approves the overall visual improvement on actual mobile portrait and land
 
 | ID | Owner requirement |
 |---|---|
-| RAID-UI-12 | Move survivor HP into the top header beside Settings in both orientations to reclaim arena height. Keep Chapter, raid area, wave progress, round and balance readable. In landscape place equipment at upper right; in portrait retain bottom-middle equipment above the hand for reachability. |
+| RAID-UI-12 | Move survivor HP into the top header beside Settings in both orientations to reclaim arena height. Combine Chapter, Round and named raid area on one compact upper-left line (e.g. Chapter 1 · Round 1 · Raid zone). Immediately underneath place wave segments with current/total accessible text or compact label. Player HP and balance beside Settings at upper right; debuffs directly beneath HP. No duplicate arena header row. Allow minimal wrapping on narrow/expanded localized labels instead of clipping. In landscape place equipment at upper right; in portrait retain bottom-middle equipment above the hand for reachability. |
 | RAID-UI-13 | Preserve horizontal hand position when selecting cards from the far end; selection/deselection must not jump back to the first card. Preserve visible card identity, lifted state and ordered badges. Also preserve position during non-hand-changing target/sort/inspection rerenders where practical. When hand contents change, clamp/anchor to a surviving card rather than restoring an invalid offset. |
 | RAID-UI-14 | Damage numbers should grow progressively during impact feedback and remain outside enemy illustration bounds. Keep damage number, HP labels, other enemies and controls legible. See AV-001 impact refinement. |
 | RAID-UI-15 | Enemy HP bars display numeric remaining/max HP within the bar and smoothly animate the fill decrease in resolved hit order. See AV-001 for playback contract. |
@@ -97,3 +97,9 @@ Owner approves the overall visual improvement on actual mobile portrait and land
 ![Raid landscape revision](ui-concepts/raid-landscape.svg)
 
 Examples use illustrative HP/damage and dimensions. Exact sizes, number anchoring and animation timing are proposed, to be tuned by playtest. No gameplay change or new balance parameter. Owner feedback explicitly requests docs and UI design MD updates first.
+
+### Incoming feedback and language
+
+**RAID-UI-16:** Incoming normal hits, debuff application, heavy/critical hits and low HP warnings follow Q286–289 in AV-001; status names/stacks below survivor HP. Orange-red Burn sides and red breathing danger edges remain distinct, including coexistence.
+
+Localization is in scope for next implementation, not merely future planning. Follow LOC-SPEC-001: resource-backed raid header/actions/status/feedback and mechanically accurate touched descriptions; audit remaining Alpha text and record migration gaps. Keep home layout and mechanics unchanged. No new language list or final location catalogue approved.
