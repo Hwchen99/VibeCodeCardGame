@@ -59,3 +59,6 @@ pub fn extreme_probe()->String{let n=BigUint::from(9u32).pow(120);let s=n.to_str
 #[wasm_bindgen]
 pub fn replay_probe()->String{let mut s=State::new(42);let ids:Vec<_>=s.hand.iter().take(3).map(|c|c.id).collect();s.attack(&ids).unwrap();s.finish(&[],false).unwrap();serde_json::to_string(&s).unwrap()}
 #[cfg(test)] mod tests{use super::*;#[test]fn deterministic(){assert_eq!(replay_probe(),replay_probe());}#[test]fn conservation(){let mut s=State::new(42);let ids=vec![s.hand[0].id];s.attack(&ids).unwrap();s.finish(&[],false).unwrap();assert_eq!(s.hand.len()+s.draw.len()+s.spent.len(),24);assert_eq!(s.spent.len(),1);}#[test]fn large(){assert!(extreme_probe().ends_with("e114"));}#[test]fn duplicate_rejected(){let mut s=State::new(1);let id=s.hand[0].id;assert!(s.attack(&[id,id]).is_err());assert_eq!(s.spent.len(),0);}}
+
+#[wasm_bindgen]
+pub fn large_work(n:u32)->String{let mut v=BigUint::from(10u32).pow(24);for _ in 0..n.min(10000){v=v*9u32+1u32;}v.to_str_radix(10)}

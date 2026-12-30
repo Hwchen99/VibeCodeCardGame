@@ -21,3 +21,8 @@ A single-player finite-deck combat roguelike with ordered attack sequences, elem
 | [Changelog](CHANGELOG.md) | Change history |
 
 Next: mobile-first Rust/WASM feasibility spike; see docs/09-mobile-spike.md. Stack not finalized No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
+
+## Experimental builds
+- [Original raid](https://hwchen99.github.io/VibeCodeCardGame/)
+- [Engine and sound lab](https://hwchen99.github.io/VibeCodeCardGame/compare.html) (available after successful deployment of SPIKE-002).
+- [Comparison scope and acceptance](docs/11-engine-comparison.md)

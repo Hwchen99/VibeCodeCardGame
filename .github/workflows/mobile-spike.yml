@@ -24,10 +24,12 @@ jobs:
       - run: cargo run --quiet --manifest-path spike/Cargo.toml --bin replay > /tmp/native-replay.json
       - run: cargo install wasm-pack --locked
       - run: wasm-pack build spike --target web --out-dir web/pkg
-      - run: npx --yes --package typescript@5.8.3 tsc spike/web/app.ts --target ES2022 --module ES2022 --moduleResolution bundler --strict --skipLibCheck
+      - run: npx --yes --package typescript@5.8.3 tsc spike/web/app.ts spike/web/compare.ts --target ES2022 --module ES2022 --moduleResolution bundler --strict --skipLibCheck
       - name: Verify actual WASM replay against native
         run: |
           node --input-type=module -e "import fs from 'node:fs'; import init,{replay_probe} from './spike/web/pkg/zombie_spike.js'; await init({module_or_path:fs.readFileSync('./spike/web/pkg/zombie_spike_bg.wasm')}); if(JSON.stringify(JSON.parse(replay_probe()))!==JSON.stringify(JSON.parse(fs.readFileSync('/tmp/native-replay.json','utf8')))) throw Error('Replay mismatch');"
+      - name: Compare TypeScript and WASM fixtures
+        run: node spike/web/parity.mjs
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
