@@ -1,6 +1,6 @@
 # Decision register
-ID DEC-001 | Revision 0.3 | 2026-12-30
-Source: owner discussion through Q120. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+ID DEC-001 | Revision 0.4 | 2026-12-30
+Source: owner discussion through Q130. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -43,6 +43,15 @@ Source: owner discussion through Q120. Accepted direction does not imply final n
 | D29 | Q118–119 | Capacity overflow stays active until home; reserve swapping only at home or via explicit gear. |
 | D30 | Q120 | Rust/WASM + TypeScript + HTML/CSS feasibility test authorized only; stack decision pending. |
 
+## Round 10 accepted decisions
+| ID | Source | Decision |
+|---|---|---|
+| D31 | Q121–122 | Combo names visible, no damage prediction; no default rank wrapping/negative ranks. |
+| D32 | Q123–125 | Immediate freeze; reaction kill consumes current card and cancels direct damage; preserve several playable player cards (three proposed). |
+| D33 | Q126–128 | Small square gear counters; pass retains/refills; fallback once per round after exhaustion. |
+| D34 | Q129 | Casual abandon restores encounter checkpoint; Classic ends run; no rewards. |
+| D35 | Q130 | Mobile-first public GitHub Pages feasibility build approved; developer chooses spike scope; production stack still pending. |
+
 ## Open questions
 | ID | Question | State |
 |---|---|---|
@@ -52,8 +61,8 @@ Source: owner discussion through Q120. Accepted direction does not imply final n
 | O04 | Q92 gear rarity; Q93 overflow; Q94 evolution; Q95 cursed locking | Closed by D17–D23 |
 | O05 | Q96 location order; Q97 objectives; Q98 character vs starter package | Closed by D17–D23 |
 | O06 | Exact gear/damage subphase order, rounding, incoming cap, large-number representation and coefficients | Blocker |
-| O07 | Reaction coefficients, dual-element application order, player freeze duration/guard, tie-break | Blocker |
-| O08 | Fallback activation frequency, abandonment consequences, cooldown/exhaust distinctions | Blocker |
+| O07 | Reaction coefficients, dual-element application order, player freeze duration and exact protected count, tie-break | Blocker |
+| O08 | Cooldown/exhaust distinctions and exact fallback base value | Blocker |
 | O09 | Gear trigger limits and curse/evolution edge cases | Open |
 | O10 | Gold prices/rewards, crate selection, skip rewards, upgrades | Open |
 | O11 | Rust/WASM spike acceptance, engine approval, platform matrix, save migration/performance | Blocker |
