@@ -98,3 +98,10 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. No implementation auth
 |---|---|---|
 | FR-057 | Named raid-area header, Chapter terminology, current/total wave progress and round. | T38 |
 | FR-058 | Centralized language resources, stable keys, consistent glossary and layout budgets independent of simulation, engine and resource format; mechanical wording matches actual triggers/effects, flavour separate, localization-ready. | T39 |
+
+## Post-v0.3 raid refinement
+| ID | Requirement | Verification |
+|---|---|---|
+| FR-059 | Header survivor HP beside Settings, upper-right landscape equipment and bottom-middle portrait equipment; preserve visible progress and arena space. | T40 |
+| FR-060 | Maintain horizontal hand scroll/anchor and selection sequence during card selection and non-hand-changing UI rerenders. | T41 |
+| FR-061 | Grow resolved damage numerals outside enemy art; show remaining/max HP within bar and smooth event-ordered fill decrease, with instant/reduced-motion alternatives. | T42 |
