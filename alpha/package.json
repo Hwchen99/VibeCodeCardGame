@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"test":"node --test engine.test.mjs","build":"tsc --target ES2022 --module ES2022 --moduleResolution bundler --strict --skipLibCheck --outDir dist engine.ts content.ts"},"devDependencies":{"typescript":"5.8.3"}}
