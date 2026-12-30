@@ -151,3 +151,15 @@ All upgrades are run-scoped, not permanent account stat progression, consistent 
 - Q247: Crate category and selection count disclosed before purchase; exact contents and full pool not shown.
 - Q248: Core shop categories always available, with rotating special categories; exact core list TBD.
 - Q249: Purchased listings remain visible as Sold out until next refresh.
+
+## Approved inventory and safehouse rules (Q250–259)
+- Q250: Reserve equipment capacity expandable via upgrades; starting five slots remains provisional.
+- Q251: Bags that provide storage increase equipped equipment capacity, not reserve capacity; reserve expansion via upgrades. Plastic Bag grants one equipped slot while occupying one (existing rule).
+- Q252: All unequipped equipment effects inactive, including economy effects.
+- Q253: Unlimited card collection capacity; combat deck remains separately assembled and finite.
+- Q254: Unlimited duplicate card copies.
+- Q255: Individual cards may be sold; retain minimum valid deck requirement before departure.
+- Q256: Manual multi-selection and bulk sale permitted; no automatic sale filters.
+- Q257: Equipment sorting manual only; card sorting automatic. Card sort keys and whether player chooses automatic sort mode TBD. Ordered attack selection remains manual; equipment position affects resolution. This supersedes earlier general free card sorting preference where inconsistent.
+- Q258: No loadout presets for initial scope.
+- Q259: Menu-based safehouse interface with decorative artwork, not interactive room navigation.
