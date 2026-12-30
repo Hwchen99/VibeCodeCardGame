@@ -2,7 +2,10 @@ import fs from 'node:fs';import {execFileSync} from 'node:child_process';const c
 // Self-contained offline HTML: bundle our known local modules in dependency order.
 const dist=new URL('dist/',cwd);const read=n=>fs.readFileSync(new URL(n,dist),'utf8');
 const strip=s=>s.replace(/^import[^;]*;\s*/gm,'').replace(/^export\s+(?=(?:class|function|const|let|var)\b)/gm,'');
-const script=['content.js','engine.js','audio.js','ui.js'].map(n=>strip(read(n))).join('\n;\n');
+const resourceXML=fs.readFileSync(new URL('resources/Strings.resx',cwd),'utf8');
+const strings={};for(const m of resourceXML.matchAll(/<data name="([A-Za-z.]+)" xml:space="preserve"><value>([^<]*)<\/value><comment>maxChars=(\d+);[^<]*<\/comment><\/data>/g)){const [,k,v,limit]=m;if(Object.hasOwn(strings,k)||[...v].length>Number(limit))throw Error('Invalid resource '+k);strings[k]=v}if(Object.keys(strings).length!==[...resourceXML.matchAll(/<data\s/g)].length)throw Error('Unsupported RESX entry');
+fs.writeFileSync(new URL('strings.js',dist),'export const uiStrings='+JSON.stringify(strings)+';\n');
+const script=['strings.js','content.js','engine.js','audio.js','ui.js'].map(n=>strip(read(n))).join('\n;\n');
 if(/^\s*(?:import|export)\s/m.test(script))throw Error('Unexpected module syntax in offline bundle');
 const html=read('index.html').replace('<link rel="stylesheet" href="./style.css">','<style>'+read('style.css')+'</style>').replace('<script type="module" src="./ui.js"></script>',()=>'<script>(()=>{\n'+script.replace(/<\/script/gi,'<\\/script')+'\n})();</script>');
 new Function(script); // compile-only syntax validation of combined local modules
