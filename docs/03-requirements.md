@@ -1,5 +1,5 @@
 # Software requirements specification
-ID SRS-001 | Revision 0.4 | Draft | 2026-12-30
+ID SRS-001 | Revision 0.5 | Draft | 2026-12-30
 C = owner-confirmed direction; P = proposed engineering constraint. Baseline requirements; prototype evidence is separate from production acceptance. Verification IDs reference test plan. TBD details are not final requirements.
 
 | ID | Status | Requirement | Test |
@@ -20,7 +20,7 @@ C = owner-confirmed direction; P = proposed engineering constraint. Baseline req
 | FR-014 | C | Solo/group/wave encounters, category-only intent, pass, selected resistance, boss overrides. | T10 |
 | FR-015 | C | Unlimited ordinary rounds; bosses may limit/escalate/counter healing. | T10 |
 | FR-016 | C | Restore HP and restock at home after raid victory. | T11 |
-| FR-017 | C | Eight Antes, linear raids, optional skips, no farming. | T11 |
+| FR-017 | C | Eight Chapters, linear raids, optional skips, no farming. | T11 |
 | FR-018 | C | Digital dollars, thematic crates and direct listings, no paid rerolls, resale profits allowed. | T12 |
 | FR-019 | C | Interest unlocked by equipment or upgrades; item-specific rates/caps TBD. | T12 |
 | FR-020 | C | Selectable card upgrade paths and randomized upgrade rewards. | T12 |
@@ -33,7 +33,7 @@ C = owner-confirmed direction; P = proposed engineering constraint. Baseline req
 | FR-027 | C | Permit temporary home storage overflow, condition-based gear transformation and disclosed cursed unequip restrictions. | T07, T08 |
 | FR-028 | C | Randomize standard locations within difficulty tiers; allow location choice in Endless. | T11, T14 |
 | FR-029 | C | MVP raids use elimination objectives; same survivor selects starting supply package. | T11 |
-| FR-030 | C | Gradual rank damage growth in standard eight Antes; aggressive growth post-game; moderate sequence multiplier progression. | T03, T04, T15 |
+| FR-030 | C | Gradual rank damage growth in standard eight Chapters; aggressive growth post-game; moderate sequence multiplier progression. | T03, T04, T15 |
 | FR-031 | C | Support matching ranks, ordered ranks with consecutive premium, neutral matching category and gear-enabled neutral wildcard. | T03 |
 | FR-032 | C | Apply debuffs before direct damage; Burn ticks before affected action; Shock amplifies all incoming damage; Chill consumes threshold; selected enemies resist repeated freeze; Drench leaves minimum 1 on otherwise damaging attacks. | T05, T06 |
 | FR-033 | C | Six approved reaction effects; dual elements eligible for both gear bonuses but one sequence position; gear declares eligible damage sources. | T05, T08 |
@@ -76,16 +76,16 @@ Q270–279 card upgrade levels, per-instance changes, selection, visual treatmen
 | FR-047 | Item inspection, sorting, counters and capacity validation use contextual controls and approved description visibility. | T28 |
 | FR-048 | Victory earnings summary with musical playback; presentation cannot duplicate payout. | T29 |
 
-## Raid screen polish v0.3 trace (captured; implementation on hold)
+## Raid screen polish v0.3 trace (v0.3 experimental baseline)
 | ID | Requirement | Verification |
 |---|---|---|
 | FR-049 | Raid shall use black baseline, original outline SVG, render-aligned layout, explicit landscape option/fallback, and non-overlapping viewport combat. | T30 |
 | FR-050 | Raid target and hand selection shall be unmistakable; contextual hover/long-press inspection, tap sorting and left-edge animated card drawer shall replace clutter without mutating simulation. | T31 |
 | FR-051 | Resolved hits shall display exact damage/counting, target-local shake/red flash, landed-critical screen shake, freeze dim and Burn edge gradients, with speed and motion safeguards. | T32 |
 | FR-052 | Preserve approved v0.2 victory popup, payout, save compatibility and deterministic outcomes; raid-only scope. | T29, T33 |
-See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. No implementation authorized by this documentation increment.
+See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. PR #14 implemented an experimental subset; post-v0.3 changes separately controlled.
 
-## Home screen polish trace (captured; implementation on hold)
+## Home screen polish trace (v0.3 experimental baseline)
 | ID | Requirement | Verification |
 |---|---|---|
 | FR-053 | Flat black outline-style safehouse, standardized slots, responsive portrait/landscape settings and simplified navigation without standalone Upgrades. | T34 |
@@ -102,6 +102,9 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. No implementation auth
 ## Post-v0.3 raid refinement
 | ID | Requirement | Verification |
 |---|---|---|
-| FR-059 | Header survivor HP beside Settings, upper-right landscape equipment and bottom-middle portrait equipment; preserve visible progress and arena space. | T40 |
+| FR-059 | Compact upper-left Chapter / Round / raid area line with wave bar directly below; survivor HP and balance beside Settings, status beneath HP; upper-right landscape equipment and bottom-middle portrait equipment. | T40 |
 | FR-060 | Maintain horizontal hand scroll/anchor and selection sequence during card selection and non-hand-changing UI rerenders. | T41 |
 | FR-061 | Grow resolved damage numerals outside enemy art; show remaining/max HP within bar and smooth event-ordered fill decrease, with instant/reduced-motion alternatives. | T42 |
+
+| FR-062 | Incoming damage and debuffs use Q286–289 feedback, exact HP drain, heavy-hit thresholds, distinct low-HP and Burn cues and motion safeguards. | T43 |
+| FR-063 | Next raid increment implements resource-backed localized HUD/actions/status/event feedback and accurate touched descriptions; validate key/placeholder integrity, terminology and expanded mobile text; inventory remaining Alpha migration gaps. | T44 |
