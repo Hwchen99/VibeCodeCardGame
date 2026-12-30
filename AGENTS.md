@@ -1,5 +1,5 @@
 # Agent instructions
-Revision 0.5 | 2026-12-30 | Owner: repository maintainer
+Revision 0.6 | 2026-12-30 | Owner: repository maintainer
 
 ## Start every session
 1. Read README.md, docs/07-decisions.md, docs/03-requirements.md and docs/06-roadmap.md.
@@ -7,6 +7,13 @@ Revision 0.5 | 2026-12-30 | Owner: repository maintainer
 3. Identify the next approved task. Ask the owner about blocking design choices; do not silently finalize gameplay.
 4. Make small, testable changes linked to requirement IDs. Update decisions, requirements, tests and documentation together.
 5. Report changed files, actual test results, unrun tests, residual risks and next action.
+
+## Required task skills
+Read [skills/README.md](skills/README.md) and load the matching SKILL.md before acting:
+- New named content or item idea: skills/content-intake/SKILL.md.
+- Numbered design questions, owner corrections, system rules or documentation routing: skills/design-change/SKILL.md.
+- Approved implementation, test and delivery work: skills/implementation/SKILL.md.
+Multiple skills may apply. Capture new ideas promptly, ask targeted unresolved questions, record confirmed answers in the authoritative subsystem and index them in the decision register. Do not re-ask answered questions, confuse proposals with approvals, or turn brainstorming into implementation. Skills are workflow instructions; specifications remain authoritative.
 
 ## Product constraints
 Finite deck; no automatic recycling of spent cards; free deck building at home; no defensive cards; equipment provides survival and passives; ordered sequences up to five cards; four elemental debuffs plus neutral physical; automatic reactions; no normal natural decay; eight Antes and optional endless. No ordinary outgoing multiplier cap, but incoming player safeguards and boss restrictions remain. Natural ranks 1–9, extendable by gear/upgrades; higher ranks generally stronger; refill hand to capacity, no opening redraw; carry resources and queued attacks across waves; hidden gear rarity. See GDD for full rules. Do not substitute earlier rejected energy/replenishing-deck designs.
