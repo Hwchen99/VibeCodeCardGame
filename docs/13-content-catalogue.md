@@ -23,6 +23,8 @@ This is the master content index. Detailed weapon and gear records are maintaine
 | GEAR-008 | eShop Member Card | [Record](15-gear.md#gear-008--eshop-member-card) |
 | GEAR-009 | eShop Premium Member Card | [Record](15-gear.md#gear-009--eshop-premium-member-card) |
 
+| GEAR-010 | Arrh9 | [Record](15-gear.md#gear-010--arrh9) |
+
 [Unassigned gear concepts](15-gear.md#unassigned-concepts-not-finalized)
 
 ## Enemies and sets
