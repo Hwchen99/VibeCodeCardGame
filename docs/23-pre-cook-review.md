@@ -12,7 +12,8 @@ PR #14 merged bf67bca7c7df9ecaed0b3873b81bab97e8e8fa1e12d71a3c91f475604234db6c. 
 | FR-061 | Exact growing damage numbers outside art, numeric enemy HP inside smoothly draining bar. | T42 |
 | FR-062 | Q286–289 incoming hit severity, debuffs, exact heavy thresholds, low HP, orange-red Burn and concurrent warning placement. | T43 |
 | FR-063 | Working centralized resource infrastructure and localized touched raid/UI descriptions, glossary, expanded text and migration inventory. | T44 |
-| FR-064 | Raid drawer Settings; headerless safehouse with Settings in navigation, shared preferences. | T45 |
+| FR-064 | Single-step tabbed raid drawer Settings; headerless safehouse with icon-led navigation, shared preferences. | T45 |
+| FR-065 | Debuff icons/counts and localized name inspection on hold or accessible equivalent. | T46 |
 
 ## Findings and implementation risks
 - Active Ante terminology corrected to Chapter in overview, roadmap, architecture, cards, SRS and test plan. Historical decisions retained. Internal identifiers must not be renamed merely for localization.
@@ -24,4 +25,4 @@ PR #14 merged bf67bca7c7df9ecaed0b3873b81bab97e8e8fa1e12d71a3c91f475604234db6c. 
 - Critical-HP breathing BGM is future music scope; exact timing and lost-HP trail remain visual proposals. Freeze target distinction and classification of heavy tick/reaction damage remain open presentation refinements, not blockers for approved ordinary/critical cases.
 
 ## Before coding
-Merge/review PR #15 and obtain explicit owner authorization. Read owning specifications and current code, confirm branch state, add regression fixtures and test exact event data/scroll behavior. Implement in coherent small increments; run engine, build/offline, browser viewport and localization checks. Inspect actual device and reduced motion/audio where feasible; report unrun checks, no deployment or device claim from CI alone. Do not change production engine, balance, save contract or hidden discovery rules without approval. Q291 next unused.
+Merge/review PR #15 and obtain explicit owner authorization. Read owning specifications and current code, confirm branch state, add regression fixtures and test exact event data/scroll behavior. Implement in coherent small increments; run engine, build/offline, browser viewport and localization checks. Inspect actual device and reduced motion/audio where feasible; report unrun checks, no deployment or device claim from CI alone. Do not change production engine, balance, save contract or hidden discovery rules without approval. Q292 next unused.
