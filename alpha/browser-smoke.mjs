@@ -12,16 +12,16 @@ try{
  const within=async selector=>{const b=await page.locator(selector).boundingBox();assert(b&&b.x>=-1&&b.y>=-1&&b.x+b.width<=page.viewportSize().width+1&&b.y+b.height<=page.viewportSize().height+1,selector+' outside viewport '+JSON.stringify(b))};
  const noOverflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&document.documentElement.scrollHeight<=innerHeight+1),'page overflow');
  await page.locator('#depart').waitFor();await within('#depart');await noOverflow();
- await page.locator('#setup [data-home="g2"]').click();assert((await page.locator('#overlay').innerText()).includes('A demo that never get to released'));await page.locator('[data-close]').click();
- await page.locator('#deck').click();assert.equal(await page.locator('#overlay .card').count(),24);await page.locator('[data-close]').click();
+ await page.locator('#setup [data-home="g2"]').press('F2');assert((await page.locator('#overlay').innerText()).includes('A demo that never get to released'));await page.locator('[data-close]').click();
+ await page.locator('#deck').click();assert.equal(await page.locator('#pageview .card').count(),24);await page.locator('#pageview .decksections section').first().locator('.card').first().click();assert.equal(await page.locator('#pageview .decksections section').last().locator('.card').count(),1);await page.locator('#pageview .decksections section').last().locator('.card').first().click();assert.equal(await page.locator('#pageview .decksections section').last().locator('.card').count(),0);await page.locator('#pageview [data-back]').click();await page.locator('#collection').click();assert(await page.locator('#pageview').innerText().then(x=>x.includes('Encyclopaedia')));await page.locator('#pageview [data-back]').click();
  await page.setViewportSize({width:780,height:360});await within('#depart');await noOverflow();
- await page.locator('#settings').click();await page.locator('#speed').selectOption('0');await page.locator('#sfx').uncheck();await page.locator('#background').uncheck();await page.locator('#settings').click();
+ await page.locator('#settings').click();await page.locator('#speed').selectOption('0');await page.locator('#sfx').uncheck();await page.locator('#layout').selectOption('landscape');await page.locator('#settings').click();
  await page.locator('#depart').click();await page.locator('#combat .card').first().waitFor();await within('#commit');await noOverflow();
- await page.locator('[data-gear="1"]').click();await page.locator('[data-info]').click();assert(!(await page.locator('#overlay').innerText()).includes('Flavour'));await page.locator('[data-close]').click();await page.locator('[data-move="0,1"]').click();
+ await page.locator('[data-gear="1"]').click();await page.locator('[data-gear="1"]').press('F2');assert(!(await page.locator('#overlay').innerText()).includes('Flavour'));await page.locator('[data-close]').click();await page.locator('[data-move="0,1"]').click();
  await page.locator('#drawer').click();await page.locator('[data-drawer="spent"]').click();assert((await page.locator('#overlay').innerText()).includes('Spent 0'));await page.locator('[data-close]').click();
  await page.locator('#combat .card').first().click();await page.locator('#commit').click();await page.locator('#end').waitFor();await within('#end');await page.locator('#end').click();await page.locator('#commit').waitFor();
  assert((await page.locator('#combat h2').first().textContent()).includes('Round 2'));
- await page.setViewportSize({width:360,height:780});await within('#commit');await noOverflow();
+ await page.setViewportSize({width:360,height:780});await page.locator('#settings').click();await page.locator('#layout').selectOption('auto');await page.locator('#settings').click();await within('#commit');await noOverflow();
  await page.reload();await page.locator('#commit').waitFor();assert((await page.locator('#combat h2').first().textContent()).includes('Round 2'));
  // A deterministic victory fixture is created by the real engine, not by the UI.
  let s=start({...defaultSetup(),scenario:'solo'});s.enemies[0].hp=1n;s=attack(s,[{card:s.hand[0],target:'a'}]);assert.equal(s.phase,'victory');
