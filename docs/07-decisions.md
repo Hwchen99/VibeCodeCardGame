@@ -1,6 +1,6 @@
 # Decision register
 ID DEC-001 | Revision 0.9 | 2026-12-30
-Source: owner discussion through Q290. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+Source: owner discussion through Q291. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -286,3 +286,6 @@ Owner also accepted compact Chapter / Round / raid area line with wave bar below
 
 ## Q290 (accepted) and future music note
 Settings lives inside existing raid drawer, not gameplay header. Safehouse Settings joins the navigation area beside Encyclopaedia; remove standalone safehouse header. Keep player HP/balance in compact raid header; keep home balance and capacity in content. RAID-UI-17/HOME-UI-08, FR-064/T45. This supersedes prior beside-Settings and home-header guidance. Critical HP breathing background music accepted as future music scope (AV-001), below 15% per Q288; not required in next presentation increment. Q291 next unused. Documentation only.
+
+## Q291 and drawer/status refinements (accepted)
+Q291 C: safehouse navigation icon above visible label in portrait; icon left of label in landscape, including Depart. Owner also requires a single-step raid drawer with tabs at top and selected cards/log/options below; no nested menu. Debuffs use icons with exact localized name available on long press, accessible equivalents. See HOME-UI-09, RAID-UI-17–18, FR-064–065/T45–46. Next unused Q292. Documentation only.
