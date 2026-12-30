@@ -20,7 +20,7 @@ A single-player finite-deck combat roguelike with ordered attack sequences, elem
 | [Contributing](CONTRIBUTING.md) | Development workflow |
 | [Changelog](CHANGELOG.md) | Change history |
 
-Next: Android device feasibility and production engine approval, then M2 combat development. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
+Next: experimental Combat Alpha playtest; Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
 
 ## Gameplay specifications
 
@@ -42,3 +42,5 @@ Next: Android device feasibility and production engine approval, then M2 combat 
 - [Original raid](https://hwchen99.github.io/VibeCodeCardGame/)
 - [Engine and sound lab](https://hwchen99.github.io/VibeCodeCardGame/compare.html) (available after successful deployment of SPIKE-002).
 - [Comparison scope and acceptance](docs/11-engine-comparison.md)
+
+- Combat Alpha: after merge/deploy, /alpha/ (separate experimental build). Before merge, use the Combat Alpha CI artifact or run `node alpha/build.mjs` and open `alpha/dist/combat-alpha-offline.html`. See [alpha notes](alpha/README.md).
