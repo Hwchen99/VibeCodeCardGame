@@ -1,5 +1,5 @@
 # Language, terminology and content writing standard
-ID LOC-SPEC-001 | Revision 0.2 | Owner-confirmed direction | 2026-12-30
+ID LOC-SPEC-001 | Revision 0.3 | Owner-confirmed direction | 2026-12-30
 
 ## Purpose
 Player comprehension is a gameplay requirement. A player must understand what a card or item does, when it triggers, and which outcomes it affects. Localization is more than translating words: keep terminology, mechanical meaning, tone, and layout consistent across languages. Owner clarification: RESX is not mandatory; resource format is an implementation detail.
@@ -42,3 +42,6 @@ Before shipping any wording, compare it with the authoritative item register, co
 
 ## Acceptance and development workflow
 For each future implementation increment, review touched player-facing text against this standard. Test representative trigger/condition descriptions against executable mechanics; verify terminology, mobile fit, placeholder expansion, accessibility and unchanged simulation. Review translations with competent language reviewers before claiming localized release readiness. Do not block the current Alpha solely on untranslated future content; record migration coverage and residual gaps.
+
+## Next raid increment: mandatory implementation scope (owner)
+Migrate all touched raid HUD labels (compact Chapter/Round/area template, wave label, HP, currency, actions), status and incoming/outgoing feedback, accessible names and associated mechanical descriptions to semantic resource keys with localized full templates and actual structured event parameters. Keep exact BigInt values, stable IDs and source eligibility independent of wording. Do not parse rendered English logs for event classification. Implement neutral English fallback and build/test checks for required keys, placeholders, escaping and expanded mobile layouts. Use pseudo-localization or representative expanded Unicode strings to test wrapping, no clipped HP or blocked actions. Do not truncate mechanics. Audit the full Alpha string surface (home, deck, discovery, reward, errors, names/descriptions, logs, settings); record migrated vs pending keys. This increment requires working localization infrastructure and raid migration, not a claim of all languages or complete translation. No target locale beyond neutral English approved; resource format remains flexible. Maintain existing reward behavior/visual composition and approved flavour.
