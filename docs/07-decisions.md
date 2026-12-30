@@ -1,6 +1,6 @@
 # Decision register
-ID DEC-001 | Revision 0.7 | 2026-12-30
-Source: owner discussion through Q269. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+ID DEC-001 | Revision 0.8 | 2026-12-30
+Source: owner discussion through Q279. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -224,3 +224,17 @@ Item-specific details are authoritative in registers 14 and 15; shared equipment
 | Q267 | Accepted (natural range interpretation) | [Cards and deck](16-cards-and-deck.md) |
 | Q268 | Accepted | [Cards and deck](16-cards-and-deck.md) |
 | Q269 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+
+## Decisions Q270–279
+| Source | Status | Authoritative document |
+|---|---|---|
+| Q270 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q271 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q272 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q273 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q274 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q275 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q276 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q277 | Accepted | [Economy](19-economy.md) |
+| Q278 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q279 | Accepted | [Layout and UI](17-layout-and-ui.md) |
