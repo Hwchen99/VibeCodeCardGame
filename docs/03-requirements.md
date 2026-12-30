@@ -75,3 +75,12 @@ Q270–279 card upgrade levels, per-instance changes, selection, visual treatmen
 | FR-046 | Both orientations support viewport-sized combat, compact home slots and optional decorative background; no mandatory vertical combat scroll. | T27 |
 | FR-047 | Item inspection, sorting, counters and capacity validation use contextual controls and approved description visibility. | T28 |
 | FR-048 | Victory earnings summary with musical playback; presentation cannot duplicate payout. | T29 |
+
+## Raid screen polish v0.3 trace (captured; implementation on hold)
+| ID | Requirement | Verification |
+|---|---|---|
+| FR-049 | Raid shall use black baseline, original outline SVG, render-aligned layout, explicit landscape option/fallback, and non-overlapping viewport combat. | T30 |
+| FR-050 | Raid target and hand selection shall be unmistakable; contextual hover/long-press inspection, tap sorting and left-edge animated card drawer shall replace clutter without mutating simulation. | T31 |
+| FR-051 | Resolved hits shall display exact damage/counting, target-local shake/red flash, landed-critical screen shake, freeze dim and Burn edge gradients, with speed and motion safeguards. | T32 |
+| FR-052 | Preserve approved v0.2 victory popup, payout, save compatibility and deterministic outcomes; raid-only scope. | T29, T33 |
+See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. No implementation authorized by this documentation increment.
