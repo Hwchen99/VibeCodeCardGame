@@ -303,7 +303,10 @@ Q291 C: safehouse navigation icon above visible label in portrait; icon left of 
 | 299 | Shield block; zoom-out for intangible, dodge and evasion | 10 |
 | 300 | Ugly Necklace flat outgoing bonus and lesser incoming penalty; provisional +10/+3 | 15 |
 | 301 | Flat after multipliers before mitigation | 20/21 |
-| 302 | Rusty Pipe deteriorates +2 by 0.1 per landed hit, becomes Broken Pipe at exhaustion, permanent +0.1 (transformation overrides continued negative proposal) | 14 |
-| 303 | Exact BigInt tenths for HP and damage, not currency or counters | 04/20 |
+| 302 | Superseded by Q305: Rusty Pipe transforms to Broken Pipe at exhaustion | 14 |
+| 303 | Superseded by Q305: retain existing whole-number BigInt combat | 04/20 |
 | 304 | Pipe deterioration never resets during run | 14 |
-Owner explicitly authorized documentation and implementation. New question Q305 only for consequential unresolved details; prioritize playtest. Plumber Zombie content approved in concept; encounter placement, loot, exact enemy balance pending. No new dodge/immunity mechanic authorized.
+Owner explicitly authorized documentation and implementation. New question Q306 only for consequential unresolved details; prioritize playtest. Plumber Zombie content approved in concept; encounter placement, loot, exact enemy balance pending. No new dodge/immunity mechanic authorized.
+
+
+Q305 (owner correction, 2026-12-31): retain whole integer combat and display; no fixed-point scaling or save migration. Rusty Pipe starts +20 direct damage, loses 2 after each completed round, becomes Broken Pipe after ten completed rounds; Broken Pipe +1. No per-hit deterioration or natural repair. Supersedes Q302–303 numerical/trigger details. Q304 permanence remains. Owner authorizes implementation in PR #17.
