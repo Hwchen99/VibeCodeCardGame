@@ -1,6 +1,6 @@
 # Decision register
-ID DEC-001 | Revision 0.4 | 2026-12-30
-Source: owner discussion through Q130. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+ID DEC-001 | Revision 0.5 | 2026-12-30
+Source: owner discussion through Q259. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -70,3 +70,141 @@ Source: owner discussion through Q130. Accepted direction does not imply final n
 
 ## ADR format
 ID/title, date, status (proposed/accepted/superseded), context, options, decision, consequences, linked requirements/tests, owner approval. Keep history; do not silently overwrite accepted choices.
+
+## Decisions Q131–141
+| Source | Status | Decision / reference |
+|---|---|---|
+| Q131–132 | Superseded by comparison | Rust/WASM prototype and TypeScript comparison completed; no production selection yet. [Evidence](11-engine-comparison.md) |
+| Q133 | Open | Production stack decision after Android feasibility. [M2 plan](12-combat-implementation-plan.md) |
+| Q134 | Accepted | Item-specific seasonal windows. [Gear](15-gear.md) |
+| Q135 | Accepted | Frying Pan variants have different activation counts. [Weapons](14-weapons.md) |
+| Q136 | Accepted | Katana variants use different thresholds. [Weapons](14-weapons.md) |
+| Q137 | Accepted | Selected bosses resist execution. [Weapons](14-weapons.md) |
+| Q138 | Accepted | Lid flat reduction; percentage reduction is a separate item. [Gear](15-gear.md) |
+| Q139 | Accepted | Duplicate Wedding Rings multiply independently. [Gear](15-gear.md) |
+| Q140 | Accepted | Seasonal items remain usable for the run after acquisition. [Gear](15-gear.md) |
+| Q141 | Accepted | Android APK feasibility before production engine approval. [M2 plan](12-combat-implementation-plan.md) |
+
+## Decisions Q142–259 (system ownership)
+Full decision text, conditions and unresolved details are maintained in the linked specification. Q144 includes the later boss-bypass clarification; Q257 supersedes D19 card sorting. Q260–269 have not been answered.
+
+| Source | Status | Authoritative document |
+|---|---|---|
+| Q142 | Accepted | [Gear and equipment](15-gear.md) |
+| Q143 | Accepted | [Gear and equipment](15-gear.md) |
+| Q144 | Accepted | [Gear and equipment](15-gear.md) |
+| Q145 | Accepted | [Weapons](14-weapons.md) |
+| Q146 | Accepted | [Gear and equipment](15-gear.md) |
+| Q147 | Accepted | [Gear and equipment](15-gear.md) |
+| Q148 | Accepted | [Weapons](14-weapons.md) |
+| Q149 | Accepted | [Gear and equipment](15-gear.md) |
+| Q150 | Accepted | [Gear and equipment](15-gear.md) |
+| Q151 | Accepted | [Gear and equipment](15-gear.md) |
+| Q152 | Accepted | [Weapons](14-weapons.md) |
+| Q153 | Accepted | [Gear and equipment](15-gear.md) |
+| Q154 | Accepted | [Gear and equipment](15-gear.md) |
+| Q155 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q156 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q157 | Accepted | [Economy and eShop](19-economy.md) |
+| Q158 | Accepted | [Gear and equipment](15-gear.md) |
+| Q159 | Accepted | [Gear and equipment](15-gear.md) |
+| Q160 | Accepted | [Gear and equipment](15-gear.md) |
+| Q161 | Accepted | [Gear and equipment](15-gear.md) |
+| Q162 | Accepted | [Gear and equipment](15-gear.md) |
+| Q163 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q164 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q165 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q166 | Accepted | [Gear and equipment](15-gear.md) |
+| Q167 | Accepted | [Gear and equipment](15-gear.md) |
+| Q168 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q169 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q170 | Accepted | [Gear and equipment](15-gear.md) |
+| Q171 | Accepted | [Gear and equipment](15-gear.md) |
+| Q172 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q173 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q174 | Accepted | [Weapons](14-weapons.md) |
+| Q175 | Accepted | [Gear and equipment](15-gear.md) |
+| Q176 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q177 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q178 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q179 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q180 | Accepted | [Gear and equipment](15-gear.md) |
+| Q181 | Accepted | [Gear and equipment](15-gear.md) |
+| Q182 | Accepted | [Gear and equipment](15-gear.md) |
+| Q183 | Accepted | [Gear and equipment](15-gear.md) |
+| Q184 | Accepted | [Gear and equipment](15-gear.md) |
+| Q185 | Accepted | [Gear and equipment](15-gear.md) |
+| Q186 | Accepted | [Gear and equipment](15-gear.md) |
+| Q187 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q188 | Accepted | [Gear and equipment](15-gear.md) |
+| Q189 | Accepted | [Gear and equipment](15-gear.md) |
+| Q190 | Accepted | [Economy and eShop](19-economy.md) |
+| Q191 | Accepted | [Economy and eShop](19-economy.md) |
+| Q192 | Accepted | [Economy and eShop](19-economy.md) |
+| Q193 | Accepted | [Economy and eShop](19-economy.md) |
+| Q194 | Accepted | [Economy and eShop](19-economy.md) |
+| Q195 | Accepted | [Economy and eShop](19-economy.md) |
+| Q196 | Accepted | [Economy and eShop](19-economy.md) |
+| Q197 | Accepted | [Economy and eShop](19-economy.md) |
+| Q198 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q199 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q200 | Accepted | [Economy and eShop](19-economy.md) |
+| Q201 | Accepted | [Economy and eShop](19-economy.md) |
+| Q202 | Accepted | [Economy and eShop](19-economy.md) |
+| Q203 | Accepted | [Economy and eShop](19-economy.md) |
+| Q204 | Accepted | [Economy and eShop](19-economy.md) |
+| Q205 | Accepted | [Economy and eShop](19-economy.md) |
+| Q206 | Accepted | [Economy and eShop](19-economy.md) |
+| Q207 | Accepted | [Economy and eShop](19-economy.md) |
+| Q208 | Accepted | [Economy and eShop](19-economy.md) |
+| Q209 | Accepted | [Economy and eShop](19-economy.md) |
+| Q210 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q211 | Accepted | [Economy and eShop](19-economy.md) |
+| Q212 | Accepted | [Economy and eShop](19-economy.md) |
+| Q213 | Accepted | [Economy and eShop](19-economy.md) |
+| Q214 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q215 | Accepted | [Economy and eShop](19-economy.md) |
+| Q216 | Accepted | [Economy and eShop](19-economy.md) |
+| Q217 | Accepted | [Economy and eShop](19-economy.md) |
+| Q218 | Accepted | [Economy and eShop](19-economy.md) |
+| Q219 | Accepted | [Economy and eShop](19-economy.md) |
+| Q220 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q221 | Accepted | [Economy and eShop](19-economy.md) |
+| Q222 | Accepted | [Economy and eShop](19-economy.md) |
+| Q223 | Accepted | [Economy and eShop](19-economy.md) |
+| Q224 | Accepted | [Economy and eShop](19-economy.md) |
+| Q225 | Accepted | [Economy and eShop](19-economy.md) |
+| Q226 | Accepted | [Economy and eShop](19-economy.md) |
+| Q227 | Accepted | [Economy and eShop](19-economy.md) |
+| Q228 | Accepted | [Economy and eShop](19-economy.md) |
+| Q229 | Accepted | [Economy and eShop](19-economy.md) |
+| Q230 | Accepted | [Economy and eShop](19-economy.md) |
+| Q231 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q232 | Accepted | [Game flow and progression](18-game-flow.md) |
+| Q233 | Accepted | [Economy and eShop](19-economy.md) |
+| Q234 | Accepted | [Economy and eShop](19-economy.md) |
+| Q235 | Accepted | [Economy and eShop](19-economy.md) |
+| Q236 | Accepted | [Economy and eShop](19-economy.md) |
+| Q237 | Accepted | [Economy and eShop](19-economy.md) |
+| Q238 | Accepted | [Gear and equipment](15-gear.md) |
+| Q239 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q240 | Accepted | [Economy and eShop](19-economy.md) |
+| Q241 | Accepted | [Economy and eShop](19-economy.md) |
+| Q242 | Accepted | [Economy and eShop](19-economy.md) |
+| Q243 | Accepted | [Economy and eShop](19-economy.md) |
+| Q244 | Accepted | [Economy and eShop](19-economy.md) |
+| Q245 | Accepted | [Gear and equipment](15-gear.md) |
+| Q246 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q247 | Accepted | [Economy and eShop](19-economy.md) |
+| Q248 | Accepted | [Economy and eShop](19-economy.md) |
+| Q249 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q250 | Accepted | [Gear and equipment](15-gear.md) |
+| Q251 | Accepted | [Gear and equipment](15-gear.md) |
+| Q252 | Accepted | [Gear and equipment](15-gear.md) |
+| Q253 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q254 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q255 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q256 | Accepted | [Economy and eShop](19-economy.md) |
+| Q257 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q258 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q259 | Accepted | [Layout and UI](17-layout-and-ui.md) |
