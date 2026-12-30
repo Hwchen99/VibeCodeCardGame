@@ -1,5 +1,5 @@
 # Cards and deck management
-ID: CARD-SPEC-001 | Revision 0.2 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: CARD-SPEC-001 | Revision 0.3 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 All acquired card instances owned for run. Free deck assembly at home; minimum one card, no maximum deck size; duplicates allowed. Sell unwanted cards for dollars. No defense cards or energy. Played cards enter spent pile; no automatic recycling. Unexecuted cards not spent. Retain up to five unplayed cards; other unplayed cards return to bottom of draw pile. Select and order up to five cards before committing. Pass freely. Provisional starting stats: HP 100, hand 8, deck 24, base damage 10–25; no final balance values yet. Automatically refill to maximum hand size each round; no free opening redraw. Cards sort automatically by element then rank (Q257/Q260); ordered attack selection remains manual. Recovery through gear, including Recycling Bin destroyed after use; recovery not mandatory. Exhaustion allows existing effects and weak fallback (1–3 damage); fixed fallback damage without multipliers or crits; allow abandonment in stalemate; once per round only after all cards exhausted; passing permits retention/refill; abandonment returns Casual to encounter checkpoint or ends Classic run, without extra rewards.
 
@@ -19,3 +19,10 @@ Named attacks, rank, element(s), exact base damage, effect text; rarity hidden, 
 - Q267: Natural ranks 1–9; owner selected B allowing higher ranks through upgrades/special effects, consistent with earlier decisions. Owner appended '1-9'; interpreted as natural range, not absolute cap. Confirm if needed before implementing higher ranks.
 - Q268: No voluntary downgrade.
 - Q269: No conditional card evolution; card upgrades via crates and rewards only.
+
+- Q270: Unlimited card upgrade levels, with increasingly powerful upgrades in Endless Mode; exact scaling TBD.
+- Q271: Upgrade-specific changes may affect base damage, debuff strength, rank or special effects.
+- Q274: Player chooses any owned card as upgrade target, subject to applicability of the upgrade; eligibility edge cases TBD.
+- Q275: Upgrade individual card instances independently, not every identical named copy.
+- Q276: Retain original card name; show level separately.
+- Q278: Some upgrades involve trade-offs rather than unconditional improvements.
