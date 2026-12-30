@@ -1,0 +1,6 @@
+# Localization and terminology
+ID LOC-SPEC-001 | Draft 0.1 | 2026-12-30
+Owner requests RESX for consistent wording, language management and character control. Neutral English source: alpha/resources/Strings.resx. Stable semantic keys, numbered placeholders, UTF-8, per-key character-budget comments; no runtime truncation of meaningful text. Build compiles string-only XML subset into bundled JS, no .NET runtime or engine decision. Current migration covers initial raid HUD/actions; remaining UI, content names/descriptions, logs, accessibility labels and errors need incremental migration. Approved flavour text preserved verbatim. For future locale files validate key/placeholder parity, fallback to neutral English, test expanded strings and Unicode graphemes, avoid clipping. Current validator counts Unicode code points in source values, not final formatted width; rendered width and placeholder expansion need separate tests. No translations claimed.
+
+## Glossary
+Chapter (formerly Ante), Raid (named area), Wave (group of enemies), Round (turn cycle), Combat Deck, Card Inventory, Draw pile, Spent pile, Equipment, Encyclopaedia, eShop, Burn, Shock, Chill, Drench, Frozen. Stable internal IDs and save compatibility independent of displayed words. Historical decision wording retained. New player-facing wording must use resource keys rather than duplicate literals.
