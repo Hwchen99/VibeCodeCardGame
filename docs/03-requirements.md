@@ -57,6 +57,8 @@ C = owner-confirmed direction; P = proposed engineering constraint. Baseline req
 No verification claim until evidence exists. Product changes require owner approval and updates to GDD, requirements and tests. See decision register for blockers.
 
 ## Scope reconciliation notice
-This controlled requirements baseline predates Q131–269. The later decisions are indexed in docs/07-decisions.md and their authoritative rules are in docs/14–20. FR-018/019/024/037 updated for direct conflicts; full new requirement IDs and acceptance tests must be allocated before corresponding implementation increments. No full production conformance claim.
+This controlled requirements baseline predates Q131–279. The later decisions are indexed in docs/07-decisions.md and their authoritative rules are in docs/14–20. FR-018/019/024/037 updated for direct conflicts; full new requirement IDs and acceptance tests must be allocated before corresponding implementation increments. No full production conformance claim.
 
 Q261–262 confirm minimum one card and no maximum deck size. Q263–269 acquisition, deck UI and upgrades require detailed traceability before implementation.
+
+Q270–279 card upgrade levels, per-instance changes, selection, visual treatment, resale and discovery require detailed traceability before their implementation increment.
