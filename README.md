@@ -1,6 +1,6 @@
 # VibeCodeCardGame
 
-**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.10 | **Documentation revision:** 0.5 (2026-12-30)
+**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.10 | **Documentation revision:** 0.6 (2026-12-30)
 
 A single-player finite-deck combat roguelike with ordered attack sequences, elemental reactions, absurd household equipment, zombie raids and safehouse e-shopping. Eight Antes form the standard run; endless play follows victory. Target: browser and cross-platform native builds from a shared codebase. Experimental browser and Android builds exist; production engine approval is pending.
 
@@ -26,15 +26,16 @@ Next: Android device feasibility and production engine approval, then M2 combat 
 
 | Document | Scope |
 |---|---|
-| [Weapons](docs/14-weapons.md) | Primary weapon passives and execution |
-| [Gear](docs/15-gear.md) | Equipment, slots, triggers and evolution |
+| [Weapons](docs/14-weapons.md) | Individual weapon records, effects, prices and logic |
+| [Gear](docs/15-gear.md) | Individual gear records, effects, prices and logic |
+| [Shared equipment mechanics](docs/21-equipment-mechanics.md) | General weapon and gear rules, slots and triggers |
 | [Cards and deck](docs/16-cards-and-deck.md) | Cards, combos and deck management |
 | [Layout and UI](docs/17-layout-and-ui.md) | Interface, counters and presentation |
 | [Game flow](docs/18-game-flow.md) | Encounters, progression and saves |
 | [Economy](docs/19-economy.md) | Currency, shop, crates and upgrades |
 | [Combat](docs/20-combat.md) | Elements and resolution |
 | [Audio](docs/10-audio-presentation.md) | Music and sound |
-| [Content catalogue](docs/13-content-catalogue.md) | Named content and item-specific values |
+| [Content catalogue](docs/13-content-catalogue.md) | Master content index and other concepts |
 | [M2 implementation plan](docs/12-combat-implementation-plan.md) | Development sequence and Android gate |
 
 ## Experimental builds
