@@ -46,3 +46,50 @@ body[data-layout=landscape] .homeactions{grid-template-columns:repeat(5,minmax(0
 @media(max-height:420px){.enemy-impact{min-height:23px;font-size:20px}.enemy-wrap .enemy svg{height:clamp(25px,10dvh,55px)}.hp-meter{height:15px;min-height:15px}.homeactions button svg{width:18px;height:18px}.homeactions button span{font-size:10px}.status-icon{font-size:13px;min-height:14px}}
 
 .status-icon svg,.player-impact svg{width:16px;height:16px;flex:none;vertical-align:middle}.player-impact svg{width:22px;height:22px}.hand{position:relative}.enemy-wrap .hp-label{white-space:normal;overflow-wrap:anywhere;line-height:1.05}.playerhp .hp-label{white-space:normal;overflow-wrap:anywhere;line-height:1.05}
+
+/* RAID-UI-19: explicit orientation, bounded arena, proportional cards. */
+body.inraid #raidheader{flex:0 0 auto;position:relative;z-index:2}
+body.inraid #combat{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+body.inraid #combat .arena{flex:1 1 0;min-height:0;overflow:hidden;gap:4px;padding:3px 4px 3px 22px;flex-direction:column;align-items:center;justify-content:space-between}
+body.inraid #combat .enemies{flex:1 1 0;min-height:0;align-items:flex-start;align-self:stretch;width:auto;overflow:hidden;padding:3px 0}
+body.inraid #combat .enemy-wrap{min-height:0;max-height:100%;min-width:0;justify-content:flex-start;gap:1px}
+body.inraid #combat .enemy-wrap .enemy{min-width:0;padding:2px;flex:0 1 auto;min-height:0}
+body.inraid #combat .enemy strong{font-size:clamp(10px,3vw,15px);line-height:1.15;max-width:100%;overflow-wrap:anywhere}
+body.inraid #combat .enemy-art{position:relative;width:fit-content;max-width:100%;margin:auto;flex:0 1 auto}
+body.inraid #combat .enemy-art svg{width:auto;max-width:100%;height:clamp(30px,12dvh,100px)}
+body.inraid #combat .enemy.selected::before,body.inraid #combat .enemy.selected::after{display:none}
+body.inraid #combat .enemy.selected .enemy-art::before{content:"";position:absolute;inset:-2px;border:1px solid var(--gold);border-radius:45%;pointer-events:none}
+body.inraid #combat .combatgear{flex:none;width:100%;max-width:440px;align-self:center}
+body.inraid #combat .handarea{flex:none;display:grid;grid-template-columns:minmax(0,1fr);gap:3px}
+body.inraid #combat .hand{padding:15px 4px 5px;align-items:flex-end;min-height:0;overflow-x:auto;overflow-y:hidden}
+body.inraid #combat .hand .card{--raid-card-h:clamp(96px,20dvh,150px);height:var(--raid-card-h);width:calc(var(--raid-card-h)*2/3);flex:0 0 calc(var(--raid-card-h)*2/3);aspect-ratio:2/3;min-width:0;max-width:none;min-height:0;transform:translateY(0);transition:transform .16s ease-out,border-color .16s,box-shadow .16s}
+body.inraid #combat .hand .card.selected{transform:translateY(-10px)}
+body.inraid #combat .hand .card strong{overflow-wrap:anywhere;line-height:1.05}
+body.inraid #combat .controls{min-width:0;align-self:stretch}
+body.inraid #combat .arena #drawer{left:0;top:40%;width:20px}
+@media(orientation:landscape){
+ body.inraid:not([data-layout=portrait]) #combat .arena{flex-direction:row;align-items:flex-start}
+ body.inraid:not([data-layout=portrait]) #combat .combatgear{width:34%;max-width:260px;align-self:flex-start}
+ body.inraid:not([data-layout=portrait]) #combat .handarea{grid-template-columns:minmax(0,1fr) clamp(76px,15vw,132px);grid-template-rows:auto auto}
+ body.inraid:not([data-layout=portrait]) #combat .queue{grid-column:1;grid-row:1}
+ body.inraid:not([data-layout=portrait]) #combat .hand{grid-column:1;grid-row:2}
+ body.inraid:not([data-layout=portrait]) #combat .controls{grid-column:2;grid-row:1/3;flex-direction:column;justify-content:center;gap:3px}
+ body.inraid:not([data-layout=portrait]) #combat .controls button{flex:1;min-height:27px;padding:3px;font-size:11px}
+ body.inraid:not([data-layout=portrait]) #combat .hand .card{--raid-card-h:clamp(83px,34dvh,145px)}
+ body.inraid:not([data-layout=portrait]) #combat .enemy-art svg{height:clamp(25px,9dvh,75px)}
+}
+body.inraid[data-layout=landscape] #combat .arena{flex-direction:row;align-items:flex-start}
+body.inraid[data-layout=landscape] #combat .combatgear{width:34%;max-width:260px;align-self:flex-start}
+body.inraid[data-layout=landscape] #combat .handarea{grid-template-columns:minmax(0,1fr) clamp(70px,15vw,132px);grid-template-rows:auto auto}
+body.inraid[data-layout=landscape] #combat .queue{grid-column:1;grid-row:1}
+body.inraid[data-layout=landscape] #combat .hand{grid-column:1;grid-row:2}
+body.inraid[data-layout=landscape] #combat .controls{grid-column:2;grid-row:1/3;flex-direction:column;justify-content:center;gap:3px}
+body.inraid[data-layout=landscape] #combat .controls button{flex:1;min-height:27px;padding:3px;font-size:11px}
+body.inraid[data-layout=landscape] #combat .hand .card{--raid-card-h:clamp(83px,34dvh,145px)}
+@media(max-height:420px){body.inraid #combat .enemy-impact{min-height:18px;font-size:17px}body.inraid #combat .enemy strong{font-size:11px}body.inraid #combat .enemy-art svg{height:clamp(25px,9dvh,55px)}body.inraid #combat .statuses{min-height:12px}body.inraid #combat .hand .card strong{font-size:9px}}
+.raid-feedback-layer{position:fixed;inset:0;z-index:6;pointer-events:none;opacity:0}
+.raid-feedback-layer.heal-edge{background:radial-gradient(ellipse,transparent 55%,#58d17a66);animation:raid-feedback .48s ease-out}
+.raid-feedback-layer.electric-flash{background:radial-gradient(ellipse,transparent 20%,#fff3);animation:raid-feedback .20s ease-out}
+@keyframes raid-feedback{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.raid-feedback-layer{display:none!important}}
+body.instant .raid-feedback-layer{display:none!important}
