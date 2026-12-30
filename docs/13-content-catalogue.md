@@ -115,3 +115,15 @@ All upgrades are run-scoped, not permanent account stat progression, consistent 
 - Q218: Shop special events may be random or triggered by equipment/upgrades.
 - Q219: No ordinary gold cap in Endless Mode; use large-number representation as needed.
 - Revised GEAR-005 Ugly Necklace: persists for two consecutive shop visits only (interpreting owner '2 rounds' in shop-refresh context), then listing removed if unsold. Effect and price TBD.
+
+## Approved economy rules (Q220–229)
+- Q220: Starting currency balance depends on selected starter package.
+- Q221: Base raid reward plus individual enemy defeat rewards; payout timing TBD.
+- Q222: Round-efficiency bonuses only through selected raids or equipment effects.
+- Q223: Overkill/excess-damage rewards only through specific equipment or upgrades.
+- Q224: Banking upgrades have item-specific interest rates and caps.
+- Q225: No borrowing or debt system.
+- Q226: Zero currency has no universal penalty beyond purchasing constraints; specific equipment may benefit from zero balance.
+- Q227: GEAR-006 Empty Wallet: x2 outgoing damage while currency balance is exactly zero. Flavour: Nothing left to lose. Eligible damage sources and evaluation phase TBD.
+- Q228: Currency represented as surviving digital bank balance (replaces gold-coin presentation); exact currency name/symbol TBD. No real-money transactions.
+- Q229: Exceptionally large currency rewards possible through rare events and economy synergies.
