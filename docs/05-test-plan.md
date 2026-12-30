@@ -76,3 +76,11 @@ Run suite on PR; report counts and failures, seed/reproduction data, unrun tests
 | T35 | Tap reveals contextual sorting/manage actions; hover/long press shows mechanical and flavour, including exact Arrh9 text; no accidental move; capacity/overflow/disabled rules preserved. |
 | T36 | Dedicated deck editor stacks sections in portrait and shows independently scrolling side-by-side grids in landscape. Tap transfers exactly one instance immediately with visible +/− cues; hover/long press does not transfer. Shared filters preserve membership/ownership, automatic sorting remains, Back retains changes without Save/confirmation, duplicates remain distinct, temporary empty deck allowed but departure blocked, stats valid. |
 | T37 | Encyclopaedia navigation and discovery pages, silhouettes and hidden rarity/effects, highest discovered upgrade and variants; discovery persists independently of run ownership. Loaner access must not falsely unlock content. |
+
+## Raid header and localization checks
+| ID | Scenario |
+|---|---|
+| T38 | Standard two-wave and solo/boss one-wave Alpha encounter, Chapter label, raid-area header, current/completed/upcoming segments, rotation and save/reload; verify no invented campaign progress. |
+| T39 | Resource build validates duplicate keys and character budgets, offline bundle resolves keys; future translation key/placeholder parity, long text, Unicode, and layout tests pending. |
+
+PR #14 initial CI 52780134882 failed browser smoke: Attack button overflow after landscape-to-portrait switch (x=181.83, width=330.84 at 360px viewport). Mobile WASM spike 52780134914 passed. Grid minimum-width fix submitted; rerun evidence pending.
