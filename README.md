@@ -1,6 +1,6 @@
 # VibeCodeCardGame
 
-**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.9 | **Documentation revision:** 0.3 (2026-12-30)
+**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.10 | **Documentation revision:** 0.4 (2026-12-30)
 
 A single-player finite-deck combat roguelike with ordered attack sequences, elemental reactions, absurd household equipment, zombie raids and safehouse e-shopping. Eight Antes form the standard run; endless play follows victory. Target: browser and cross-platform native builds from a shared codebase. No engine has been approved and no game code exists in this baseline.
 
@@ -20,4 +20,4 @@ A single-player finite-deck combat roguelike with ordered attack sequences, elem
 | [Contributing](CONTRIBUTING.md) | Development workflow |
 | [Changelog](CHANGELOG.md) | Change history |
 
-Next: resolve residual combat edge cases and perform a Rust/WASM web feasibility spike; no engine commitment No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
+Next: mobile-first Rust/WASM feasibility spike; see docs/09-mobile-spike.md. Stack not finalized No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
