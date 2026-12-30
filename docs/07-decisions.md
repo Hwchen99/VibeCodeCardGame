@@ -1,0 +1,41 @@
+# Decision register
+ID DEC-001 | Revision 0.1 | 2026-12-30
+Source: owner discussion through Q81. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+
+| ID | Status | Decision |
+|---|---|---|
+| D01 | Accepted | Combat + combo roguelike; precommitted ordered sequence up to five. |
+| D02 | Accepted | Finite deck, free home assembly, unrestricted size. |
+| D03 | Accepted | Retain five, unused return bottom, spent not recycled automatically, recovery gear, unexecuted not spent. |
+| D04 | Accepted | Four elements, neutral physical, equal-stack automatic oldest-first reactions, no natural decay, dual self-reactions. |
+| D05 | Accepted | Rank/element, hidden card rarity, no attack type, exact damage, no miss, gear crit. |
+| D06 | Accepted | Independent multiplicative combos, whole sequence bonus, no ordinary outgoing cap/sequence leveling. |
+| D07 | Accepted | No defense cards; gear survival; frozen player cards, anti-lock, incoming caps, selected resistance. |
+| D08 | Accepted | 1+3 slots, duplicate gear, expansion, left-right reorder, bounded nested triggers, temporary/destructible gear. |
+| D09 | Accepted | Zombie heist, household objects, full heal/restock, linear 8 Antes, skips, no farming. |
+| D10 | Accepted | Themed e-shopping, direct items, gold, no rerolls, resale profits, interest, branching upgrades. |
+| D11 | Accepted | Casual/Classic, current encounter retry, achievements/unlocks, endless continuation/separate mode. |
+| D12 | Accepted | Unlimited normal rounds/pass/sustain, fallback 1–3, boss escalation/heal counters. |
+| D13 | Accepted | First eight Antes readable, endless astronomical, fast animations. |
+| D14 | Proposed | Seeded saves and fixed package contents. |
+| D15 | Proposed | Hand 8, starter deck 24, HP 100, base damage 10–25, reserve slots 5. |
+| D16 | Proposed | Bank/wallet rationale; +1 per 5 gold capped at 5; no skip/retry interest. |
+
+## Open questions
+| ID | Question | State |
+|---|---|---|
+| O01 | Q82 rank domain; Q83 rank vs damage; Q84 combo length; Q85 partial sequences | Open |
+| O02 | Q86 hand sorting/position; Q87 early kill multiplier; Q88 wave transitions | Open |
+| O03 | Q89 refill; Q90 opening redraw; Q91 active weapon | Open |
+| O04 | Q92 gear rarity; Q93 overflow; Q94 evolution; Q95 cursed locking | Open |
+| O05 | Q96 location order; Q97 objectives; Q98 character vs starter package | Open |
+| O06 | Damage order/rounding, incoming cap, large-number representation | Blocker |
+| O07 | Reactions, dual-element sequence matching/order, freeze duration/guard, tick/tie-break | Blocker |
+| O08 | Exhaustion, fallback, retargeting, stalemate, cooldown/exhaust distinctions | Blocker |
+| O09 | Gear trigger limits, temporary slot shrink, reserve swaps | Open |
+| O10 | Gold prices/rewards, crate selection, skip rewards, upgrades | Open |
+| O11 | Engine, platform matrix, save migration/performance | Blocker |
+| O12 | Title, art, license, provenance, release strategy | Open |
+
+## ADR format
+ID/title, date, status (proposed/accepted/superseded), context, options, decision, consequences, linked requirements/tests, owner approval. Keep history; do not silently overwrite accepted choices.

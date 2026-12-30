@@ -1,0 +1,33 @@
+# Software architecture description
+ID SAD-001 | Revision 0.1 | Proposed | 2026-12-30
+
+## Context and concerns
+Single-player local client, browser/native desktop, mobile planned. Player: responsiveness, accessibility, save integrity. Developer: deterministic testing, extensible content, platform parity. No live commerce or backend required initially.
+
+```mermaid
+flowchart TD
+ UI[Presentation and input] --> CMD[Validated commands]
+ CMD --> CORE[Simulation core]
+ CORE --> EVT[Ordered domain events]
+ EVT --> UI
+ CORE --> DATA[Validated content catalog]
+ CORE --> RNG[Seeded RNG streams]
+ CORE --> NUM[Large-number abstraction]
+ CORE --> SAVE[Versioned snapshots]
+ SAVE --> PLATFORM[Platform storage adapters]
+```
+
+## State and interfaces
+RunState: seed, content version, mode, Ante/raid, gold, card collection/deck, gear instances/storage, shop listings/checkpoint. CombatState: player/enemies, intentions, draw/hand/spent, retention, status application order, trigger counters, wave, pending effects, RNG state. Content definitions: Card, Gear, Enemy, Reaction, Encounter, ShopListing. Stable instance IDs, immutable definitions, mutable instance data. Commands: StartRaid, CommitSequence, PassTurn, RetainCards, ReorderGear, PurchaseListing, LoadCheckpoint. UI consumes events; never mutates damage or RNG.
+
+## Runtime contract (proposed)
+Validate command, snapshot committed sequence and gear order, evaluate combinations, resolve cards and targets in order, apply damage/status/reactions and bounded gear events, enemy phase, retention/draw, stable checkpoint. Exact subphase order, rounding, early kill and dual-element rules need approval. Use deterministic tie-breaks, event queue, per-item and global trigger budgets; no unbounded recursion. Ensure card conservation and slot capacity invariants. Preview uses cloned state or analytical estimate, never reveals hidden rolls or exact hidden enemy intent.
+
+## Persistence
+Versioned snapshots; persist RNG and generated listing contents. Atomic writes or recoverable prior generation; validate before replacing live state. Casual rollback replaces state, not merges rewards; Classic death persists terminal state. Browser quota/eviction handling, native filesystem errors. Export/import candidate; no cloud initially. No arbitrary script execution from content or saves.
+
+## Technology and deployment
+Engine not selected. Godot/GDScript and web-first TypeScript shortlisted; Unity and Defold alternatives. Prototype browser/native export, touch, storage, testability, licenses, large-number arithmetic before engine ADR. Numeric abstraction must specify range, rounding, serialization and comparison; candidate arbitrary precision or mantissa/exponent. Define CI and supported platform matrix after spike.
+
+## Quality tactics
+Independent combat/shop/loot RNG streams; immutable definitions; effect registry; seeded fixtures, invariant tests, simulation balancing; dependency/asset license review. Frame timing must not influence outcomes.

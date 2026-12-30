@@ -1,0 +1,2 @@
+# Contributing
+Read AGENTS.md, README.md and decision register. This is pre-production. Owner approval required for gameplay decisions and engine selection. Use a feature branch, focused conventional commits, and a PR with motivation, requirements/decisions, test evidence, documentation and platform/save impact. Never force-push, commit secrets or overwrite unrelated work. Report unrun tests. Check dependency and asset licenses. Project license not selected; no implied grant is made here.
