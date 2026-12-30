@@ -268,3 +268,6 @@ Two visible deck/inventory sections replace separate-tab proposal. Tap transfers
 
 ## Additional v0.3 corrections (owner, 2026-12-30)
 Replace Ante with Chapter; raid title shows area rather than game name, display wave progress. Centralize language/terminology and character budgets in RESX. See FLOW-SPEC-001, UI-SPEC-001 and LOC-SPEC-001; FR-057–058/T38–39. Alpha area names provisional; initial resource migration partial. No progression or production engine change.
+
+## Language clarification (owner, 2026-12-30)
+Owner clarifies that RESX was an example, not a required file format. Approved direction is player comprehension, standardized terminology and descriptions, and localization readiness. See LOC-SPEC-001 rev 0.2. Existing RESX experiment may remain; no production format decision. Apply review in subsequent implementation increments.
