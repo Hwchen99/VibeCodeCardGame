@@ -10,11 +10,11 @@ Compact Chapter / Round / area line, wave bar beneath; HP upper right, Settings 
 ![Raid landscape](raid-landscape.svg)
 
 ## Safehouse portrait (Q290)
-No standalone title header; Settings in main navigation.
+No standalone title header; Settings in main navigation with icon and visible label (Q291 orientation-specific layout).
 ![Safehouse portrait](home-portrait.svg)
 
 ## Safehouse landscape (Q290)
-No standalone title header; Settings in main navigation.
+No standalone title header; Settings in main navigation with icon and visible label (Q291 orientation-specific layout).
 ![Safehouse landscape](home-landscape.svg)
 
 ## Deck editor portrait
@@ -44,4 +44,9 @@ Static frames illustrate the intended state cues, not actual motion or audio.
 ## Raid drawer (Q290)
 ![Raid drawer](raid-drawer.svg)
 
-Settings is a drawer section; the two columns illustrate navigation and selected view, not a requirement to display both simultaneously on small screens.
+Single-step drawer: top tabs, selected cards/log/options below. Two alternative tab states illustrated, not simultaneous panels. No nested menu or additional Back step.
+
+## Debuff icon inspection (RAID-UI-18)
+![Status icons](status-icons.svg)
+
+Icon mappings are proposals. Stack counts are actual values; long press, hover or accessible equivalent reveals exact localized name.
