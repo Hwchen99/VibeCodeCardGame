@@ -262,3 +262,6 @@ Owner reviewed actual v0.2 portrait/landscape screenshots and approved capture o
 
 ## Safehouse playtest feedback after Q285 (2026-12-30)
 Owner requests outline/black style, landscape setting, flat standardized equipment slots, reduced navigation without standalone Upgrades, dedicated Encyclopaedia pages, dedicated filtered deck page, and tap-to-sort versus hover/long-press inspection. See HOME-UI-01–07 in UI-SPEC-001 and CARD-SPEC-001 deck page; FR-053–056 / T34–37. Proposed exact navigation/filter/category details await review. Empty point 8 not interpreted. Implementation hold remains; Q286 unused.
+
+## Deck editor refinement (owner accepted 2026-12-30)
+Two visible deck/inventory sections replace separate-tab proposal. Tap transfers individual cards immediately, hover/hold inspects, filters affect both sections, Back retains changes, portrait stacked and landscape side by side. See CARD-SPEC-001, HOME-UI-06, FR-055/T36. No implementation authorization; Q286 unused.
