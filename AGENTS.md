@@ -1,9 +1,9 @@
 # Agent instructions
-Revision 0.6 | 2026-12-30 | Owner: repository maintainer
+Revision 0.7 | 2026-12-30 | Owner: repository maintainer
 
 ## Start every session
 1. Read README.md, docs/07-decisions.md, docs/03-requirements.md and docs/06-roadmap.md.
-2. Read the GDD index, relevant subsystem specifications (docs/14–20), audio specification if applicable, catalogue and architecture; inspect current repository state. Never assume it is empty.
+2. Read the GDD index, relevant item registers and subsystem specifications (docs/14–21), audio specification if applicable, catalogue and architecture; inspect current repository state. Never assume it is empty.
 3. Identify the next approved task. Ask the owner about blocking design choices; do not silently finalize gameplay.
 4. Make small, testable changes linked to requirement IDs. Update decisions, requirements, tests and documentation together.
 5. Report changed files, actual test results, unrun tests, residual risks and next action.
@@ -22,7 +22,7 @@ Finite deck; no automatic recycling of spent cards; free deck building at home; 
 Do not choose an engine without owner approval. Separate simulation, content, UI and persistence. Use deterministic seeded RNG with independent streams; previews must not consume RNG or mutate live state. Use reusable data-driven effects, stable IDs and bounded trigger resolution. Establish large-number arithmetic before combat implementation. Keep the public repository free of secrets, private account data, unlicensed assets and unnecessary dependencies. No real-money shopping. Never force-push or overwrite unrelated changes. Never claim tests passed without executing them.
 
 ## Workflow
-Use feature branches and PRs after initial documentation baseline; prefer conventional commits. Record each product decision in its owning subsystem specification and index it in the decision register. Named item concepts and item-specific values belong in the catalogue. Avoid duplicate authoritative rules; cross-link instead. Record architectural changes in ADRs. Reconcile requirements and tests before implementing changed rules. Definition of done: requirement trace, tests and evidence, current docs, review of save compatibility and platform impact. No engine or license approved yet.
+Use feature branches and PRs after initial documentation baseline; prefer conventional commits. Record each product decision in its owning subsystem specification and index it in the decision register. Weapon and gear item details belong in registers 14 and 15; general rules in 21. Catalogue 13 indexes those items and holds other content until dedicated registers exist. Always use the structured item record in content-intake skill; do not invent prices or flavour approval. Avoid duplicate authoritative rules; cross-link instead. Record architectural changes in ADRs. Reconcile requirements and tests before implementing changed rules. Definition of done: requirement trace, tests and evidence, current docs, review of save compatibility and platform impact. No engine or license approved yet.
 
 ## Next task
 Q141 Android feasibility: CI build passed (run 52738073602); actual device installation, offline play, saves and audio remain unverified. Production engine approval pending owner decision. Then execute M2 plan (docs/12-combat-implementation-plan.md). Q134–259 are indexed in docs/07-decisions.md and owned by subsystem docs. Q260–269 unanswered; do not assume approval. Keep original browser lab available. Maintain PR workflow and do not claim unverified tests.
