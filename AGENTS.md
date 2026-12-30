@@ -32,3 +32,5 @@ Merged Combat Alpha PR #9; CI 52762346916 passed 23 tests and mobile-width Chrom
 
 ## Current owner hold (2026-12-30)
 Raid screen v0.3 requirements recorded in UI-SPEC-001 / AV-001, FR-049–052 and T30–33. Owner explicitly requests documentation first and no implementation changes. Do not begin v0.3 coding, CSS, SVG, deployment or gameplay changes until further explicit owner authorization. Scope raid screen only; preserve v0.2 earnings popup. Q286 remains unused.
+
+Home feedback HOME-UI-01–07, FR-053–056 and T34–37 also captured under the same documentation-only hold. Do not implement home/deck/encyclopaedia polish until explicitly authorized; treat as separate acceptance increment from raid polish. Earlier home tap inspection and standalone Upgrades navigation superseded by latest owner feedback.
