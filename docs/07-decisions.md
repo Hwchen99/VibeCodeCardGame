@@ -1,6 +1,6 @@
 # Decision register
-ID DEC-001 | Revision 0.2 | 2026-12-30
-Source: owner discussion through Q98. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+ID DEC-001 | Revision 0.3 | 2026-12-30
+Source: owner discussion through Q120. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -32,6 +32,17 @@ Source: owner discussion through Q98. Accepted direction does not imply final nu
 | D22 | Q91–95 | Primary weapon passives + fallback; hidden gear rarity; temporary home overflow; conditional evolution and cursed locking permitted. |
 | D23 | Q96–98 | Standard locations randomized by tier, Endless player choice; elimination MVP; one survivor, selectable starting packages. |
 
+## Round 9 accepted decisions
+| ID | Source | Decision |
+|---|---|---|
+| D24 | Q99–103 | Gradual rank damage in Antes 1–8, aggressive post-game; moderate sequence scaling; matching ranks first (prototype interpretation), consecutive premium, neutral matching bonus and gear wildcard. |
+| D25 | Q104–109 | Burn damage/healing reduction; Shock all damage; Chill consumes threshold; ordinary stunlock allowed, selected resistance; Drench minimum 1 damage; six proposed reactions approved. |
+| D26 | Q110–114 | Explicit damage-source gear eligibility; dual elements both gear bonuses, one element per combo position; debuff before damage; Burn before affected action; leftmost surviving retarget. |
+| D27 | Q115 | Ordered internal resolution, detailed/instant presentation. No live calculated damage counter interpreted; confirm exact preview scope. |
+| D28 | Q116–117 | Fixed fallback, no multiplier/crit; player may abandon stalemate. |
+| D29 | Q118–119 | Capacity overflow stays active until home; reserve swapping only at home or via explicit gear. |
+| D30 | Q120 | Rust/WASM + TypeScript + HTML/CSS feasibility test authorized only; stack decision pending. |
+
 ## Open questions
 | ID | Question | State |
 |---|---|---|
@@ -40,12 +51,12 @@ Source: owner discussion through Q98. Accepted direction does not imply final nu
 | O03 | Q89 refill; Q90 opening redraw; Q91 active weapon | Closed by D17–D23 |
 | O04 | Q92 gear rarity; Q93 overflow; Q94 evolution; Q95 cursed locking | Closed by D17–D23 |
 | O05 | Q96 location order; Q97 objectives; Q98 character vs starter package | Closed by D17–D23 |
-| O06 | Damage order/rounding, incoming cap, large-number representation | Blocker |
-| O07 | Reactions, dual-element sequence matching/order, freeze duration/guard, tick/tie-break | Blocker |
-| O08 | Exhaustion, fallback, deterministic retarget selection, stalemate, cooldown/exhaust distinctions | Blocker |
-| O09 | Gear trigger limits, temporary slot shrink, reserve swaps, curse/evolution edge cases | Open |
+| O06 | Exact gear/damage subphase order, rounding, incoming cap, large-number representation and coefficients | Blocker |
+| O07 | Reaction coefficients, dual-element application order, player freeze duration/guard, tie-break | Blocker |
+| O08 | Fallback activation frequency, abandonment consequences, cooldown/exhaust distinctions | Blocker |
+| O09 | Gear trigger limits and curse/evolution edge cases | Open |
 | O10 | Gold prices/rewards, crate selection, skip rewards, upgrades | Open |
-| O11 | Engine, platform matrix, save migration/performance | Blocker |
+| O11 | Rust/WASM spike acceptance, engine approval, platform matrix, save migration/performance | Blocker |
 | O12 | Title, art, license, provenance, release strategy | Open |
 
 ## ADR format
