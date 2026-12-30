@@ -1,5 +1,5 @@
 # Verification and validation plan
-ID VVP-001 | Revision 0.5 | Planned | 2026-12-30
+ID VVP-001 | Revision 0.6 | Planned | 2026-12-30
 
 Unit, property/invariant, integration, seeded balance simulations, browser/native smoke and manual playtests. Record build SHA, content version, platform, seed, commands, expected/actual, pass/fail and defects. This plan describes planned production/demo tests. Existing feasibility tests are separate; Merged Combat Alpha CI run 52762346916 passed 23 engine tests and mobile-width Chromium smoke; actual-device validation remains pending.
 
@@ -60,3 +60,11 @@ Run suite on PR; report counts and failures, seed/reproduction data, unrun tests
 | T27 | Portrait and landscape phone viewports: hand and actions visible without page scrolling, rotation preserves state, drawers independently scroll, background disabled remains readable. |
 | T28 | Home inspection exposes both descriptions, combat inspection mechanical only, tap reorder and long press work without unintended actions; slots reflect actual capacity, errors clear on valid departure. |
 | T29 | Victory reward rows sum to credited total, no duplicate payout on reload/skip/continue, failed raid no earnings, speed and audio settings respected. |
+
+## Raid screen polish v0.3 acceptance (planned, not executed)
+| ID | Scenario / acceptance |
+|---|---|
+| T30 | Test portrait, short landscape with browser chrome, desktop and orientation setting/fallback. Black background, outline art, no overlap between enemy HP, hand and actions; no vertical raid page scroll. Compare screenshots against concept composition; owner visual acceptance required. |
+| T31 | Target switch and retarget visibility; card lift/order/clear/retention; hover and touch long press without accidental selection; equipment tap sorting without Info button; left-edge drawer card thumbnails, no draw-order leakage; animated open/close vs instant. Inspection does not change saved simulation state or RNG. |
+| T32 | Replay ordinary hit, dual/reaction hit, critical, reaction-killed card, freeze and Burn events. Confirm actual resolved damage numbers, affected enemy shake/red flash, screen shake only on landed critical, brief freeze dim and left/right red Burn gradients. Check no obscured controls, bounded effects and reduced-motion/instant static alternatives. Verify 0.5x/1x/2x playback and exact BigInt values. Burn persistence and freeze target scope require resolution before final acceptance. |
+| T33 | Regression: identical seed/commands at all speeds, save/reload and rotation, unchanged reward popup and single payout; failed/abandoned raid no earnings. No safehouse or economy changes. Test exact deployed artifact and real Android browser; report actual evidence separately from CI. |
