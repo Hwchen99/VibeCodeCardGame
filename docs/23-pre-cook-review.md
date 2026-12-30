@@ -1,0 +1,27 @@
+# Pre-cook review: post-v0.3 refinement
+ID REVIEW-001 | Revision 0.1 | 2026-12-31 | Documentation review; implementation not authorized
+
+## Baseline and review scope
+PR #14 merged bf67bca7c7df9ecaed0b3873b81bab97e8e8fa1e12d71a3c91f475604234db6c. Final PR Combat Alpha 52782120409 and Mobile WASM spike 52782120451 succeeded. Owner provided portrait/landscape screenshots and feedback; not complete actual-device acceptance. PR #15 is design-only. Reviewed README, AGENTS, charter, GDD, requirements, architecture, test plan, roadmap, decision register, governance, AV, engine comparison, M2 plan, catalogue, item registers, cards, UI, flow, economy, combat, equipment rules, localization, UI gallery, contribution guide, changelog, Alpha README and selected current code. Review focused on next increment and cross-document consistency, not exhaustive proof of all historical decisions, every item variant or all production requirements.
+
+## Confirmed implementation scope (after owner authorization)
+| Requirement | Work | Test |
+|---|---|---|
+| FR-059 | Compact Chapter/Round/area header and wave bar; HP/balance upper right, status beneath, gear placement by orientation. | T40 |
+| FR-060 | Preserve hand anchor during selection and UI rerenders. | T41 |
+| FR-061 | Exact growing damage numbers outside art, numeric enemy HP inside smoothly draining bar. | T42 |
+| FR-062 | Q286–289 incoming hit severity, debuffs, exact heavy thresholds, low HP, orange-red Burn and concurrent warning placement. | T43 |
+| FR-063 | Working centralized resource infrastructure and localized touched raid/UI descriptions, glossary, expanded text and migration inventory. | T44 |
+| FR-064 | Raid drawer Settings; headerless safehouse with Settings in navigation, shared preferences. | T45 |
+
+## Findings and implementation risks
+- Active Ante terminology corrected to Chapter in overview, roadmap, architecture, cards, SRS and test plan. Historical decisions retained. Internal identifiers must not be renamed merely for localization.
+- Prior header/settings layouts and red Burn guidance superseded. Static portrait/landscape and incoming feedback/drawer references updated; no pixel-perfect rendering or animation validation performed.
+- Current UI rebuilds combat HTML on render, plausibly resetting hand scroll. Confirm root cause with a failing regression before changing behavior.
+- Current transition playback starts with final state and temporarily restores previous enemy snapshots. Current event type has optional hpAfter but lacks a comprehensive before/after/max HP, incoming loss, wave identity and structured status contract. Inspect actual event producers and save/load before modifying; add stable ordered event data without changing combat arithmetic. Prevent cross-wave misattribution and false heavy hits.
+- Current localized strings cover only part of HUD/actions. Status text and drawer still contain hardcoded English; RESX converter is a restricted XML subset, not production locale handling. Implement robust validation, fallback and templates; do not parse translated event text. Audit all Alpha strings; remaining migration gaps documented. No locale list or production resource format approved.
+- Existing discovery, economy and campaign are experimental/incomplete. Keep out of scope except approved navigation and localization changes. Preserve reward payout and popup.
+- Critical-HP breathing BGM is future music scope; exact timing and lost-HP trail remain visual proposals. Freeze target distinction and classification of heavy tick/reaction damage remain open presentation refinements, not blockers for approved ordinary/critical cases.
+
+## Before coding
+Merge/review PR #15 and obtain explicit owner authorization. Read owning specifications and current code, confirm branch state, add regression fixtures and test exact event data/scroll behavior. Implement in coherent small increments; run engine, build/offline, browser viewport and localization checks. Inspect actual device and reduced motion/audio where feasible; report unrun checks, no deployment or device claim from CI alone. Do not change production engine, balance, save contract or hidden discovery rules without approval. Q291 next unused.
