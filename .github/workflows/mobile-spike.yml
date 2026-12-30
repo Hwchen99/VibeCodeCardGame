@@ -30,6 +30,12 @@ jobs:
           node --input-type=module -e "import fs from 'node:fs'; import init,{replay_probe} from './spike/web/pkg/zombie_spike.js'; await init({module_or_path:fs.readFileSync('./spike/web/pkg/zombie_spike_bg.wasm')}); if(JSON.stringify(JSON.parse(replay_probe()))!==JSON.stringify(JSON.parse(fs.readFileSync('/tmp/native-replay.json','utf8')))) throw Error('Replay mismatch');"
       - name: Compare TypeScript and WASM fixtures
         run: node spike/web/parity.mjs
+      - name: Build and test Combat Alpha
+        run: |
+          node alpha/build.mjs
+          node --test alpha/engine.test.mjs
+          mkdir -p spike/web/alpha
+          cp -R alpha/dist/. spike/web/alpha/
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
