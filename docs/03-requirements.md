@@ -114,5 +114,5 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. PR #14 implemented an 
 ## v0.3.2 requirements
 - FR-066: RAID-UI-19 orientation, bounded arena, rectangular cards and identity-preserving animation (T47).
 - FR-067: AV-002 healing, electric cooldown, stepped impact and defensive presentation (T48).
-- FR-068: exact BigInt tenths, versioned migration and unchanged currency (T49).
+- FR-068: exact whole-number BigInt, unchanged v1 save compatibility and currency (T49).
 - FR-069: Ugly Necklace flat modifiers and Rusty/Broken Pipe lifecycle (T50); Plumber Zombie concept and provisional sandbox fixture only (T51).
