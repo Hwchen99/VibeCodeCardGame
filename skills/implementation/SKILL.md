@@ -8,3 +8,6 @@ description: Implement approved Zombie Heist mechanics in milestone order with d
 3. Implement smallest coherent increment, with deterministic tests covering normal cases, boundary values, invalid commands, save/reload, counter reset, duplicates, boss overrides and event order as applicable. Keep UI mobile-first; preserve approved speed, audio and accessibility controls.
 4. Run relevant local/CI checks, distinguish actual results from unrun checks, diagnose failures without disabling tests. For browser or Android changes verify relevant builds and device smoke evidence; build success is not device acceptance.
 5. Update owning docs, requirements, test evidence and changelog; use feature branch and PR, never overwrite unrelated work. Report files, test results, risks and next owner action. Do not merge without owner approval.
+
+## Language and localization gate
+Read docs/22-localization.md for every UI/content increment. Review touched player-facing terms, description accuracy, dynamic parameters, stable keys/placeholders, layout at supported viewports and accessibility. Record coverage and untranslated/migration gaps. Resource format is not mandated; do not rewrite functioning resource infrastructure solely for format preference. No claim of localization or player comprehension testing without evidence.
