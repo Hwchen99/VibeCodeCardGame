@@ -7,7 +7,7 @@ const browser=await chromium.launch({headless:true});
 try{
  const page=await browser.newPage({viewport:{width:360,height:780},isMobile:true,hasTouch:true});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
- const url=pathToFileURL(resolve('alpha/dist/combat-alpha-offline.html')).href;
+ const url=pathToFileURL(resolve('alpha/dist/index.html')).href;
  await page.goto(url);
  const within=async selector=>{const b=await page.locator(selector).boundingBox();assert(b&&b.x>=-1&&b.y>=-1&&b.x+b.width<=page.viewportSize().width+1&&b.y+b.height<=page.viewportSize().height+1,selector+' outside viewport '+JSON.stringify(b))};
  const noOverflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&document.documentElement.scrollHeight<=innerHeight+1),'page overflow');

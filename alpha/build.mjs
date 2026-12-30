@@ -7,3 +7,7 @@ if(/^\s*(?:import|export)\s/m.test(script))throw Error('Unexpected module syntax
 const html=read('index.html').replace('<link rel="stylesheet" href="./style.css">','<style>'+read('style.css')+'</style>').replace('<script type="module" src="./ui.js"></script>',()=>'<script>(()=>{\n'+script.replace(/<\/script/gi,'<\\/script')+'\n})();</script>');
 new Function(script); // compile-only syntax validation of combined local modules
 fs.writeFileSync(new URL('combat-alpha-offline.html',dist),html);
+
+// Publish the same verified self-contained document at the primary Pages entry.
+// Atomic HTML prevents mixed cached CSS/JS versions while retaining the same save origin.
+fs.writeFileSync(new URL('index.html',dist),html);
