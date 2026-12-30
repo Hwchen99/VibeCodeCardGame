@@ -127,3 +127,15 @@ All upgrades are run-scoped, not permanent account stat progression, consistent 
 - Q227: GEAR-006 Empty Wallet: x2 outgoing damage while currency balance is exactly zero. Flavour: Nothing left to lose. Eligible damage sources and evaluation phase TBD.
 - Q228: Currency represented as surviving digital bank balance (replaces gold-coin presentation); exact currency name/symbol TBD. No real-money transactions.
 - Q229: Exceptionally large currency rewards possible through rare events and economy synergies.
+
+## Approved economy rules (Q230–239)
+- Q230: Currency denominated in dollars ($), represented as surviving digital bank balance; no real-money transactions.
+- Q231: Raid-earned rewards credited only after successful raid completion, including individual enemy rewards.
+- Q232: Failed or abandoned raids pay no rewards, including Casual retries.
+- Q233: GEAR-007 Piggy Bank: earn $1 per completed combat round, payable after successful raid completion.
+- Q234: Income-generating equipment has item-specific maximum payout per raid to prevent farming; Piggy Bank cap TBD.
+- Q235: GEAR-008 eShop Member Card: 5% discount on shop purchases while equipped. Replaces proposed cashback card (not approved).
+- Q236: Discounts stack multiplicatively; integer currency rounding and eligible listing categories TBD.
+- Q237: Minimum purchase price $1 after discounts; no free shop gifts.
+- Q238: Economy equipment occupies ordinary equipment slots.
+- Q239: Raid reward breakdown animated sequentially with musical feedback respecting playback speed; instant mode summarizes. Presentation cannot change reward calculation.
