@@ -1,5 +1,5 @@
 # Agent instructions
-Revision 0.2 | 2026-12-30 | Owner: repository maintainer
+Revision 0.3 | 2026-12-30 | Owner: repository maintainer
 
 ## Start every session
 1. Read README.md, docs/07-decisions.md, docs/03-requirements.md and docs/06-roadmap.md.
@@ -18,4 +18,4 @@ Do not choose an engine without owner approval. Separate simulation, content, UI
 Use feature branches and PRs after initial documentation baseline; prefer conventional commits. Record product changes in the decision register and architectural changes in ADRs. Definition of done: requirement trace, tests and evidence, current docs, review of save compatibility and platform impact. No engine or license approved yet.
 
 ## Next task
-Q82–98 are accepted. Resolve remaining blocking combat questions in docs/07-decisions.md. Then propose and obtain approval for an engine/export spike. Do not start full production yet. Do not assume access to prior chats; this repository is the durable project record.
+Q99–120 accepted; see D24–D30. Resolve remaining combat edge cases and perform the approved Rust/WASM + TypeScript + HTML/CSS feasibility test only. Do not commit to the stack or start full production until owner approves results. No live calculated sequence damage counter (interpretation pending confirmation). Do not assume access to prior chats; this repository is the durable project record.
