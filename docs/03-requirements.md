@@ -92,3 +92,9 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. No implementation auth
 | FR-054 | Contextual equipment selection/sorting and hover/long-press mechanical plus flavour inspection without unintended changes. | T35 |
 | FR-055 | Dedicated full-screen two-section deck editor, shared filters, immediate individual tap transfers, back retains changes, portrait stacked / landscape side by side; preserve ownership and automatic sorting. | T36 |
 | FR-056 | Dedicated Encyclopaedia entry and pages honoring persistent discovery and hidden information rules. | T37 |
+
+## Raid progress and localization correction
+| ID | Requirement | Verification |
+|---|---|---|
+| FR-057 | Named raid-area header, Chapter terminology, current/total wave progress and round. | T38 |
+| FR-058 | Centralized neutral-English string resources, stable keys and character budgets; independent of simulation and runtime engine. | T39 |
