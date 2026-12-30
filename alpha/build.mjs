@@ -5,4 +5,5 @@ const strip=s=>s.replace(/^import[^;]*;\s*/gm,'').replace(/^export\s+(?=(?:class
 const script=['content.js','engine.js','audio.js','ui.js'].map(n=>strip(read(n))).join('\n;\n');
 if(/^\s*(?:import|export)\s/m.test(script))throw Error('Unexpected module syntax in offline bundle');
 const html=read('index.html').replace('<link rel="stylesheet" href="./style.css">','<style>'+read('style.css')+'</style>').replace('<script type="module" src="./ui.js"></script>',()=>'<script>(()=>{\n'+script.replace(/<\/script/gi,'<\\/script')+'\n})();</script>');
+new Function(script); // compile-only syntax validation of combined local modules
 fs.writeFileSync(new URL('combat-alpha-offline.html',dist),html);
