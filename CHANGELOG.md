@@ -6,3 +6,9 @@
 - Documentation baseline for design v0.7: charter, GDD, requirements, architecture proposal, tests, roadmap, risks and decisions.
 - Agent instructions, governance and contribution process.
 - No game implementation or release yet.
+
+## Unreleased — experimental Combat Alpha (PR #9)
+- Separate TypeScript BigInt combat sandbox, original CSS/SVG, pre-raid configuration and audio.
+- Four elements/six reactions, equipment registry and economy fixtures; undefined effects remain pending.
+- Automated deterministic test suite, offline HTML artifact and Chromium mobile-width smoke workflow.
+- Production engine, actual-device validation and full campaign remain pending. See alpha/README.md for provisional parameters and limitations.
