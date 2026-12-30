@@ -29,3 +29,6 @@ Q141 Android feasibility: CI build passed (run 52738073602); actual device insta
 
 ## Next playtest increment
 Merged Combat Alpha PR #9; CI 52762346916 passed 23 tests and mobile-width Chromium smoke. Prioritize approved UI redesign in docs/17-layout-and-ui.md and reward presentation in docs/10-audio-presentation.md; FR-046–048, T27–29. Preserve combat rules and save compatibility. Q286 remains next unused question.
+
+## Current owner hold (2026-12-30)
+Raid screen v0.3 requirements recorded in UI-SPEC-001 / AV-001, FR-049–052 and T30–33. Owner explicitly requests documentation first and no implementation changes. Do not begin v0.3 coding, CSS, SVG, deployment or gameplay changes until further explicit owner authorization. Scope raid screen only; preserve v0.2 earnings popup. Q286 remains unused.
