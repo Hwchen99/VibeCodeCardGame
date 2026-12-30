@@ -37,3 +37,6 @@ Home feedback HOME-UI-01–07, FR-053–056 and T34–37 also captured under the
 
 ## Owner authorization, 2026-12-30
 Owner lifted the prior implementation hold after merging PRs #12 and #13. Experimental v0.3 raid and home presentation implementation authorized under FR-049–056/T30–37; preserve reward popup and combat arithmetic. No production engine approval. Record residual issues and actual verification.
+
+## Language governance
+Use Chapter (not Ante) in active player-facing text. Use stable RESX resource keys for new UI wording; see docs/22-localization.md. Preserve exact approved flavour and stable IDs. Do not duplicate hardcoded translations or truncate to fit.
