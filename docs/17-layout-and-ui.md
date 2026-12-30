@@ -1,5 +1,5 @@
 # Layout, navigation and presentation
-ID: UI-SPEC-001 | Revision 0.5 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: UI-SPEC-001 | Revision 0.6 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Mobile-first responsive interface. Show card values and recognized combination names, never live predicted damage. Same deterministic combat result at all playback speeds. Safehouse menu with decorative artwork. Art direction and exact screen layouts TBD. See [audio specification](10-audio-presentation.md) for sound design. Shop UI follows [economy](19-economy.md).
 
@@ -60,3 +60,17 @@ Status: requirements captured; implementation explicitly on hold until owner aut
 | RAID-UI-11 | Retain the simple v0.2 victory earnings popup, which owner liked. No redesign of reward popup or payout logic in this increment. |
 
 Portrait and landscape must both allow play without vertical page scrolling. Provide horizontally scrollable hand/gear strips only where needed; overlays may scroll independently. Maintain prior Q155 description visibility, Q168 counters, Q178 playback speed and Q239 reward behavior. Exact visual sizes, transition durations, target marker design and layout-mode fallback are implementation proposals, not new approved gameplay parameters.
+
+## Safehouse and collection navigation polish (owner feedback, 2026-12-30)
+Documentation only; implementation remains on hold. Separate from raid v0.3 acceptance. Earlier home tap-to-inspect and standalone Upgrades navigation direction is superseded by the following owner corrections.
+
+| ID | Requirement |
+|---|---|
+| HOME-UI-01 | Home uses original outline-style SVG and black baseline instead of green atmosphere, consistent with raid visual language. |
+| HOME-UI-02 | Settings supports landscape as well as portrait/automatic responsive behavior; use same orientation preference and browser fallback as RAID-UI-04. Preserve loadout and page state on rotation. |
+| HOME-UI-03 | Equipment and reserve slots use standardized flat styling, no bevel/raised 3D treatment; retain recognizable icons, capacity labels and accessible selection. |
+| HOME-UI-04 | Reduce excessive home navigation. Remove standalone Upgrades button; upgrades remain crate/reward-driven under existing rules. Proposed primary navigation: Deck, Encyclopaedia, eShop, Depart, Settings in header. Proposed move Loaners and Raid Setup into clearly labelled Alpha developer/testing settings rather than player navigation; keep testing access. Collection ownership management belongs in Deck; discovery belongs in Encyclopaedia. |
+| HOME-UI-05 | Explicit Encyclopaedia button and dedicated pages. Preserve Q156/Q160/Q279 discovery rules, hidden rarity, silhouettes for undiscovered entries, highest discovered card upgrade and unlocked variants. Proposed categories weapons, gear, cards, enemies, sets and upgrades; exact tabs/discovery triggers TBD. Do not treat loaner availability as permanent discovery. |
+| HOME-UI-06 | Replace small deck modal with dedicated full-screen page with filters and back navigation; see cards specification. Preserve existing deck ownership and sorting rules. |
+| HOME-UI-07 | Single tap equipment selects and reveals contextual sorting/management controls; hover or long press displays both mechanical and flavour descriptions (Q155). No accidental selection/reordering on long press. Drag/drop where supported; arrows as fallback. Preserve equip/unequip/swap access and capacity rules. |
+Owner message had an empty point 8; no requirement inferred. Layout examples, exact filter options and category tabs are proposals, not new gameplay approvals. No implementation authorization. Home polish is a separate increment; raid scope remains independently testable.
