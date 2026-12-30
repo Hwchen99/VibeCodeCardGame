@@ -77,3 +77,16 @@ Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana th
 - Q187: Display permanent crate-granted bonuses in player statistics and passive icons.
 - Q188: Evolution disclosure is item-specific; rare outcomes may remain secret.
 - Q189: At most one evolution path per named equipment item; avoid branching complexity.
+
+## Approved permanent upgrade rules (Q190–199)
+- Q190: Permanent run upgrades can improve all player statistics and special attributes.
+- Q191: Upgrade crate selection count varies with crate quality; exact offer and pick counts TBD.
+- Q192: Most named upgrades are unique; only explicitly designated few upgrades stack. Stack limits item-specific, TBD.
+- Q193: Upgrade crates obtainable from shops, boss rewards and special encounters.
+- Q194: Some permanent upgrades have drawbacks.
+- Q195: Permanent upgrades cannot be removed.
+- Q196: No overall permanent-upgrade capacity limit; per-upgrade uniqueness still applies.
+- Q197: Both universal and themed upgrade crates.
+- Q198: Endless Mode offers increasingly powerful and exclusive upgrades.
+- Q199: Permanent upgrade details, including Q187 statistics breakdown and passive icons, are displayed at home only; combat still displays necessary effective gameplay statistics, not individual upgrade icons or details.
+All upgrades are run-scoped, not permanent account stat progression, consistent with prior unlock-only metaprogression. Exact content and balance remain TBD.
