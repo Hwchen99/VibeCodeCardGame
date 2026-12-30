@@ -1,5 +1,5 @@
 # Software requirements specification
-ID SRS-001 | Revision 0.2 | Draft | 2026-12-30
+ID SRS-001 | Revision 0.3 | Draft | 2026-12-30
 C = owner-confirmed direction; P = proposed engineering constraint. All unimplemented. Verification IDs reference test plan. TBD details are not final requirements.
 
 | ID | Status | Requirement | Test |
@@ -33,6 +33,13 @@ C = owner-confirmed direction; P = proposed engineering constraint. All unimplem
 | FR-027 | C | Permit temporary home storage overflow, condition-based gear transformation and disclosed cursed unequip restrictions. | T07, T08 |
 | FR-028 | C | Randomize standard locations within difficulty tiers; allow location choice in Endless. | T11, T14 |
 | FR-029 | C | MVP raids use elimination objectives; same survivor selects starting supply package. | T11 |
+| FR-030 | C | Gradual rank damage growth in standard eight Antes; aggressive growth post-game; moderate sequence multiplier progression. | T03, T04, T15 |
+| FR-031 | C | Support matching ranks, ordered ranks with consecutive premium, neutral matching category and gear-enabled neutral wildcard. | T03 |
+| FR-032 | C | Apply debuffs before direct damage; Burn ticks before affected action; Shock amplifies all incoming damage; Chill consumes threshold; selected enemies resist repeated freeze; Drench leaves minimum 1 on otherwise damaging attacks. | T05, T06 |
+| FR-033 | C | Six approved reaction effects; dual elements eligible for both gear bonuses but one sequence position; gear declares eligible damage sources. | T05, T08 |
+| FR-034 | C | Retarget leftmost surviving enemy on target death; fixed fallback without multipliers/crit; allow abandonment. | T03, T09 |
+| FR-035 | C | Keep excess equipped gear active after in-raid capacity loss until home; reserve swaps home only except explicit effects. | T07, T08 |
+| FR-036 | C | Detailed or instant presentation of identical ordered internal resolution. | T16 |
 | NFR-001 | C | Browser and native cross-platform delivery; version matrix TBD. | T16 |
 | NFR-002 | P | Simulation independent of animation, frame rate and device. | T16 |
 | NFR-003 | P | Identical seed/content/commands reproduce state; previews preserve RNG. | T17 |
