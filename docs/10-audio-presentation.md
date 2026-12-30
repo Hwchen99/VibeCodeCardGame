@@ -17,4 +17,6 @@ Core resolves deterministic ordered events; UI playback consumes immutable event
 Compare equivalent Rust/WASM and TypeScript engines on identical seeded commands and exact numeric fixtures including 10^23, 10^24 and larger; use BigInt/BigUint or explicit large-number abstraction, canonical decimal-string serialization, explicit rounding. JS Number cannot represent all integers in this range exactly. Compare startup/download, engine computation, serialization and bridge overhead separately from UI; then measure end-to-end animation frame pacing, audio scheduling, touch latency and background/resume on mobile. No speed claims without measurements. Test sustained chains with bounded event queues. Numeric display scientific notation for large values; no outgoing gameplay multiplier cap.
 
 ## Status
-Design direction captured; no audio assets, playback implementation, benchmark or new tests completed. Production engine decision pending Q132.
+Experimental synthesized audio and benchmark implemented in SPIKE-002; production audio design and device validation remain pending. Production engine decision pending Q133/Q141 Android device verification.
+
+See [layout and UI](17-layout-and-ui.md) for approved Q177–179 and Q239 equipment sounds, speed settings, aggregation and reward playback.
