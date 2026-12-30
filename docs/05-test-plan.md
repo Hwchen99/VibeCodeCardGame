@@ -1,7 +1,7 @@
 # Verification and validation plan
 ID VVP-001 | Revision 0.5 | Planned | 2026-12-30
 
-Unit, property/invariant, integration, seeded balance simulations, browser/native smoke and manual playtests. Record build SHA, content version, platform, seed, commands, expected/actual, pass/fail and defects. This plan describes planned production/demo tests. Existing feasibility tests are separate; no new Combat Alpha tests have been executed.
+Unit, property/invariant, integration, seeded balance simulations, browser/native smoke and manual playtests. Record build SHA, content version, platform, seed, commands, expected/actual, pass/fail and defects. This plan describes planned production/demo tests. Existing feasibility tests are separate; Merged Combat Alpha CI run 52762346916 passed 23 engine tests and mobile-width Chromium smoke; actual-device validation remains pending.
 
 | ID | Scenario and acceptance |
 |---|---|
@@ -53,3 +53,10 @@ Proposed dependency-light TypeScript compilation plus Node built-in test runner,
 | T25 | Economy gear isolated fixtures | Empty Wallet zero balance, Piggy Bank payout/cap, membership discount multiplication and rounding, Ugly Necklace persistence without requiring full shop UI. |
 | T26 | Browser and Android smoke | Touch, viewport, setup and combat, audio unlock, offline/saves; Android device acceptance remains manual/unverified until evidence. |
 Run suite on PR; report counts and failures, seed/reproduction data, unrun tests and build SHA. Do not equate passing unit tests with game balance or actual-device acceptance.
+
+## UI redesign acceptance (planned)
+| ID | Scenario |
+|---|---|
+| T27 | Portrait and landscape phone viewports: hand and actions visible without page scrolling, rotation preserves state, drawers independently scroll, background disabled remains readable. |
+| T28 | Home inspection exposes both descriptions, combat inspection mechanical only, tap reorder and long press work without unintended actions; slots reflect actual capacity, errors clear on valid departure. |
+| T29 | Victory reward rows sum to credited total, no duplicate payout on reload/skip/continue, failed raid no earnings, speed and audio settings respected. |
