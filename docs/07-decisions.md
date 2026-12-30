@@ -265,3 +265,6 @@ Owner requests outline/black style, landscape setting, flat standardized equipme
 
 ## Deck editor refinement (owner accepted 2026-12-30)
 Two visible deck/inventory sections replace separate-tab proposal. Tap transfers individual cards immediately, hover/hold inspects, filters affect both sections, Back retains changes, portrait stacked and landscape side by side. See CARD-SPEC-001, HOME-UI-06, FR-055/T36. No implementation authorization; Q286 unused.
+
+## Additional v0.3 corrections (owner, 2026-12-30)
+Replace Ante with Chapter; raid title shows area rather than game name, display wave progress. Centralize language/terminology and character budgets in RESX. See FLOW-SPEC-001, UI-SPEC-001 and LOC-SPEC-001; FR-057–058/T38–39. Alpha area names provisional; initial resource migration partial. No progression or production engine change.
