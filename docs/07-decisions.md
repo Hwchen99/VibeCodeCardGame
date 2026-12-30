@@ -1,6 +1,6 @@
 # Decision register
 ID DEC-001 | Revision 0.8 | 2026-12-30
-Source: owner discussion through Q279. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+Source: owner discussion through Q284. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -238,3 +238,14 @@ Item-specific details are authoritative in registers 14 and 15; shared equipment
 | Q277 | Accepted | [Economy](19-economy.md) |
 | Q278 | Accepted | [Cards and deck](16-cards-and-deck.md) |
 | Q279 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+
+## Decisions Q280–284
+| Source | Status | Authoritative document |
+|---|---|---|
+| Q280 | Accepted | [Combat Alpha scope](12-combat-implementation-plan.md) |
+| Q281 | Accepted | [Combat Alpha scope](12-combat-implementation-plan.md); [test plan](05-test-plan.md) |
+| Q282 | Accepted | [Combat Alpha scope](12-combat-implementation-plan.md) |
+| Q283 | Accepted | [Combat Alpha scope](12-combat-implementation-plan.md) |
+| Q284 | Accepted; CSS/SVG preference interpreted | [Combat Alpha scope](12-combat-implementation-plan.md) |
+
+New content GEAR-010 Arrh9 recorded in [gear register](15-gear.md#gear-010--arrh9). Q285 source eligibility pending.
