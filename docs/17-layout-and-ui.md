@@ -1,5 +1,5 @@
 # Layout, navigation and presentation
-ID: UI-SPEC-001 | Revision 0.7 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: UI-SPEC-001 | Revision 0.8 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Mobile-first responsive interface. Show card values and recognized combination names, never live predicted damage. Same deterministic combat result at all playback speeds. Safehouse menu with decorative artwork. Art direction and exact screen layouts TBD. See [audio specification](10-audio-presentation.md) for sound design. Shop UI follows [economy](19-economy.md).
 
@@ -80,3 +80,20 @@ The SVG wireframes are editable concept references, not shipped assets. See [UI 
 
 ## Raid header correction (owner, 2026-12-30)
 During raid show the named raid area, not the game title. Display Chapter, wave current/total and segmented progress (completed/current/upcoming), round, survivor HP and balance. Alpha labels are provisional until location catalogue approved. Chapter supersedes Ante. Use centralized resource keys and text budgets; see localization specification.
+
+## Raid refinement after v0.3 device playtest (2026-12-30)
+Owner approves the overall visual improvement on actual mobile portrait and landscape screenshots, but requests the following corrections. Documentation-only increment; implementation requires separate authorization. Preserve black/outline style, Chapter and raid-area header, existing actions, contextual equipment behavior, reward popup and combat rules.
+
+| ID | Owner requirement |
+|---|---|
+| RAID-UI-12 | Move survivor HP into the top header beside Settings in both orientations to reclaim arena height. Keep Chapter, raid area, wave progress, round and balance readable. In landscape place equipment at upper right; in portrait retain bottom-middle equipment above the hand for reachability. |
+| RAID-UI-13 | Preserve horizontal hand position when selecting cards from the far end; selection/deselection must not jump back to the first card. Preserve visible card identity, lifted state and ordered badges. Also preserve position during non-hand-changing target/sort/inspection rerenders where practical. When hand contents change, clamp/anchor to a surviving card rather than restoring an invalid offset. |
+| RAID-UI-14 | Damage numbers should grow progressively during impact feedback and remain outside enemy illustration bounds. Keep damage number, HP labels, other enemies and controls legible. See AV-001 impact refinement. |
+| RAID-UI-15 | Enemy HP bars display numeric remaining/max HP within the bar and smoothly animate the fill decrease in resolved hit order. See AV-001 for playback contract. |
+
+### Revised composition
+![Raid portrait revision](ui-concepts/raid-portrait.svg)
+
+![Raid landscape revision](ui-concepts/raid-landscape.svg)
+
+Examples use illustrative HP/damage and dimensions. Exact sizes, number anchoring and animation timing are proposed, to be tuned by playtest. No gameplay change or new balance parameter. Owner feedback explicitly requests docs and UI design MD updates first.
