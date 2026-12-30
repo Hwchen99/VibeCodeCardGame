@@ -1,5 +1,5 @@
 # Software requirements specification
-ID SRS-001 | Revision 0.1 | Draft | 2026-12-30
+ID SRS-001 | Revision 0.2 | Draft | 2026-12-30
 C = owner-confirmed direction; P = proposed engineering constraint. All unimplemented. Verification IDs reference test plan. TBD details are not final requirements.
 
 | ID | Status | Requirement | Test |
@@ -8,9 +8,9 @@ C = owner-confirmed direction; P = proposed engineering constraint. All unimplem
 | FR-002 | C | Executed cards become spent; no automatic recycling; preserve unexecuted cards. | T02 |
 | FR-003 | C | Retain up to five unplayed cards; return remainder to draw pile bottom. | T02 |
 | FR-004 | C | Arrange up to five ordered cards and individual targets before execution. | T03 |
-| FR-005 | C | Multiply independent qualifying bonuses across whole sequence. | T03 |
+| FR-005 | C | Multiply independent qualifying bonuses across whole sequence; increase qualifying multipliers with length; partial combos only through gear. | T03 |
 | FR-006 | C | Exact base damage; no misses; equipment-dependent conditional/random criticals. | T04 |
-| FR-007 | C | Show rank, element and damage/effects; hide rarity; physical neutral. | T04 |
+| FR-007 | C | Show rank, element and damage/effects; hide card and gear rarity; physical neutral. Natural ranks 1–9, exceedable through gear/upgrades; higher ranks generally stronger. | T04 |
 | FR-008 | C | Four debuffs, dual elements, automatic equal-stack oldest-first reactions. | T05 |
 | FR-009 | C | No natural stack decay; player anti-freeze lock and incoming multiplier safeguards. | T06 |
 | FR-010 | C | Healing/block from gear, not defense cards. | T07 |
@@ -27,6 +27,12 @@ C = owner-confirmed direction; P = proposed engineering constraint. All unimplem
 | FR-021 | C | Casual unlimited current-level retry; Classic resume, terminal death. | T13 |
 | FR-022 | C | Achievements/content unlocks, endless continuation and dedicated mode. | T14 |
 | FR-023 | C | No ordinary outgoing multiplier cap; boss overrides allowed. | T15 |
+| FR-024 | C | Refill hand to maximum each round; no opening redraw; allow free card sorting. | T02 |
+| FR-025 | C | Continue queued attacks against surviving enemies or subsequent waves; carry all player resources, effects and counters across waves. | T03, T10 |
+| FR-026 | C | Primary weapon provides passives and emergency fallback; no ordinary activated weapon abilities. | T09 |
+| FR-027 | C | Permit temporary home storage overflow, condition-based gear transformation and disclosed cursed unequip restrictions. | T07, T08 |
+| FR-028 | C | Randomize standard locations within difficulty tiers; allow location choice in Endless. | T11, T14 |
+| FR-029 | C | MVP raids use elimination objectives; same survivor selects starting supply package. | T11 |
 | NFR-001 | C | Browser and native cross-platform delivery; version matrix TBD. | T16 |
 | NFR-002 | P | Simulation independent of animation, frame rate and device. | T16 |
 | NFR-003 | P | Identical seed/content/commands reproduce state; previews preserve RNG. | T17 |

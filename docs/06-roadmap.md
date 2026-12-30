@@ -1,5 +1,5 @@
 # Roadmap and risk register
-ID PLN-001 | Revision 0.1 | Proposed | 2026-12-30
+ID PLN-001 | Revision 0.2 | Proposed | 2026-12-30
 No dates or budget committed. Dependency-ordered gates.
 
 | Milestone | Deliverable | Exit |
@@ -24,4 +24,4 @@ No dates or budget committed. Dependency-ordered gates.
 | R09 Unlicensed code/assets | Medium/high | Owner selects license; provenance |
 | R10 Hidden intent unfairness | Medium/medium | Playtest feedback and safeguards |
 
-Next: resolve Q82–98 and combat blockers. No implementation completed.
+Next: Q82–98 accepted; resolve remaining combat blockers O06–O09, then engine feasibility O11. No implementation completed.

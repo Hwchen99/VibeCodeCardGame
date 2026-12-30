@@ -1,6 +1,6 @@
 # Decision register
-ID DEC-001 | Revision 0.1 | 2026-12-30
-Source: owner discussion through Q81. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+ID DEC-001 | Revision 0.2 | 2026-12-30
+Source: owner discussion through Q98. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -21,18 +21,29 @@ Source: owner discussion through Q81. Accepted direction does not imply final nu
 | D15 | Proposed | Hand 8, starter deck 24, HP 100, base damage 10–25, reserve slots 5. |
 | D16 | Proposed | Bank/wallet rationale; +1 per 5 gold capped at 5; no skip/retry interest. |
 
+## Round 8 accepted decisions
+| ID | Source | Decision |
+|---|---|---|
+| D17 | Q82–83 | Natural rank 1–9; gear/upgrades can exceed, particularly after Ante 8; higher ranks generally stronger. |
+| D18 | Q84–85 | Longer qualifying sequences increase multiplier; partial combos only via gear. |
+| D19 | Q86 | Free hand and equipped gear sorting outside resolution. |
+| D20 | Q87–88 | Continue queued cards against other enemies/waves; carry resources, statuses, counters and round across waves. Unexecuted cards remain unspent per Q52. |
+| D21 | Q89–90 | Refill to capacity each round; no opening redraw. |
+| D22 | Q91–95 | Primary weapon passives + fallback; hidden gear rarity; temporary home overflow; conditional evolution and cursed locking permitted. |
+| D23 | Q96–98 | Standard locations randomized by tier, Endless player choice; elimination MVP; one survivor, selectable starting packages. |
+
 ## Open questions
 | ID | Question | State |
 |---|---|---|
-| O01 | Q82 rank domain; Q83 rank vs damage; Q84 combo length; Q85 partial sequences | Open |
-| O02 | Q86 hand sorting/position; Q87 early kill multiplier; Q88 wave transitions | Open |
-| O03 | Q89 refill; Q90 opening redraw; Q91 active weapon | Open |
-| O04 | Q92 gear rarity; Q93 overflow; Q94 evolution; Q95 cursed locking | Open |
-| O05 | Q96 location order; Q97 objectives; Q98 character vs starter package | Open |
+| O01 | Q82 rank domain; Q83 rank vs damage; Q84 combo length; Q85 partial sequences | Closed by D17–D23 |
+| O02 | Q86 hand sorting/position; Q87 early kill multiplier; Q88 wave transitions | Closed by D17–D23 |
+| O03 | Q89 refill; Q90 opening redraw; Q91 active weapon | Closed by D17–D23 |
+| O04 | Q92 gear rarity; Q93 overflow; Q94 evolution; Q95 cursed locking | Closed by D17–D23 |
+| O05 | Q96 location order; Q97 objectives; Q98 character vs starter package | Closed by D17–D23 |
 | O06 | Damage order/rounding, incoming cap, large-number representation | Blocker |
 | O07 | Reactions, dual-element sequence matching/order, freeze duration/guard, tick/tie-break | Blocker |
-| O08 | Exhaustion, fallback, retargeting, stalemate, cooldown/exhaust distinctions | Blocker |
-| O09 | Gear trigger limits, temporary slot shrink, reserve swaps | Open |
+| O08 | Exhaustion, fallback, deterministic retarget selection, stalemate, cooldown/exhaust distinctions | Blocker |
+| O09 | Gear trigger limits, temporary slot shrink, reserve swaps, curse/evolution edge cases | Open |
 | O10 | Gold prices/rewards, crate selection, skip rewards, upgrades | Open |
 | O11 | Engine, platform matrix, save migration/performance | Blocker |
 | O12 | Title, art, license, provenance, release strategy | Open |
