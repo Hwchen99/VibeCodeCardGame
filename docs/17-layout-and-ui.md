@@ -1,5 +1,5 @@
 # Layout, navigation and presentation
-ID: UI-SPEC-001 | Revision 0.2 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: UI-SPEC-001 | Revision 0.3 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Mobile-first responsive interface. Show card values and recognized combination names, never live predicted damage. Same deterministic combat result at all playback speeds. Safehouse menu with decorative artwork. Art direction and exact screen layouts TBD. See [audio specification](10-audio-presentation.md) for sound design. Shop UI follows [economy](19-economy.md).
 
@@ -27,3 +27,7 @@ Mobile-first responsive interface. Show card values and recognized combination n
 - Q264: Individual tap-based add/remove, no bulk deck editing. Quick animations or no animation for deck management; exact durations TBD.
 - Q265: At home show total card count, rank distribution and elemental distribution. Dual-element counting/display convention TBD.
 - Q266 UI: Upgraded card border and image colour change; exact palette and accessible differentiation TBD. Do not disclose hidden rarity through styling.
+
+- Q272: Predetermined card upgrade colour progression, with special visual effects for exceptional upgrades. Exact palette and high-level representation TBD; hidden rarity remains undisclosed.
+- Q273: Show explicit upgrade level alongside border/image colour changes.
+- Q279: Discovery encyclopaedia records each named card once, including highest discovered upgrade level and unlocked variants; no separate entry per upgrade level.
