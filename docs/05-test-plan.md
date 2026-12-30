@@ -104,7 +104,7 @@ PR #14 final head 5c6018cc055e44c2a3a977da852b00d6b34215d19532e0babad99fbddef2ed
 ## v0.3.2 acceptance (pending evidence)
 T47 mobile portrait/landscape: gear relative position, card width/height, enemy names below header, controls reachable, scroll unchanged, select/deselect/discard animation, instant/reduced motion.
 T48 actual healing only, electric eligible event tags and shared 2s cooldown, exact stepped values incl huge BigInt, blocked vs ordinary minimum, avoidance only explicit event, no state mutation.
-T49 exact tenths arithmetic, 1.0 floor, decimal HP display, old saves migrate once, reward/money unchanged, huge numbers, staged truncation.
-T50 flat necklace after multiplier before mitigation; duplicate copies; pipe +2.0 first then 0.1 decline, twentieth +0.1, transform, next +0.1, no decay on reaction-only kill, wave/reload/checkpoint/run persistence.
+T49 unchanged whole-number combat, 1 minimum, identical internal/display numbers, v1 saves without migration, unchanged reward/money, huge values and staged integer truncation.
+T50 flat necklace after multiplier before mitigation; duplicate copies; pipe +20 first round, -2 each completed round including pass, no per-hit decay, tenth round +2 then transform to +1, no incomplete-round decay, wave/reload/checkpoint/run persistence.
 T51 Plumber concept/fixture and localization coverage; no invented guaranteed loot.
 All new checks pending until executed.
