@@ -82,7 +82,7 @@ Q270–279 card upgrade levels, per-instance changes, selection, visual treatmen
 | FR-049 | Raid shall use black baseline, original outline SVG, render-aligned layout, explicit landscape option/fallback, and non-overlapping viewport combat. | T30 |
 | FR-050 | Raid target and hand selection shall be unmistakable; contextual hover/long-press inspection, tap sorting and left-edge animated card drawer shall replace clutter without mutating simulation. | T31 |
 | FR-051 | Resolved hits shall display exact damage/counting, target-local shake/red flash, landed-critical screen shake, freeze dim and Burn edge gradients, with speed and motion safeguards. | T32 |
-| FR-052 | Preserve approved v0.2 victory popup, payout, save compatibility and deterministic outcomes; raid-only scope. | T29, T33 |
+| FR-052 | Preserve approved v0.2 victory popup, payout, save compatibility and deterministic outcomes; Q290 separately permits safehouse navigation adjustment. | T29, T33 |
 See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. PR #14 implemented an experimental subset; post-v0.3 changes separately controlled.
 
 ## Home screen polish trace (v0.3 experimental baseline)
@@ -102,9 +102,10 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. PR #14 implemented an 
 ## Post-v0.3 raid refinement
 | ID | Requirement | Verification |
 |---|---|---|
-| FR-059 | Compact upper-left Chapter / Round / raid area line with wave bar directly below; survivor HP and balance beside Settings, status beneath HP; upper-right landscape equipment and bottom-middle portrait equipment. | T40 |
+| FR-059 | Compact upper-left Chapter / Round / raid area line with wave bar directly below; survivor HP and balance upper right, status beneath HP; upper-right landscape equipment and bottom-middle portrait equipment. | T40 |
 | FR-060 | Maintain horizontal hand scroll/anchor and selection sequence during card selection and non-hand-changing UI rerenders. | T41 |
 | FR-061 | Grow resolved damage numerals outside enemy art; show remaining/max HP within bar and smooth event-ordered fill decrease, with instant/reduced-motion alternatives. | T42 |
 
 | FR-062 | Incoming damage and debuffs use Q286–289 feedback, exact HP drain, heavy-hit thresholds, distinct low-HP and Burn cues and motion safeguards. | T43 |
 | FR-063 | Next raid increment implements resource-backed localized HUD/actions/status/event feedback and accurate touched descriptions; validate key/placeholder integrity, terminology and expanded mobile text; inventory remaining Alpha migration gaps. | T44 |
+| FR-064 | Settings accessible in existing raid drawer and safehouse navigation beside Encyclopaedia; remove redundant standalone Settings/title headers as specified, preserve state/preferences and existing commands. | T45 |
