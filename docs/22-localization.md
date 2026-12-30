@@ -54,4 +54,4 @@ Owner feedback after PR #16 failed: use native JSON resources for the TypeScript
 
 
 ## v0.3.2 language gate
-Use exact tenths formatter for HP and damage, not currency. New weapon/gear descriptions distinguish direct hits, flat post-multiplier bonus and actual deterioration. New feedback labels require semantic JSON keys. No additional language or unapproved flavour.
+Use existing exact whole-number formatter for HP, damage and currency; Q305 supersedes fixed-point. New weapon/gear descriptions distinguish direct hits, flat post-multiplier bonus and actual deterioration once per completed round. New feedback labels require semantic JSON keys. No additional language or unapproved flavour.
