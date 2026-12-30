@@ -41,3 +41,15 @@ Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana th
 - Q157: Seasonal equipment follows ordinary resale rules.
 - Q158: Curse discovery conditions vary by item.
 - Q159: Hidden set bonuses exist only for exceptionally rare sets; natural synergies remain the norm. Exact combinations and disclosure TBD.
+
+## Approved equipment rules (Q160–169)
+- Q160: Reveal hidden set bonus on activation and permanently record discovery in encyclopaedia.
+- Q161: Hidden sets accept compatible equipment families rather than requiring exact named variants; sets remain exceptionally rare.
+- Q162: Temporary equipment may arise from equipment effects or special enemy encounters.
+- Q163: Enemy theft temporarily disables an equipped item until thief defeated.
+- Q164: Selected enemies carry equipment obtainable upon defeat. Owner example: Drawer Zombie boss carries Painter Set; exact loot components, effects and drop rules TBD.
+- Q165: Enemies cannot directly permanently destroy player equipment.
+- Q166: Disabled equipment retains its occupied slot.
+- Q167: Equipment transformation can occur at home or during combat, including enemy abilities. Owner example: funny elite zombie transforms frying pans into pots; duration, reversibility and effects TBD, reconcile with no permanent enemy destruction.
+- Q168: Show equipment activation and multiplier with optional simplified display; passive stacks use numbers; activation countdowns use squares for thresholds <=5 and progress bars for thresholds >5. Red while charging, orange when one trigger remains, green on activation. Numeric/text cues accompany colours. Proposed green flash then reset; exact duration and playback TBD.
+- Q169: Player-selectable number notation. Default and formatting cutoffs TBD.
