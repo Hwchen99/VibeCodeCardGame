@@ -65,3 +65,15 @@ Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana th
 - Q177: Category-specific activation sounds and unique sounds for selected special equipment.
 - Q178: Playback speed settings 0.5x, 1x, 2x and 0 (instant); presentation only, no simulation or RNG impact.
 - Q179: Accelerate and aggregate repeated events in extremely long chains without altering actual resolution.
+
+## Approved equipment rules (Q180–189)
+- Q180: Healing phase is item-specific; Bag of Fruit heals after enemy attacks.
+- Q181: Bag of Fruit consumes a charge even at full HP.
+- Q182: Bag of Fruit restores its five-round duration on starting a new raid if still unevolved; reaching five consumed rounds transforms it into Plastic Bag. Other temporary item reset policies remain item-specific. Healing/expiry on terminal rounds and death timing TBD.
+- Q183: Equipment may multiply healing.
+- Q184: Increases to maximum HP also add the increase to current HP.
+- Q185: Maximum HP decreases clamp current HP to the new maximum.
+- Q186: Equipped stat bonuses do not persist after removal; permanent run upgrades come via crates, not persistent equipment bonuses.
+- Q187: Display permanent crate-granted bonuses in player statistics and passive icons.
+- Q188: Evolution disclosure is item-specific; rare outcomes may remain secret.
+- Q189: At most one evolution path per named equipment item; avoid branching complexity.
