@@ -1,42 +1,206 @@
-# Gear and equipment
-ID: GEAR-SPEC-001 | Revision 0.1 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+# Gear item register
+ID GEAR-REG-001 | Revision 0.2 | 2026-12-30 | Draft content records; no production implementation implied.
 
-One primary weapon and three universal slots initially. Duplicate equipment permitted. Five reserve slots proposed; reserve capacity expandable. Gear supplies passives, healing, block, criticals, recovery and rule changes. Resolve left to right; manual reorder before sequence. Item-specific and category synergies, modifiers and drawbacks. Plastic Bag grants one slot while occupying one; Backpack grants two proposed; expansion rewards candidate. Permanent, single-use, temporary/lifetime gear supported. Recycling Bin destroys itself after use; recovery count TBD. Nested triggers have per-item and global limits. Gear rarity hidden. Primary weapon provides passives and emergency fallback attack, not ordinary active abilities. Temporary reserve overflow allowed at home; resolve before departure. Specific gear may transform on conditions or forbid removal until a condition is met. Reserve swaps at home only except explicit gear effects. Capacity loss during raids leaves excess equipped gear active until return home. Gear specifies eligible damage sources; no implicit reaction retriggers. Exact evolution conditions and trigger limits TBD. Example items are not final content definitions.
+One record per named item. Description 1 is the short mechanical description shown in combat; Description 2 is home/collection flavour or lore. Draft descriptions paraphrase known effects; flavour marked proposed is not owner-approved. TBD means unknown, not zero or none. Prices are undiscounted base purchase price and standard resale value in fictional digital dollars; resale follows [economy](19-economy.md). Shared rules: [equipment mechanics](21-equipment-mechanics.md), [combat](20-combat.md). Hidden rarity is internal only. Each variant receives its own stable ID when defined.
 
-Primary weapons share these rules where applicable; see [weapons](14-weapons.md). Seasonal acquisition windows vary by item (Q134); acquired equipment remains usable for the run (Q140). Wedding Rings stack multiplicatively (Q139). Named gear and examples are in the [catalogue](13-content-catalogue.md).
 
-## Confirmed decisions and implementation notes
-- Q142: Default critical multiplier x2; modifiers may alter it under existing outgoing scaling rules.
-- Q143: Flat damage reductions stack additively when applied together.
-- Q144 (revised): Minimum 1 damage for otherwise damaging incoming attacks after mitigation. Selected bosses may bypass damage reduction through explicitly defined abilities; bypass scope and interaction with explicit blocking TBD. Explicit blocking remains separate.
-- Q146: Fixed numerical attributes per named item, no randomized stat rolls for identical named items.
-- Q147: Conditional evolution, special rewards and item-specific upgrade methods; exact recipes TBD.
-- Q149: Equipment resolution follows equipped left-to-right order; mixed flat and percentage effects can be order-sensitive. Final incoming damage floor applies after mitigation. Exact rounding and interaction with other combat phases TBD.
-- Q150: Combat counters persist across waves within a raid and reset between raids.
-- Q151: Simultaneous critical multipliers stack multiplicatively.
-- Q153: Item-specific cooldowns measured in rounds or kills; exact counting and reset rules TBD. No universal cooldown implied.
-- Q154: Only specific equipment has limited durability or uses.
-- Q158: Curse discovery conditions vary by item.
-- Q159: Hidden set bonuses exist only for exceptionally rare sets; natural synergies remain the norm. Exact combinations and disclosure TBD.
-- Q160: Reveal hidden set bonus on activation and permanently record discovery in encyclopaedia.
-- Q161: Hidden sets accept compatible equipment families rather than requiring exact named variants; sets remain exceptionally rare.
-- Q162: Temporary equipment may arise from equipment effects or special enemy encounters.
-- Q166: Disabled equipment retains its occupied slot.
-- Q167: Equipment transformation can occur at home or during combat, including enemy abilities. Owner example: funny elite zombie transforms frying pans into pots; duration, reversibility and effects TBD, reconcile with no permanent enemy destruction.
-- Q170: Enemy-induced equipment transformation duration is ability-specific.
-- Q171: Equipment counters reset on transformation/reversion, rather than retaining prior charge.
-- Q175: Item-specific expiry and transformation conditions. GEAR-004 Bag of Fruit heals 10 HP per round for five rounds, then becomes GEAR-002 Plastic Bag. Exact healing phase, duration persistence between raids, full-HP handling and capacity transition TBD.
-- Q180: Healing phase is item-specific; Bag of Fruit heals after enemy attacks.
-- Q181: Bag of Fruit consumes a charge even at full HP.
-- Q182: Bag of Fruit restores its five-round duration on starting a new raid if still unevolved; reaching five consumed rounds transforms it into Plastic Bag. Other temporary item reset policies remain item-specific. Healing/expiry on terminal rounds and death timing TBD.
-- Q183: Equipment may multiply healing.
-- Q184: Increases to maximum HP also add the increase to current HP.
-- Q185: Maximum HP decreases clamp current HP to the new maximum.
-- Q186: Equipped stat bonuses do not persist after removal; permanent run upgrades come via crates, not persistent equipment bonuses.
-- Q188: Evolution disclosure is item-specific; rare outcomes may remain secret.
-- Q189: At most one evolution path per named equipment item; avoid branching complexity.
-- Q238: Economy equipment occupies ordinary equipment slots.
-- Q245: Temporary inventory overflow permitted at home; resolve before raid departure.
-- Q250: Reserve equipment capacity expandable via upgrades; starting five slots remains provisional.
-- Q251: Bags that provide storage increase equipped equipment capacity, not reserve capacity; reserve expansion via upgrades. Plastic Bag grants one equipped slot while occupying one (existing rule).
-- Q252: All unequipped equipment effects inactive, including economy effects.
+## GEAR-001 — Lid
+| Field | Specification |
+|---|---|
+| ID | GEAR-001 |
+| Name | Lid |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | Reduces incoming damage by a fixed amount. |
+| Description 2 (flavour/lore) | TBD |
+| Effect / parameters | Flat reduction amount TBD. |
+| Trigger / eligible sources | Incoming damaging attack; exact eligible sources TBD. |
+| Combat / system logic | Apply fixed reduction in equipped order; ordinary damage floor 1 after mitigation; explicit block separate. |
+| Stacking / restrictions | Flat reductions additive when applied together; selected boss bypass possible. |
+| Duration / reset / evolution | While equipped. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | TBD |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Define amount and bypass/sources; test mixed mitigation order. |
+
+
+## GEAR-002 — Plastic Bag
+| Field | Specification |
+|---|---|
+| ID | GEAR-002 |
+| Name | Plastic Bag |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | Adds one equipped gear slot. |
+| Description 2 (flavour/lore) | TBD |
+| Effect / parameters | +1 equipped slot; occupies one slot. |
+| Trigger / eligible sources | Equip / capacity recalculation. |
+| Combat / system logic | Increase equipped capacity by one while active; does not increase reserve capacity. On in-raid capacity loss retain overflow until home. |
+| Stacking / restrictions | Duplicates allowed; each copy occupies one slot. |
+| Duration / reset / evolution | While equipped; Bag of Fruit evolves into this item. |
+| Slot / capacity | 1 universal slot; grants +1 equipped slot (net 0) |
+| Acquisition / availability | TBD; also Bag of Fruit evolution. |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Test equip/remove, overflow, transformation. |
+
+
+## GEAR-003 — Wedding Rings
+| Field | Specification |
+|---|---|
+| ID | GEAR-003 |
+| Name | Wedding Rings |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | ×1.5 outgoing damage. |
+| Description 2 (flavour/lore) | TBD |
+| Effect / parameters | Multiplier 1.5 per equipped copy. |
+| Trigger / eligible sources | Eligible outgoing damage sources TBD. |
+| Combat / system logic | Multiply qualifying outgoing damage by 1.5 per active copy; exact rounding TBD. |
+| Stacking / restrictions | Independent multiplicative stacking (Q139). |
+| Duration / reset / evolution | While equipped. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | TBD |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Confirm sources and rounding; test duplicates. |
+
+
+## GEAR-004 — Bag of Fruit
+| Field | Specification |
+|---|---|
+| ID | GEAR-004 |
+| Name | Bag of Fruit |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | Heal 10 HP after enemy attacks for five rounds, then becomes Plastic Bag. |
+| Description 2 (flavour/lore) | TBD |
+| Effect / parameters | 10 HP per charge; five charges. |
+| Trigger / eligible sources | After enemy attacks each round (Q180). |
+| Combat / system logic | Heal using applicable healing modifiers, consume one charge even at full HP; fifth consumed charge transforms to GEAR-002. Terminal-round/death timing TBD. |
+| Stacking / restrictions | Healing multipliers allowed; duplicate interaction follows shared rules; exact phase TBD. |
+| Duration / reset / evolution | Reset to five charges next raid if unevolved; evolution permanent for run. Counter resets on transformation. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | TBD |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | Five-square activation counter per approved UI rules; specific sound TBD. |
+| Open decisions / tests | Confirm terminal/death ordering and capacity transition; test full HP, short raid reset, fifth use. |
+
+
+## GEAR-005 — Ugly Necklace
+| Field | Specification |
+|---|---|
+| ID | GEAR-005 |
+| Name | Ugly Necklace |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | Combat effect TBD. |
+| Description 2 (flavour/lore) | TBD; recurring shop joke approved. |
+| Effect / parameters | Combat effect TBD; shop listing lasts two consecutive visits. |
+| Trigger / eligible sources | Shop inventory refresh; combat trigger TBD. |
+| Combat / system logic | If unsold, retain for next shop visit only, remove at third visit. No other effect approved. |
+| Stacking / restrictions | One purchase per listing. |
+| Duration / reset / evolution | Listing persistence two visits; equipped duration TBD. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | eShop listing; category TBD. |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Define actual combat effect, price, flavour and rarity; test listing persistence. |
+
+
+## GEAR-006 — Empty Wallet
+| Field | Specification |
+|---|---|
+| ID | GEAR-006 |
+| Name | Empty Wallet |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | ×2 damage while account balance is zero. |
+| Description 2 (flavour/lore) | Nothing left to lose. (Previously proposed flavour.) |
+| Effect / parameters | Outgoing multiplier ×2 when digital balance is exactly $0. |
+| Trigger / eligible sources | Eligible outgoing damage events; exact sources/evaluation phase TBD. |
+| Combat / system logic | Check current digital balance; multiply qualifying damage by two if zero. Raid-earned rewards credited only on victory. |
+| Stacking / restrictions | Duplicates follow shared gear rules; exact interaction with other multipliers TBD. |
+| Duration / reset / evolution | While equipped and balance zero. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | TBD |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Confirm sources, evaluation phase and rounding; test zero/nonzero and victory reward boundary. |
+
+
+## GEAR-007 — Piggy Bank
+| Field | Specification |
+|---|---|
+| ID | GEAR-007 |
+| Name | Piggy Bank |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | Earn $1 per completed combat round, paid after victory. |
+| Description 2 (flavour/lore) | TBD |
+| Effect / parameters | $1 per completed round; per-raid maximum TBD. |
+| Trigger / eligible sources | Completed combat round. |
+| Combat / system logic | Accumulate pending income subject to item cap; credit only after successful raid. Failure/abandon pays nothing. |
+| Stacking / restrictions | Income cap per item; duplicate cap aggregation TBD. |
+| Duration / reset / evolution | Per-raid accrual resets; while equipped. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | TBD |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Define cap, terminal round and duplicate policy; test payout and failed raid. |
+
+
+## GEAR-008 — eShop Member Card
+| Field | Specification |
+|---|---|
+| ID | GEAR-008 |
+| Name | eShop Member Card |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | 5% discount on shop purchases. |
+| Description 2 (flavour/lore) | TBD |
+| Effect / parameters | 5% discount. |
+| Trigger / eligible sources | Eligible shop purchase while equipped. |
+| Combat / system logic | Multiply price by 0.95; combine discounts multiplicatively; floor final price to integer dollars, minimum $1. |
+| Stacking / restrictions | No cashback; eligible listings TBD. |
+| Duration / reset / evolution | While equipped; no purchase/spend evolution. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | TBD |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Confirm eligibility and price; test discount order, min price and resale loop. |
+
+
+## GEAR-009 — eShop Premium Member Card
+| Field | Specification |
+|---|---|
+| ID | GEAR-009 |
+| Name | eShop Premium Member Card |
+| Status | Owner concept; implementation pending |
+| Description 1 (mechanical) | 15% discount on shop purchases. |
+| Description 2 (flavour/lore) | TBD |
+| Effect / parameters | 15% discount. |
+| Trigger / eligible sources | Eligible shop purchase while equipped. |
+| Combat / system logic | Multiply price by 0.85; combine discounts multiplicatively; floor final price to integer dollars, minimum $1. |
+| Stacking / restrictions | Distinct named item, not loyalty upgrade; eligible listings TBD. |
+| Duration / reset / evolution | While equipped; no evolution approved. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | TBD |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD; standard rule unless exception approved |
+| Visual / audio feedback | TBD; shared presentation rules apply |
+| Open decisions / tests | Confirm eligibility and price; test stacking with standard card. |
+
+
+## Unassigned concepts (not finalized)
+Backpack (+2 equipped slots proposed); Recycling Bin (destroyed after card recovery; quantity TBD); Squishy Rubber Slippers (effect TBD); separate percentage damage reduction item (name and amount TBD). These remain concept entries pending detailed intake and stable IDs. Cashback Card was replaced by GEAR-008 and is not approved.
