@@ -19,3 +19,6 @@
 
 ## Planned: post-v0.3 refinement (PR #15 documentation only)
 - Q286–290, compact header, settings relocation, hand anchor, outgoing/incoming HP playback, danger/Burn warnings, localization migration scope. No runtime changes yet.
+
+## Experimental Combat Alpha v0.3.1 (implementation branch)
+- Compact raid HUD, single-step drawer with shared persisted settings, icon-led headerless safehouse, scroll anchor, exact HP/status event metadata, damage feedback and status inspection. Expanded English resources; migration incomplete. No deliberate balance or reward change. Verification pending.
