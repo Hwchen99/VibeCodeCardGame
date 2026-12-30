@@ -27,7 +27,7 @@ C = owner-confirmed direction; P = proposed engineering constraint. Baseline req
 | FR-021 | C | Casual unlimited current-level retry; Classic resume, terminal death. | T13 |
 | FR-022 | C | Achievements/content unlocks, endless continuation and dedicated mode. | T14 |
 | FR-023 | C | No ordinary outgoing multiplier cap; boss overrides allowed. | T15 |
-| FR-024 | C | Refill hand to maximum each round; no opening redraw; automatic card sorting (Q257); manual ordered selection. | T02 |
+| FR-024 | C | Refill hand to maximum each round; no opening redraw; automatic card sorting by element then rank (Q257/Q260); manual ordered selection. | T02 |
 | FR-025 | C | Continue queued attacks against surviving enemies or subsequent waves; carry all player resources, effects and counters across waves. | T03, T10 |
 | FR-026 | C | Primary weapon provides passives and emergency fallback; no ordinary activated weapon abilities. | T09 |
 | FR-027 | C | Permit temporary home storage overflow, condition-based gear transformation and disclosed cursed unequip restrictions. | T07, T08 |
@@ -57,4 +57,6 @@ C = owner-confirmed direction; P = proposed engineering constraint. Baseline req
 No verification claim until evidence exists. Product changes require owner approval and updates to GDD, requirements and tests. See decision register for blockers.
 
 ## Scope reconciliation notice
-This controlled requirements baseline predates Q131–259. The later decisions are indexed in docs/07-decisions.md and their authoritative rules are in docs/14–20. FR-018/019/024/037 updated for direct conflicts; full new requirement IDs and acceptance tests must be allocated before corresponding implementation increments. No full production conformance claim.
+This controlled requirements baseline predates Q131–269. The later decisions are indexed in docs/07-decisions.md and their authoritative rules are in docs/14–20. FR-018/019/024/037 updated for direct conflicts; full new requirement IDs and acceptance tests must be allocated before corresponding implementation increments. No full production conformance claim.
+
+Q261–262 confirm minimum one card and no maximum deck size. Q263–269 acquisition, deck UI and upgrades require detailed traceability before implementation.
