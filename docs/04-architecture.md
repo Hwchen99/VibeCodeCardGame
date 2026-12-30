@@ -37,3 +37,6 @@ Public static GitHub Pages target; no backend or secrets. Rust/WASM core, TypeSc
 
 ## Presentation and localization refinement
 For post-v0.3 work, structured immutable events carry stable source/target IDs and wave identity, exact before/after/max HP, actual loss, critical flags and status deltas where relevant. Animation and language consume these events, not parsed log strings or RNG. Keep viewport/scroll state separate from simulation and saved preferences shared by raid drawer and safehouse Settings. Resource format remains experimental; stable semantic keys and full templates independent of save IDs. See AV-001 and LOC-SPEC-001.
+
+## ADR: exact combat fixed-point tenths (Q303)
+Accepted for experimental TS alpha; no production engine approval. BigInt internal tenths for combat quantities; ratios integer rational truncation at tenth, no binary floating point for simulation. Separate currency/stack/counter domains; format at UI boundary. Save schema v2, migrate v1 HP/max/enemy attack and combat event amounts, leave currency and counters intact. Persist pipe instance state across run lifecycle when campaign state exists; current sandbox must not claim campaign persistence without test.
