@@ -90,3 +90,15 @@ Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana th
 - Q198: Endless Mode offers increasingly powerful and exclusive upgrades.
 - Q199: Permanent upgrade details, including Q187 statistics breakdown and passive icons, are displayed at home only; combat still displays necessary effective gameplay statistics, not individual upgrade icons or details.
 All upgrades are run-scoped, not permanent account stat progression, consistent with prior unlock-only metaprogression. Exact content and balance remain TBD.
+
+## Approved shop and crate rules (Q200–209)
+- Q200: Standard crate quality tiers with special crate exceptions; exact tier sizes and selection counts TBD.
+- Q201: Specialized and mixed crates coexist.
+- Q202: Duplicate offerings within a crate allowed only for explicitly designated crate types.
+- Q203: Exclude already acquired non-stackable upgrades from future offers.
+- Q204: Players may select fewer items or reject all crate contents; no automatic compensation implied.
+- Q205: Open crates immediately on purchase; no unopened crate storage.
+- Q206: Mystery crates may contain benefits, curses, drawbacks or trigger special events.
+- Q207: Shop discounts arise from equipment or permanent upgrades, not random discounts. Time-limited listings are separate from discount eligibility.
+- Q208: Refresh shop inventory after every completed raid; no paid reroll, consistent with previous decisions.
+- Q209: Listings may expire after a raid or persist across multiple refreshes according to item-specific rules. Owner example: Ugly Necklace (GEAR-005) persists for multiple refreshes as a recurring joke. Combat effect, price, persistence count and flavour text TBD. Shop refresh persistence does not imply inventory duplication.
