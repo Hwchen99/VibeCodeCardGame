@@ -1,5 +1,5 @@
 # Layout, navigation and presentation
-ID: UI-SPEC-001 | Revision 0.4 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: UI-SPEC-001 | Revision 0.7 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Mobile-first responsive interface. Show card values and recognized combination names, never live predicted damage. Same deterministic combat result at all playback speeds. Safehouse menu with decorative artwork. Art direction and exact screen layouts TBD. See [audio specification](10-audio-presentation.md) for sound design. Shop UI follows [economy](19-economy.md).
 
@@ -41,3 +41,39 @@ Mobile-first responsive interface. Show card values and recognized combination n
 - Victory reward popup celebrates earned money with line-by-line animated breakdown and original music (Q239); final total and resulting balance visible, continue button. Respect 0.5x/1x/2x/instant and independent audio controls. No popup payout duplication on reload, skip or repeated continue. Failed/abandoned raids receive no earnings.
 - Fix stale capacity error after successful departure; show actual occupied/available slots, distinguish ordinary capacity from demo safety limit, prevent invalid departure and clear errors when corrected.
 - Mockups are visual references, not literal game assets or final content; examples of rarity colours, slots, ranks and effects do not override approved mechanics. No new gameplay balance decision.
+
+## Raid screen polish v0.3 (owner feedback, 2026-12-30)
+Status: requirements captured; implementation explicitly on hold until owner authorizes it. Scope is raid presentation only. Preserve safehouse, economy, combat mechanics and the approved v0.2 reward popup. The landscape and portrait concept renderings are composition targets, not final assets.
+
+| ID | Owner requirement / acceptance direction |
+|---|---|
+| RAID-UI-01 | Match the concept rendering more closely; prioritize a coherent game-like composition rather than a prototype dashboard. Prevent enemy HP bars, hand and controls from overlapping, especially in short landscape viewports. |
+| RAID-UI-02 | Use original outline-style SVG illustrations for enemies, cards and equipment instead of filled geometric placeholder art. Retain legibility and elemental differentiation; no rarity signalling. |
+| RAID-UI-03 | Remove the green raid background. Use black as the baseline; retain event-driven visual effects. No required background image. |
+| RAID-UI-04 | Provide an orientation/layout option in Settings, including landscape. Proposed choices Auto / Portrait / Landscape; browser orientation lock may require fullscreen and may be unavailable, so supply a responsive layout fallback and do not promise forced device rotation. Preserve active raid on orientation changes. |
+| RAID-UI-05 | Make hits visibly impactful with exact resolved damage numbers and sequential counting during attack playback; see AV-001 raid feedback specification. No predicted damage or presentation-dependent calculation. |
+| RAID-UI-06 | Selected enemy must be immediately distinguishable, not merely a changed name colour. Proposed bright target ring/reticle, glow and non-colour indicator; no permanent enclosing enemy panel. Keep selection visible throughout the applicable phase and after retargeting. |
+| RAID-UI-07 | Remove the separate Info button. Hover or long press equipment for mechanical details. Single tap selects and reveals only relevant sorting controls if drag/drop is unavailable; retain accessible keyboard inspection and move alternatives. Long press must not also reorder or trigger tap. Counters remain under applicable equipment. |
+| RAID-UI-08 | Anchor the drawer tab and drawer to the left screen edge, rather than the middle of the arena. Display actual card thumbnails in draw and spent views, not text lists. Preserve composition-only draw inspection (do not reveal upcoming order). Animate opening/closing at nonzero playback speeds; instant mode has no transition. Log may remain a separate drawer tab. |
+| RAID-UI-09 | Selected hand cards visibly lift above unselected cards, with clear ordered selection numbers. Hover/long press shows card details without selecting or changing sequence. Keep selected cards unclipped, hand accessible, and provide non-motion selection distinction in instant/reduced-motion mode. |
+| RAID-UI-10 | Place Attack and Pass/Keep controls closer to the approved rendering, with Attack as prominent primary action. Proposed portrait row Pass/Keep, Attack, Clear; landscape side action group beside arena with hand spanning bottom. Exact placement subject to visual review; do not change pass or retention semantics. |
+| RAID-UI-11 | Retain the simple v0.2 victory earnings popup, which owner liked. No redesign of reward popup or payout logic in this increment. |
+
+Portrait and landscape must both allow play without vertical page scrolling. Provide horizontally scrollable hand/gear strips only where needed; overlays may scroll independently. Maintain prior Q155 description visibility, Q168 counters, Q178 playback speed and Q239 reward behavior. Exact visual sizes, transition durations, target marker design and layout-mode fallback are implementation proposals, not new approved gameplay parameters.
+
+## Safehouse and collection navigation polish (owner feedback, 2026-12-30)
+Documentation only; implementation remains on hold. Separate from raid v0.3 acceptance. Earlier home tap-to-inspect and standalone Upgrades navigation direction is superseded by the following owner corrections.
+
+| ID | Requirement |
+|---|---|
+| HOME-UI-01 | Home uses original outline-style SVG and black baseline instead of green atmosphere, consistent with raid visual language. |
+| HOME-UI-02 | Settings supports landscape as well as portrait/automatic responsive behavior; use same orientation preference and browser fallback as RAID-UI-04. Preserve loadout and page state on rotation. |
+| HOME-UI-03 | Equipment and reserve slots use standardized flat styling, no bevel/raised 3D treatment; retain recognizable icons, capacity labels and accessible selection. |
+| HOME-UI-04 | Reduce excessive home navigation. Remove standalone Upgrades button; upgrades remain crate/reward-driven under existing rules. Proposed primary navigation: Deck, Encyclopaedia, eShop, Depart, Settings in header. Proposed move Loaners and Raid Setup into clearly labelled Alpha developer/testing settings rather than player navigation; keep testing access. Collection ownership management belongs in Deck; discovery belongs in Encyclopaedia. |
+| HOME-UI-05 | Explicit Encyclopaedia button and dedicated pages. Preserve Q156/Q160/Q279 discovery rules, hidden rarity, silhouettes for undiscovered entries, highest discovered card upgrade and unlocked variants. Proposed categories weapons, gear, cards, enemies, sets and upgrades; exact tabs/discovery triggers TBD. Do not treat loaner availability as permanent discovery. |
+| HOME-UI-06 | Replace small deck modal with dedicated full-screen two-section editor: deck and inventory stacked in portrait, side by side in landscape, individual tap transfers, shared filters and Back retaining changes; see cards specification. Preserve existing deck ownership and sorting rules. |
+| HOME-UI-07 | Single tap equipment selects and reveals contextual sorting/management controls; hover or long press displays both mechanical and flavour descriptions (Q155). No accidental selection/reordering on long press. Drag/drop where supported; arrows as fallback. Preserve equip/unequip/swap access and capacity rules. |
+Owner message had an empty point 8; no requirement inferred. Layout examples, exact filter options and category tabs are proposals, not new gameplay approvals. No implementation authorization. Home polish is a separate increment; raid scope remains independently testable.
+
+## Visual references (documentation only)
+The SVG wireframes are editable concept references, not shipped assets. See [UI concept index](ui-concepts/README.md). The new deck editor replaces the prior separate-tab concept.

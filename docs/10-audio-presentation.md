@@ -23,3 +23,15 @@ See [layout and UI](17-layout-and-ui.md) for approved Q177–179 and Q239 equipm
 
 ## Combat Alpha victory presentation (owner-confirmed playtest direction)
 Celebrate raid success with a dedicated earnings popup and original synthesized musical feedback. Animate existing reward categories sequentially, then total and resulting balance; instant mode shows complete summary immediately with brief optional cue. Music and SFX obey their independent controls and user-gesture unlock. Presentation is skippable and never credits rewards itself. No copied songs or samples.
+
+## Raid impact and status feedback (v0.3, owner direction)
+Requirements captured 2026-12-30; implementation on hold pending explicit authorization. These effects are presentation-only and must be driven by resolved structured combat events, not inferred from preview or animation timing.
+
+| Event | Required visual feedback |
+|---|---|
+| Enemy takes a hit | Shake the affected enemy illustration briefly and flash that illustration red briefly. Show its actual resolved damage number and counting progression in sequence. Other enemies must not shake merely because a different target was hit. |
+| Critical hit lands | Add a short screen shake to the ordinary enemy-hit reaction and make the critical damage distinguishable. Trigger on a landed critical, not merely a queued critical or a card cancelled by a reaction kill. |
+| Frozen | Briefly dim the screen on a freeze event. Exact distinction between player freeze and enemy freeze cues remains TBD; keep frozen status legible. |
+| Burn | Display red gradients at the left and right screen edges to convey Burn. Proposed interpretation: player Burn is the screen-edge cue; enemy Burn remains locally indicated. Whether the edge effect persists while stacks remain or pulses on application/tick is TBD. |
+
+Keep the baseline raid background black. Do not let visual overlays obscure card controls, HP, targeting or debuff text. Animate actual event ordering and resolved values, including reaction kills and wave transitions; never invent intermediate damage or alter the engine result. Preserve existing original musical impact sounds and independent volume settings. Respect 0.5x/1x/2x/instant; instant and reduced-motion modes omit shaking and animated counting, retaining readable static values/status cues. Avoid rapid strobing, full-screen red flashes and excessive shaking; proposed bounded, short effects, exact duration/intensity TBD through playtest. The owner-approved v0.2 earnings popup stays unchanged.
