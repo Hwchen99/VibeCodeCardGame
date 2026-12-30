@@ -43,3 +43,6 @@ Use Chapter (not Ante) in active player-facing text. Use stable resource keys an
 
 ## Next raid refinement (2026-12-30)
 PR #14 merged and owner provided v0.3 device feedback. New RAID-UI-12–18 and HOME-UI-08–09, Q286–291, FR-059–065/T40–46 captured in documentation only. Do not implement this refinement until explicitly authorized. Preserve combat rules, reward popup and home pages except Q290 navigation. Implement localization infrastructure and touched raid/navigation text per LOC-SPEC-001 during the next increment. Future critical-HP breathing BGM is deferred to music work. Read pre-cook review in docs/23-pre-cook-review.md. Q292 is next unused. Review all affected specs, tests and current code before implementing; no coding until owner explicitly authorizes.
+
+## Owner authorization, 2026-12-31
+Owner says “Ok cook it” after Q291. Experimental v0.3.1 FR-059–065/T40–46 implementation authorized on feature branch based on PR #15 design. Do not merge without explicit approval. Preserve mechanics, reward popup, and save compatibility; record partial localization and unverified checks. Future critical HP breathing music deferred.
