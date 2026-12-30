@@ -1,5 +1,5 @@
 # Software requirements specification
-ID SRS-001 | Revision 0.3 | Draft | 2026-12-30
+ID SRS-001 | Revision 0.4 | Draft | 2026-12-30
 C = owner-confirmed direction; P = proposed engineering constraint. All unimplemented. Verification IDs reference test plan. TBD details are not final requirements.
 
 | ID | Status | Requirement | Test |
@@ -40,6 +40,11 @@ C = owner-confirmed direction; P = proposed engineering constraint. All unimplem
 | FR-034 | C | Retarget leftmost surviving enemy on target death; fixed fallback without multipliers/crit; allow abandonment. | T03, T09 |
 | FR-035 | C | Keep excess equipped gear active after in-raid capacity loss until home; reserve swaps home only except explicit effects. | T07, T08 |
 | FR-036 | C | Detailed or instant presentation of identical ordered internal resolution. | T16 |
+| FR-037 | C | Show recognized combo names without predicted damage; show small square gear counters. | T03, T16 |
+| FR-038 | C | No default rank wrap or negative ranks; immediate freeze preserves several playable player cards. | T03, T06 |
+| FR-039 | C | Reaction kill consumes current card and cancels its direct damage; next queued card retargets. | T05 |
+| FR-040 | C | Passing permits retention/refill; fallback once per round after exhaustion; abandonment resets Casual checkpoint or ends Classic with no rewards. | T02, T09, T13 |
+| NFR-009 | C | Feasibility build shall target mobile and desktop browsers with public GitHub Pages hosting. | T19 |
 | NFR-001 | C | Browser and native cross-platform delivery; version matrix TBD. | T16 |
 | NFR-002 | P | Simulation independent of animation, frame rate and device. | T16 |
 | NFR-003 | P | Identical seed/content/commands reproduce state; previews preserve RNG. | T17 |
