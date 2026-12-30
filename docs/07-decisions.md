@@ -256,3 +256,6 @@ New content GEAR-010 Arrh9 recorded in [gear register](15-gear.md#gear-010--arrh
 
 ## Accepted playtest corrections (unnumbered, after Q285)
 Owner approved compact icon-first home and combat layouts in both orientations, CSS/SVG-first with optional backgrounds, home mechanical and flavour inspection, combat mechanical tooltips, on-demand sorting, compact counters, borderless enemies, persistent hand/actions and side drawer, plus celebratory earnings popup/music. See [UI](17-layout-and-ui.md) and [audio](10-audio-presentation.md). Q286 remains next unused question. No balance or capacity change implied by illustrative mockups.
+
+## Raid-screen playtest feedback after Q285 (2026-12-30)
+Owner reviewed actual v0.2 portrait/landscape screenshots and approved capture of eleven raid-screen corrections, plus hit shake/red flash, landed-critical screen shake, freeze dim and Burn edge gradients. See [UI RAID-UI-01–11](17-layout-and-ui.md) and [AV raid feedback](10-audio-presentation.md), FR-049–052 / T30–33. Owner likes existing reward popup; preserve it. Documentation only requested; implementation explicitly on hold pending further owner instruction. Q286 remains unused. Exact placement, orientation fallback and effect timing/scope refinements are proposals/TBD, not gameplay approvals.
