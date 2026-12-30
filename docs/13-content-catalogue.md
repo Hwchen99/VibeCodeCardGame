@@ -19,3 +19,13 @@ Seasonal windows vary by item (Q134 D accepted). Christmas Tree Trunk exact wind
 | GEAR-003 | Wedding Rings | x1.5 outgoing damage while equipped; duplicate rings multiply independently; eligible sources TBD |
 
 Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana threshold, boss eligibility and trigger timing TBD. No implementation yet.
+
+## Approved equipment rules (Q142–149)
+- Q142: Default critical multiplier x2; modifiers may alter it under existing outgoing scaling rules.
+- Q143: Flat damage reductions stack additively when applied together.
+- Q144: Minimum 1 damage for otherwise damaging incoming attacks after mitigation; explicit blocking remains separate.
+- Q145: Named weapon variants may be direct upgrades or offer trade-offs.
+- Q146: Fixed numerical attributes per named item, no randomized stat rolls for identical named items.
+- Q147: Conditional evolution, special rewards and item-specific upgrade methods; exact recipes TBD.
+- Q148: Katana execution threshold checked after direct damage, with selected boss resistance; threshold values and variants TBD.
+- Q149: Equipment resolution follows equipped left-to-right order; mixed flat and percentage effects can be order-sensitive. Final incoming damage floor applies after mitigation. Exact rounding and interaction with other combat phases TBD.
