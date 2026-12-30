@@ -139,3 +139,15 @@ All upgrades are run-scoped, not permanent account stat progression, consistent 
 - Q237: Minimum purchase price $1 after discounts; no free shop gifts.
 - Q238: Economy equipment occupies ordinary equipment slots.
 - Q239: Raid reward breakdown animated sequentially with musical feedback respecting playback speed; instant mode summarizes. Presentation cannot change reward calculation.
+
+## Approved shop rules (Q240–249)
+- Q240: Round final discounted purchase price down to integer dollars, minimum $1.
+- Q241: Resale uses original undiscounted price with standard resale percentage and item-specific exceptions. Buyback and finite listings must prevent infinite trading loops.
+- Q242: Buyback costs exactly the amount received on sale.
+- Q243: GEAR-009 eShop Premium Member Card: 15% shop discount while equipped; distinct item from standard GEAR-008. Multiplicative discount stacking applies.
+- Q244: Standard membership card has no spending- or purchase-based evolution.
+- Q245: Temporary inventory overflow permitted at home; resolve before raid departure.
+- Q246: Explicit Buy button for each purchase; interpreted as inspection then Buy commits without additional confirmation modal. Owner may clarify.
+- Q247: Crate category and selection count disclosed before purchase; exact contents and full pool not shown.
+- Q248: Core shop categories always available, with rotating special categories; exact core list TBD.
+- Q249: Purchased listings remain visible as Sold out until next refresh.
