@@ -97,4 +97,4 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. No implementation auth
 | ID | Requirement | Verification |
 |---|---|---|
 | FR-057 | Named raid-area header, Chapter terminology, current/total wave progress and round. | T38 |
-| FR-058 | Centralized neutral-English string resources, stable keys and character budgets; independent of simulation and runtime engine. | T39 |
+| FR-058 | Centralized language resources, stable keys, consistent glossary and layout budgets independent of simulation, engine and resource format; mechanical wording matches actual triggers/effects, flavour separate, localization-ready. | T39 |
