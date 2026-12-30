@@ -1,12 +1,13 @@
 # Game design document
-ID GDD-001 | Revision 0.5 | 2026-12-30 | Owner-confirmed direction with provisional implementation details.
+ID GDD-001 | Revision 0.6 | 2026-12-30 | Owner-confirmed direction with provisional implementation details.
 
 ## Product identity
 Zombie Heist is a mobile-first, single-player, finite-deck combat roguelike with dark comedy, ordered card combinations, elemental reactions, household weapons and gear, and zombie-infested raids. The survivor returns home to heal/restock, arrange the deck and equipment, shop through fictional eShop, and depart again. Eight Antes form the standard run; Endless Mode continues after victory or through its separate unlock. No real-money transactions, account stat progression or automatic recycling of spent cards. Power fantasy grows from readable early combat to astronomical postgame damage. Engine choice pending APK device validation and owner approval.
 
 ## Authoritative subsystem specifications
-- [Weapons](14-weapons.md)
-- [Gear and equipment](15-gear.md)
+- [Weapons item register](14-weapons.md)
+- [Gear item register](15-gear.md)
+- [Shared equipment mechanics](21-equipment-mechanics.md)
 - [Cards and deck](16-cards-and-deck.md)
 - [Layout and UI](17-layout-and-ui.md)
 - [Game flow and progression](18-game-flow.md)
@@ -16,7 +17,7 @@ Zombie Heist is a mobile-first, single-player, finite-deck combat roguelike with
 - [Content catalogue](13-content-catalogue.md)
 - [Decision register](07-decisions.md)
 
-The linked subsystem documents supersede the previous monolithic gameplay sections. Specific later Q decisions override earlier general rules. Proposed values and TBDs are not approved balance. Historical GDD revision 0.4 remains in Git history. Requirements, test plan and architecture remain separately controlled; reconcile changes through the governance process.
+Item registers own individual content; shared mechanics own general rules; the catalogue indexes content. The linked documents supersede the previous monolithic gameplay sections. Specific later Q decisions override earlier general rules. Proposed values and TBDs are not approved balance. Historical GDD revision 0.4 remains in Git history. Requirements, test plan and architecture remain separately controlled; reconcile changes through the governance process.
 
 ## Implementation boundaries
 M2 implements combat foundations, cards, elements, gear, enemies and presentation before the full safehouse/economy vertical slice. See [M2 plan](12-combat-implementation-plan.md). No production implementation implied by a confirmed design.
