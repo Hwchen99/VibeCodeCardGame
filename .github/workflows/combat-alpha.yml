@@ -28,6 +28,9 @@ jobs:
       - run: node alpha/build.mjs
       - run: node --test alpha/engine.test.mjs
       - run: node --check alpha/ui.js
+      - run: npm install --prefix alpha --no-save --package-lock=false playwright@1.51.1
+      - run: npx --prefix alpha playwright install --with-deps chromium
+      - run: node alpha/browser-smoke.mjs
       - uses: actions/upload-artifact@v6
         with:
           name: zombie-heist-combat-alpha-web
