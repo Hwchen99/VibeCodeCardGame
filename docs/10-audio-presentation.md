@@ -1,0 +1,20 @@
+# Audio, presentation and numeric scale
+ID AV-001 | Draft | 2026-12-30
+
+## Owner direction
+- Endless builds should support damage on the order of 10^23 and beyond (10e23 literally equals 10^24); this is a target, not a cap.
+- Elemental hits have distinct musical impact sounds, with pitch rising across consecutive hits, inspired by the escalating feedback principle of Balatro. Original sounds and music only.
+- Consider animations and music alongside simulation when comparing Rust/WASM and pure TypeScript. Technology decision remains pending comparison.
+
+## Proposed sound palette (mapping subject to owner review)
+Fire: warm metallic dang; Electric: bright ding/dang; Ice: resonant duang; Water: hollow dung/dong; Physical: dry bonk. These are proposed assignments of owner sound examples, not recorded assets.
+Use original pitched samples or synthesis; pitch progression per resolved hit, bounded audible range, reset at sequence boundary, distinct reaction/critical cues. Avoid clipping or excessive simultaneous voices. Keep music independent from game logic and SFX, with independent volume/mute controls. Mobile browser audio starts after user gesture; suspend/resume appropriately on background/foreground. No copied soundtrack or samples.
+
+## Proposed presentation architecture
+Core resolves deterministic ordered events; UI playback consumes immutable event list. Animation/audio scheduling never changes simulation outcomes or RNG. Fast mode plays readable staggered impact events; instant mode compresses visual events and plays summarized audio rather than flooding voices. Aggregate long trigger chains without changing actual combat. Disable input during playback where needed; offer skip/reduced motion.
+
+## Proposed feasibility comparison
+Compare equivalent Rust/WASM and TypeScript engines on identical seeded commands and exact numeric fixtures including 10^23, 10^24 and larger; use BigInt/BigUint or explicit large-number abstraction, canonical decimal-string serialization, explicit rounding. JS Number cannot represent all integers in this range exactly. Compare startup/download, engine computation, serialization and bridge overhead separately from UI; then measure end-to-end animation frame pacing, audio scheduling, touch latency and background/resume on mobile. No speed claims without measurements. Test sustained chains with bounded event queues. Numeric display scientific notation for large values; no outgoing gameplay multiplier cap.
+
+## Status
+Design direction captured; no audio assets, playback implementation, benchmark or new tests completed. Production engine decision pending Q132.
