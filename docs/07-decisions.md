@@ -1,6 +1,6 @@
 # Decision register
 ID DEC-001 | Revision 0.8 | 2026-12-30
-Source: owner discussion through Q284. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+Source: owner discussion through Q285. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -248,4 +248,8 @@ Item-specific details are authoritative in registers 14 and 15; shared equipment
 | Q283 | Accepted | [Combat Alpha scope](12-combat-implementation-plan.md) |
 | Q284 | Accepted; CSS/SVG preference interpreted | [Combat Alpha scope](12-combat-implementation-plan.md) |
 
-New content GEAR-010 Arrh9 recorded in [gear register](15-gear.md#gear-010--arrh9). Q285 source eligibility pending.
+New content GEAR-010 Arrh9 recorded in [gear register](15-gear.md#gear-010--arrh9). Q285 accepted: Arrh9 amplifies all explicitly electrical damage including qualifying reactions, not Shock application strength. Revised owner flavour recorded verbatim in gear register.
+
+| Source | Status | Authoritative document |
+|---|---|---|
+| Q285 | Accepted | [Arrh9](15-gear.md#gear-010--arrh9) |
