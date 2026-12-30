@@ -4,17 +4,19 @@ export type Card = {id:number; name:string; rank:number; elements:Element[]; dam
 export const elements:Element[]=['Fire','Electric','Ice','Water','Physical'];
 const templates:{name:string;elements:Element[]}[]=[
 {name:'Chilli Powder',elements:['Fire']},{name:'Faulty Battery',elements:['Electric']},{name:'Ice Cubes',elements:['Ice']},{name:'Water Balloon',elements:['Water']},{name:'Brick',elements:['Physical']},{name:'Wet Socket',elements:['Water','Electric']},{name:'Frozen Spark',elements:['Ice','Electric']},{name:'Boiling Kettle',elements:['Fire','Water']}];
-export const cards:Card[]=Array.from({length:24},(_,id)=>{const t=templates[id%templates.length],rank=1+id%9;return {id,...t,rank,damage:BigInt(8+2*rank),stacks:3}});
+export const cards:Card[]=Array.from({length:24},(_,id)=>{const t=templates[id%templates.length],rank=1+id%9;return {id,...t,rank,damage:BigInt(8+2*rank)*10n,stacks:3}});
 export type Item={id:string;name:string;description:string;icon:string;kind:'weapon'|'gear';capacity?:number;pending?:boolean;flavour?:string};
 export const items:Item[]=[
 {id:'WPN-001',name:'Christmas Tree Trunk',description:'25% chance to stun on direct hit.',icon:'tree',kind:'weapon'},
 {id:'WPN-002',name:'Frying Pan',description:'Every third direct hit is critical.',icon:'pan',kind:'weapon'},
 {id:'WPN-003',name:'Katana',description:'Execute at 15% remaining HP; selected boss resists.',icon:'blade',kind:'weapon'},
+{id:'WPN-004',name:'Rusty Pipe',description:'Adds 2.0 damage on direct hits, losing 0.1 bonus per landed hit. Becomes Broken Pipe after 20 hits.',icon:'blade',kind:'weapon'},
+{id:'WPN-005',name:'Broken Pipe',description:'Adds 0.1 damage on direct hits.',icon:'blade',kind:'weapon'},
 {id:'GEAR-001',name:'Lid',description:'Reduce incoming attack damage by 3.',icon:'lid',kind:'gear'},
 {id:'GEAR-002',name:'Plastic Bag',description:'Adds one equipped slot.',icon:'bag',kind:'gear',capacity:1},
 {id:'GEAR-003',name:'Wedding Rings',description:'×1.5 outgoing damage.',icon:'rings',kind:'gear'},
 {id:'GEAR-004',name:'Bag of Fruit',description:'Heal 10 after enemy phase; five uses, then Plastic Bag.',icon:'fruit',kind:'gear'},
-{id:'GEAR-005',name:'Ugly Necklace',description:'Shop listing lasts two visits. Combat effect pending.',icon:'necklace',kind:'gear',pending:true},
+{id:'GEAR-005',name:'Ugly Necklace',description:'Add 10 outgoing direct damage and 3 incoming direct damage after multipliers, before mitigation. Shop listing lasts two visits.',icon:'necklace',kind:'gear'},
 {id:'GEAR-006',name:'Empty Wallet',description:'×2 damage at $0.',icon:'wallet',kind:'gear'},
 {id:'GEAR-007',name:'Piggy Bank',description:'Earn $1 each completed round, up to $5 per raid.',icon:'pig',kind:'gear'},
 {id:'GEAR-008',name:'eShop Member Card',description:'5% discount (economy sandbox).',icon:'member',kind:'gear'},
@@ -27,4 +29,4 @@ export const items:Item[]=[
 ];
 export const itemById=(id:string)=>{const v=items.find(x=>x.id===id);if(!v)throw Error('Unknown item '+id);return v};
 export const cardById=(id:number)=>{const c=cards.find(x=>x.id===id);if(!c)throw Error('Unknown card '+id);return c};
-export const balance={hand:8,playerHP:100n,freezeThreshold:6,guard:3,panHits:3,katanaPercent:15n,lid:3n,pigCap:5n,fallback:2n,recovery:3,fruitUses:5,fruitHeal:10n};
+export const balance={hand:8,playerHP:1000n,freezeThreshold:6,guard:3,panHits:3,katanaPercent:15n,lid:30n,pigCap:5n,fallback:20n,recovery:3,fruitUses:5,fruitHeal:100n};
