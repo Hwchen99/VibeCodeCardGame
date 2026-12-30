@@ -1,5 +1,5 @@
 # Cards and deck management
-ID: CARD-SPEC-001 | Revision 0.4 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: CARD-SPEC-001 | Revision 0.5 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 All acquired card instances owned for run. Free deck assembly at home; minimum one card, no maximum deck size; duplicates allowed. Sell unwanted cards for dollars. No defense cards or energy. Played cards enter spent pile; no automatic recycling. Unexecuted cards not spent. Retain up to five unplayed cards; other unplayed cards return to bottom of draw pile. Select and order up to five cards before committing. Pass freely. Provisional starting stats: HP 100, hand 8, deck 24, base damage 10–25; no final balance values yet. Automatically refill to maximum hand size each round; no free opening redraw. Cards sort automatically by element then rank (Q257/Q260); ordered attack selection remains manual. Recovery through gear, including Recycling Bin destroyed after use; recovery not mandatory. Exhaustion allows existing effects and weak fallback (1–3 damage); fixed fallback damage without multipliers or crits; allow abandonment in stalemate; once per round only after all cards exhausted; passing permits retention/refill; abandonment returns Casual to encounter checkpoint or ends Classic run, without extra rewards.
 
@@ -27,5 +27,19 @@ Named attacks, rank, element(s), exact base damage, effect text; rarity hidden, 
 - Q276: Retain original card name; show level separately.
 - Q278: Some upgrades involve trade-offs rather than unconditional improvements.
 
-## Dedicated deck management page (home playtest feedback)
-Owner requests a dedicated page rather than a small popup, using more screen space and containing filters. Proposed layout: Deck and owned-card Inventory views, compact card grid, sticky back/navigation and deck counts. Proposed filters: element (including dual-element membership), rank, upgrade level, deck membership, and name search; exact options TBD. Filters affect visibility only, not ownership or actual deck membership; automatic element-then-rank sorting remains. Show card count, rank and elemental distribution per Q265. Preserve individual tap add/remove (Q264), separate inventory ownership, minimum one card at departure, unlimited collection/deck size, and manual attack order independence. Long press/hover inspection proposed consistent with raid cards; no implicit add/remove during inspection. No standalone unrestricted upgrade action. Implementation on hold.
+## Dedicated deck management page (owner accepted 2026-12-30)
+Replace the small popup and earlier separate-tab proposal with a dedicated full-screen editor showing both Combat Deck and Card Inventory in the same page. Portrait stacks sections vertically; landscape places them side by side with independently scrollable grids. Sticky back/navigation and deck count. Each card instance belongs to exactly one displayed section: in deck or owned but outside deck. Ownership remains unchanged by transfer.
+
+![Portrait deck editor](ui-concepts/deck.svg)
+
+![Landscape deck editor](ui-concepts/deck-landscape.svg)
+
+| Gesture | Result |
+|---|---|
+| Tap inventory card (+) | Immediately add that individual instance to deck. |
+| Tap deck card (−) | Immediately return that instance to inventory; not sale or deletion. |
+| Hover / long press | Inspect card details without changing membership. |
+| Change filter | Filter visible cards in both sections; never change membership. |
+| Back | Return to safehouse with edits retained; no confirmation or mandatory Save button. |
+
+Automatically sort both sections by element then rank after transfer; preserve stable instance identity for duplicates/upgrades. Quick or no movement animations (Q264); no bulk deck editing. Show total card count and rank/element distributions (Q265). Minimum deck size one is enforced at departure, not by preventing temporary empty editing. No maximum deck size; no inventory ownership cap. Proposed filters: element (dual-element membership), rank, upgrade level and name search; exact filter control design TBD. No standalone unrestricted upgrade action. Illustrative card values and slot counts in wireframes do not establish balance. Implementation remains on hold.
