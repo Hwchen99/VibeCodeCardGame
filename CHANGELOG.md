@@ -25,4 +25,4 @@
 
 
 ## Unreleased experimental v0.3.2
-Q292–304: orientation corrections, card animations, healing/electric/stepped damage/defensive feedback, exact tenths, Ugly Necklace and Rusty/Broken Pipe. Plumber Zombie concept. Implementation and acceptance pending.
+Q292–304: orientation corrections, card animations, healing/electric/stepped damage/defensive feedback, whole-number damage preserved (Q305), Ugly Necklace and round-based Rusty/Broken Pipe. Plumber Zombie concept. Implementation and acceptance pending.
