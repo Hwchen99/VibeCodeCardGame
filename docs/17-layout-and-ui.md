@@ -77,3 +77,6 @@ Owner message had an empty point 8; no requirement inferred. Layout examples, ex
 
 ## Visual references (documentation only)
 The SVG wireframes are editable concept references, not shipped assets. See [UI concept index](ui-concepts/README.md). The new deck editor replaces the prior separate-tab concept.
+
+## Raid header correction (owner, 2026-12-30)
+During raid show the named raid area, not the game title. Display Chapter, wave current/total and segmented progress (completed/current/upcoming), round, survivor HP and balance. Alpha labels are provisional until location catalogue approved. Chapter supersedes Ante. Use centralized resource keys and text budgets; see localization specification.
