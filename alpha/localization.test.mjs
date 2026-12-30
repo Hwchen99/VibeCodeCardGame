@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {validateResources} from './resources/validate.mjs';
+const read=path=>readFileSync(new URL(path,import.meta.url),'utf8');
+const entries=JSON.parse(read('./resources/en.json')),ui=read('./ui.js'),html=read('./index.html');
+test('T44 all literal, HTML and dynamic resource keys resolve',()=>{const catalog=validateResources(entries,ui,html);assert.equal(catalog['Element.Fire'],'Fire');assert.equal(catalog['Progress.Header'],'Chapter {0} · Round {1} · {2}');assert.equal(Object.keys(catalog).length,entries.length)});
+test('T44 dynamic key prefix is not a literal key',()=>{assert.doesNotThrow(()=>validateResources(entries,ui+"\ntr('Element.'+element)",html));assert.throws(()=>validateResources(entries.filter(e=>e.key!=='Element.Fire'),ui,html),/Missing resource Element.Fire/)});
+test('T44 duplicate, missing literal and invalid placeholder rejected',()=>{assert.throws(()=>validateResources([...entries,entries[0]],ui,html),/Invalid resource/);assert.throws(()=>validateResources(entries,ui+"\ntr('Unknown.Key')",html),/Missing resource Unknown.Key/);assert.throws(()=>validateResources(entries.map(e=>e.key==='Game.Title'?{...e,text:'Title {1}'}:e),ui,html),/Invalid placeholders/)});
+test('T44 JSON preserves Unicode and punctuation',()=>{const value='火 & < > " café';const catalog=validateResources([...entries,{key:'Test.Unicode',text:value,maxChars:32}],ui,html);assert.equal(catalog['Test.Unicode'],value)});

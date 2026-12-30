@@ -1,5 +1,5 @@
 # Language, terminology and content writing standard
-ID LOC-SPEC-001 | Revision 0.3 | Owner-confirmed direction | 2026-12-30
+ID LOC-SPEC-001 | Revision 0.4 | Owner-confirmed direction | 2026-12-30
 
 ## Purpose
 Player comprehension is a gameplay requirement. A player must understand what a card or item does, when it triggers, and which outcomes it affects. Localization is more than translating words: keep terminology, mechanical meaning, tone, and layout consistent across languages. Owner clarification: RESX is not mandatory; resource format is an implementation detail.
@@ -31,7 +31,7 @@ Player comprehension is a gameplay requirement. A player must understand what a 
 ## Localization architecture
 Separate simulation, mechanical parameters, localized descriptions and visual presentation. Use stable semantic keys and named or numbered placeholders; never build sentences by concatenating language fragments when order may differ. Stable IDs and save compatibility independent of text. UTF-8, Unicode-aware rendering, language-specific number/plural formatting, fallback to neutral English, no hidden information disclosure via translation. Validate placeholders, missing/duplicate keys, escaping and key parity across locales. Character budgets are design guidance, not truncation; inspect expanded strings on portrait and landscape, wrapping and font fallback. Do not treat source code-point counts as rendered widths or grapheme counts.
 
-Alpha currently experiments with alpha/resources/Strings.resx and a restricted string-only XML build conversion to bundled JS without .NET. Existing migration covers initial raid HUD/actions only. JSON or another suitable format may replace it; no production format or engine decision. Remaining UI, card/item descriptions, logs, accessibility labels, errors and content need incremental migration. No translations claimed; language list and translation review process TBD. Preserve historical decision wording where appropriate.
+Alpha now uses UTF-8 JSON locale resources at alpha/resources/en.json, replacing the obsolete RESX experiment. Each entry carries a semantic key, text and advisory character budget. Build validates duplicate keys, malformed placeholders, required literal keys, HTML labels and explicit dynamic key families, then bundles neutral English into the offline HTML. No XML or .NET dependency. Additional locales, runtime locale selection/fallback, pseudo-localized viewport testing and complete content migration remain pending; this does not select a production engine. Preserve historical decision wording where appropriate.
 
 ## Illustrative mechanical copy (not final content approval)
 - Frying Pan: Every third direct hit lands a Critical Hit. (Alpha provisional interval; verify exact trigger and variant rules.)
@@ -49,3 +49,5 @@ Migrate all touched raid HUD labels (compact Chapter/Round/area template, wave l
 Q290: localize raid drawer navigation/settings and safehouse navigation/settings labels in the same increment. Shared preferences independent of display language. Language choice is offered only when supported locales exist; no translation list invented.
 
 Q291 and status correction: retain visible localized safehouse navigation labels alongside icons, portrait stacked / landscape inline. Use semantic keys for drawer tabs and exact debuff/status names in long-press/hover/focus inspection and accessible names; stack counts/deltas formatted separately, no English-only tooltip strings.
+
+Owner feedback after PR #16 failed: use native JSON resources for the TypeScript browser implementation. No RESX or XML parsing in the active Alpha localization pipeline. Keep the language standard format-neutral at product level; future native implementations may choose their appropriate format.

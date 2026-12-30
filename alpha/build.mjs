@@ -1,9 +1,9 @@
+import {validateResources} from './resources/validate.mjs';
 import fs from 'node:fs';import {execFileSync} from 'node:child_process';const cwd=new URL('./',import.meta.url);execFileSync('npx',['--yes','--package','typescript@5.8.3','tsc','engine.ts','content.ts','--target','ES2022','--module','ES2022','--moduleResolution','bundler','--strict','--skipLibCheck','--outDir','dist'],{cwd,stdio:'inherit'});execFileSync('npx',['--yes','--package','typescript@5.8.3','tsc','../spike/web/audio.ts','--target','ES2022','--module','ES2022','--strict','--skipLibCheck','--outDir','dist'],{cwd,stdio:'inherit'});for(const name of ['index.html','style.css','ui.js'])fs.copyFileSync(new URL(name,cwd),new URL('dist/'+name,cwd));
 // Self-contained offline HTML: bundle our known local modules in dependency order.
 const dist=new URL('dist/',cwd);const read=n=>fs.readFileSync(new URL(n,dist),'utf8');
 const strip=s=>s.replace(/^import[^;]*;\s*/gm,'').replace(/^export\s+(?=(?:class|function|const|let|var)\b)/gm,'');
-const resourceXML=fs.readFileSync(new URL('resources/Strings.resx',cwd),'utf8');
-const strings={};for(const m of resourceXML.matchAll(/<data name="([A-Za-z.]+)" xml:space="preserve"><value>([^<]*)<\/value><comment>maxChars=(\d+);[^<]*<\/comment><\/data>/g)){const [,k,v,limit]=m;if(Object.hasOwn(strings,k)||[...v].length>Number(limit))throw Error('Invalid resource '+k);strings[k]=v}if(Object.keys(strings).length!==[...resourceXML.matchAll(/<data\s/g)].length)throw Error('Unsupported RESX entry');
+const strings=validateResources(JSON.parse(fs.readFileSync(new URL('resources/en.json',cwd),'utf8')),read('ui.js'),read('index.html'));
 fs.writeFileSync(new URL('strings.js',dist),'export const uiStrings='+JSON.stringify(strings)+';\n');
 const script=['strings.js','content.js','engine.js','audio.js','ui.js'].map(n=>strip(read(n))).join('\n;\n');
 if(/^\s*(?:import|export)\s/m.test(script))throw Error('Unexpected module syntax in offline bundle');
