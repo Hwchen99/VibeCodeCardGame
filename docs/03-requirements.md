@@ -84,3 +84,11 @@ Q270–279 card upgrade levels, per-instance changes, selection, visual treatmen
 | FR-051 | Resolved hits shall display exact damage/counting, target-local shake/red flash, landed-critical screen shake, freeze dim and Burn edge gradients, with speed and motion safeguards. | T32 |
 | FR-052 | Preserve approved v0.2 victory popup, payout, save compatibility and deterministic outcomes; raid-only scope. | T29, T33 |
 See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. No implementation authorized by this documentation increment.
+
+## Home screen polish trace (captured; implementation on hold)
+| ID | Requirement | Verification |
+|---|---|---|
+| FR-053 | Flat black outline-style safehouse, standardized slots, responsive portrait/landscape settings and simplified navigation without standalone Upgrades. | T34 |
+| FR-054 | Contextual equipment selection/sorting and hover/long-press mechanical plus flavour inspection without unintended changes. | T35 |
+| FR-055 | Dedicated deck management page with filters, full-screen space and preserved ownership/sorting rules. | T36 |
+| FR-056 | Dedicated Encyclopaedia entry and pages honoring persistent discovery and hidden information rules. | T37 |
