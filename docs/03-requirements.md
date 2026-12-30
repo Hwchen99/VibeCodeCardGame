@@ -71,3 +71,7 @@ Q270–279 card upgrade levels, per-instance changes, selection, visual treatmen
 | FR-043 | All six reactions and multi-wave combat with structured events, deterministic replay and stable save snapshots. | T21–T24 |
 | FR-044 | Original responsive CSS/SVG presentation, selectable playback and audio; separate browser alpha artifact. | T24, T26 |
 | FR-045 | Economy gear logic in isolated fixtures without requiring full shop or campaign. | T25 |
+
+| FR-046 | Both orientations support viewport-sized combat, compact home slots and optional decorative background; no mandatory vertical combat scroll. | T27 |
+| FR-047 | Item inspection, sorting, counters and capacity validation use contextual controls and approved description visibility. | T28 |
+| FR-048 | Victory earnings summary with musical playback; presentation cannot duplicate payout. | T29 |

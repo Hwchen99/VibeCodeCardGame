@@ -1,5 +1,5 @@
 # Layout, navigation and presentation
-ID: UI-SPEC-001 | Revision 0.3 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: UI-SPEC-001 | Revision 0.4 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Mobile-first responsive interface. Show card values and recognized combination names, never live predicted damage. Same deterministic combat result at all playback speeds. Safehouse menu with decorative artwork. Art direction and exact screen layouts TBD. See [audio specification](10-audio-presentation.md) for sound design. Shop UI follows [economy](19-economy.md).
 
@@ -31,3 +31,13 @@ Mobile-first responsive interface. Show card values and recognized combination n
 - Q272: Predetermined card upgrade colour progression, with special visual effects for exceptional upgrades. Exact palette and high-level representation TBD; hidden rarity remains undisclosed.
 - Q273: Show explicit upgrade level alongside border/image colour changes.
 - Q279: Discovery encyclopaedia records each named card once, including highest discovered upgrade level and unlocked variants; no separate entry per upgrade level.
+
+## Accepted Combat Alpha playtest corrections (2026-12-30)
+- Both safehouse and combat adapt to portrait and landscape; no forced rotation. CSS and original SVG first, decorative background images optional. No essential control or information depends on background imagery. Preserve unobstructed background flashes and minimize opaque panels.
+- Combat is a viewport-sized arena, not a scrolling dashboard. Keep hand and primary actions visible without vertical page scrolling in either orientation. Enemy name, intent icon, illustration, HP bar and debuffs in that order; no enclosing enemy card border. Use subtle target highlight.
+- Compact icon-only equipment slots; hover or long press opens mechanical description; tap selects and exposes reorder controls if drag/drop unavailable. Show counters immediately beneath the relevant icon only, using Q168 squares/bars and activation colours. No rarity indication. No permanent description blocks.
+- Keep retention in the existing hand and action bar; eliminate separate large retention panel, retain up to five remains unchanged. A compact side chevron opens draw/deck, spent/discard and combat history views; viewing never changes simulation or draw order. Draw-order disclosure policy remains TBD; show counts/composition without revealing future draw order by default.
+- Home: icon-first equipped slots and separate reserve grid in two or more rows as actual capacity requires. Respect one primary weapon + three base universal slots and provisional reserve capacity five; mockup slot counts are illustrative, not approved capacity changes. Tap item to inspect both Description 1 (mechanical) and Description 2 (flavour/lore), with appropriate equip/remove/reorder actions. Preserve Arrh9 approved flavour verbatim. Hover/long press and accessible keyboard inspection alternatives. Phone/internet icon opens eShop; deck, upgrades and collection separate compact navigation, depart always accessible. In Alpha, unavailable full-shop/progression functions are labelled rather than simulated as complete.
+- Victory reward popup celebrates earned money with line-by-line animated breakdown and original music (Q239); final total and resulting balance visible, continue button. Respect 0.5x/1x/2x/instant and independent audio controls. No popup payout duplication on reload, skip or repeated continue. Failed/abandoned raids receive no earnings.
+- Fix stale capacity error after successful departure; show actual occupied/available slots, distinguish ordinary capacity from demo safety limit, prevent invalid departure and clear errors when corrected.
+- Mockups are visual references, not literal game assets or final content; examples of rarity colours, slots, ranks and effects do not override approved mechanics. No new gameplay balance decision.

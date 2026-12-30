@@ -26,3 +26,6 @@ Use feature branches and PRs after initial documentation baseline; prefer conven
 
 ## Next task
 Q141 Android feasibility: CI build passed (run 52738073602); actual device installation, offline play, saves and audio remain unverified. Production engine approval pending owner decision. Experimental M2 demo may proceed before final engine approval; execute M2 plan (docs/12-combat-implementation-plan.md). Q134–285 are indexed in docs/07-decisions.md and owned by subsystem docs. Experimental TypeScript Combat Alpha approved under Q280–284; provisional numerical balance delegated, not general rule changes. Q285 Arrh9 eligibility approved. Prioritize Combat Alpha implementation and executable test suite; next design question Q286 only when needed for a blocker or playtest feedback. Do not assume approval of new proposals. Keep original browser lab available. Maintain PR workflow and do not claim unverified tests.
+
+## Next playtest increment
+Merged Combat Alpha PR #9; CI 52762346916 passed 23 tests and mobile-width Chromium smoke. Prioritize approved UI redesign in docs/17-layout-and-ui.md and reward presentation in docs/10-audio-presentation.md; FR-046–048, T27–29. Preserve combat rules and save compatibility. Q286 remains next unused question.

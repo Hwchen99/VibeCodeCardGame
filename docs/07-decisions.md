@@ -253,3 +253,6 @@ New content GEAR-010 Arrh9 recorded in [gear register](15-gear.md#gear-010--arrh
 | Source | Status | Authoritative document |
 |---|---|---|
 | Q285 | Accepted | [Arrh9](15-gear.md#gear-010--arrh9) |
+
+## Accepted playtest corrections (unnumbered, after Q285)
+Owner approved compact icon-first home and combat layouts in both orientations, CSS/SVG-first with optional backgrounds, home mechanical and flavour inspection, combat mechanical tooltips, on-demand sorting, compact counters, borderless enemies, persistent hand/actions and side drawer, plus celebratory earnings popup/music. See [UI](17-layout-and-ui.md) and [audio](10-audio-presentation.md). Q286 remains next unused question. No balance or capacity change implied by illustrative mockups.
