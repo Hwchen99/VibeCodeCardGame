@@ -1,5 +1,5 @@
 # Layout, navigation and presentation
-ID: UI-SPEC-001 | Revision 0.6 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: UI-SPEC-001 | Revision 0.7 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Mobile-first responsive interface. Show card values and recognized combination names, never live predicted damage. Same deterministic combat result at all playback speeds. Safehouse menu with decorative artwork. Art direction and exact screen layouts TBD. See [audio specification](10-audio-presentation.md) for sound design. Shop UI follows [economy](19-economy.md).
 
@@ -71,6 +71,9 @@ Documentation only; implementation remains on hold. Separate from raid v0.3 acce
 | HOME-UI-03 | Equipment and reserve slots use standardized flat styling, no bevel/raised 3D treatment; retain recognizable icons, capacity labels and accessible selection. |
 | HOME-UI-04 | Reduce excessive home navigation. Remove standalone Upgrades button; upgrades remain crate/reward-driven under existing rules. Proposed primary navigation: Deck, Encyclopaedia, eShop, Depart, Settings in header. Proposed move Loaners and Raid Setup into clearly labelled Alpha developer/testing settings rather than player navigation; keep testing access. Collection ownership management belongs in Deck; discovery belongs in Encyclopaedia. |
 | HOME-UI-05 | Explicit Encyclopaedia button and dedicated pages. Preserve Q156/Q160/Q279 discovery rules, hidden rarity, silhouettes for undiscovered entries, highest discovered card upgrade and unlocked variants. Proposed categories weapons, gear, cards, enemies, sets and upgrades; exact tabs/discovery triggers TBD. Do not treat loaner availability as permanent discovery. |
-| HOME-UI-06 | Replace small deck modal with dedicated full-screen page with filters and back navigation; see cards specification. Preserve existing deck ownership and sorting rules. |
+| HOME-UI-06 | Replace small deck modal with dedicated full-screen two-section editor: deck and inventory stacked in portrait, side by side in landscape, individual tap transfers, shared filters and Back retaining changes; see cards specification. Preserve existing deck ownership and sorting rules. |
 | HOME-UI-07 | Single tap equipment selects and reveals contextual sorting/management controls; hover or long press displays both mechanical and flavour descriptions (Q155). No accidental selection/reordering on long press. Drag/drop where supported; arrows as fallback. Preserve equip/unequip/swap access and capacity rules. |
 Owner message had an empty point 8; no requirement inferred. Layout examples, exact filter options and category tabs are proposals, not new gameplay approvals. No implementation authorization. Home polish is a separate increment; raid scope remains independently testable.
+
+## Visual references (documentation only)
+The SVG wireframes are editable concept references, not shipped assets. See [UI concept index](ui-concepts/README.md). The new deck editor replaces the prior separate-tab concept.
