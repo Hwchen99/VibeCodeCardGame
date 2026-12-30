@@ -29,3 +29,15 @@ Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana th
 - Q147: Conditional evolution, special rewards and item-specific upgrade methods; exact recipes TBD.
 - Q148: Katana execution threshold checked after direct damage, with selected boss resistance; threshold values and variants TBD.
 - Q149: Equipment resolution follows equipped left-to-right order; mixed flat and percentage effects can be order-sensitive. Final incoming damage floor applies after mitigation. Exact rounding and interaction with other combat phases TBD.
+
+## Approved equipment rules (Q150–159)
+- Q150: Combat counters persist across waves within a raid and reset between raids.
+- Q151: Simultaneous critical multipliers stack multiplicatively.
+- Q152: Katana execution qualifies as an ordinary kill for kill-triggered equipment; execution is distinct from direct damage.
+- Q153: Item-specific cooldowns measured in rounds or kills; exact counting and reset rules TBD. No universal cooldown implied.
+- Q154: Only specific equipment has limited durability or uses.
+- Q155: Combat descriptions are mechanical only; home descriptions additionally include humour and lore.
+- Q156: Permanent discovery encyclopaedia shows undiscovered items as silhouettes, without revealing hidden rarity or undiscovered effects.
+- Q157: Seasonal equipment follows ordinary resale rules.
+- Q158: Curse discovery conditions vary by item.
+- Q159: Hidden set bonuses exist only for exceptionally rare sets; natural synergies remain the norm. Exact combinations and disclosure TBD.
