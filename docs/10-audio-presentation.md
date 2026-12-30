@@ -20,3 +20,6 @@ Compare equivalent Rust/WASM and TypeScript engines on identical seeded commands
 Experimental synthesized audio and benchmark implemented in SPIKE-002; production audio design and device validation remain pending. Production engine decision pending Q133/Q141 Android device verification.
 
 See [layout and UI](17-layout-and-ui.md) for approved Q177–179 and Q239 equipment sounds, speed settings, aggregation and reward playback.
+
+## Combat Alpha victory presentation (owner-confirmed playtest direction)
+Celebrate raid success with a dedicated earnings popup and original synthesized musical feedback. Animate existing reward categories sequentially, then total and resulting balance; instant mode shows complete summary immediately with brief optional cue. Music and SFX obey their independent controls and user-gesture unlock. Presentation is skippable and never credits rewards itself. No copied songs or samples.
