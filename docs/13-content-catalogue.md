@@ -53,3 +53,15 @@ Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana th
 - Q167: Equipment transformation can occur at home or during combat, including enemy abilities. Owner example: funny elite zombie transforms frying pans into pots; duration, reversibility and effects TBD, reconcile with no permanent enemy destruction.
 - Q168: Show equipment activation and multiplier with optional simplified display; passive stacks use numbers; activation countdowns use squares for thresholds <=5 and progress bars for thresholds >5. Red while charging, orange when one trigger remains, green on activation. Numeric/text cues accompany colours. Proposed green flash then reset; exact duration and playback TBD.
 - Q169: Player-selectable number notation. Default and formatting cutoffs TBD.
+
+## Approved equipment rules (Q170–179)
+- Q170: Enemy-induced equipment transformation duration is ability-specific.
+- Q171: Equipment counters reset on transformation/reversion, rather than retaining prior charge.
+- Q172: Theft target is ability-specific; random if unspecified (owner wording "Left random if not specific" interpreted as leave random).
+- Q173: Telegraph theft intent without revealing target item.
+- Q174: Only selected elites/bosses can steal or disable primary weapons; avoid excessive player disruption.
+- Q175: Item-specific expiry and transformation conditions. GEAR-004 Bag of Fruit heals 10 HP per round for five rounds, then becomes GEAR-002 Plastic Bag. Exact healing phase, duration persistence between raids, full-HP handling and capacity transition TBD.
+- Q176: Enemy equipment drop guarantees/probabilities depend on enemy and item.
+- Q177: Category-specific activation sounds and unique sounds for selected special equipment.
+- Q178: Playback speed settings 0.5x, 1x, 2x and 0 (instant); presentation only, no simulation or RNG impact.
+- Q179: Accelerate and aggregate repeated events in extremely long chains without altering actual resolution.
