@@ -1,0 +1,57 @@
+name: Android APK feasibility
+on:
+  pull_request:
+    paths:
+      - 'android-spike/**'
+      - 'spike/web/**'
+      - '.github/workflows/android-spike.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'android-spike/**'
+      - 'spike/web/**'
+      - '.github/workflows/android-spike.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install Android SDK
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;36.0.0"
+      - name: Install experimental dependencies
+        working-directory: android-spike
+        run: npm install --no-audit --no-fund
+      - name: Compile offline TypeScript lab
+        run: |
+          mkdir -p android-spike/www
+          cp spike/web/{engine-ts.ts,audio.ts,compare.ts,compare.css,style.css,compare.html} android-spike/www/
+          node android-spike/prepare.mjs
+          android-spike/node_modules/.bin/tsc android-spike/www/compare.ts --target ES2022 --module ES2022 --moduleResolution bundler --strict --skipLibCheck
+          rm android-spike/www/*.ts
+      - name: Generate Android shell
+        working-directory: android-spike
+        run: |
+          npx cap add android
+          npx cap sync android
+      - name: Build debug APK
+        working-directory: android-spike/android
+        run: bash gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v6
+        with:
+          name: zombie-heist-debug-apk
+          path: android-spike/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
