@@ -1,6 +1,6 @@
 # Decision register
-ID DEC-001 | Revision 0.8 | 2026-12-30
-Source: owner discussion through Q285. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+ID DEC-001 | Revision 0.9 | 2026-12-30
+Source: owner discussion through Q289. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -274,3 +274,12 @@ Owner clarifies that RESX was an example, not a required file format. Approved d
 
 ## Raid refinement following v0.3 playtest (owner, 2026-12-30)
 Owner likes overall v0.3 visual improvement. Move survivor HP beside Settings, landscape gear upper right and portrait gear remains bottom-middle; fix hand jumping to first card after selecting from far end; grow impact numbers without covering avatars and animate enemy HP decreases smoothly with numeric remaining HP within bar. See RAID-UI-12–15 / AV-001 refinement, FR-059–061 / T40–42. Exact animation scale/timing and optional lost-HP trail proposals. Documentation only; no implementation authorization. Q286 unused.
+
+## Q286–289 and compact raid header (accepted)
+| Source | Decision | Authority |
+|---|---|---|
+| Q286 | Normal incoming hit C (severity-dependent smooth HP drain); debuff A (subtle, text below HP); critical/heavy hit B (physical impact). Low HP breathing red edge warning. | AV-001 incoming feedback |
+| Q287 | D: heavy hit >=25% max HP OR >=40% pre-hit current HP removed by single hit. Actual landed critical always strong feedback. | AV-001 |
+| Q288 | D: gentle low-HP breathing starts at 30%, more intense below 15%. | AV-001 |
+| Q289 | C: orange-red Burn left/right; when low HP coexists red danger top/bottom, otherwise all four edges. | AV-001 |
+Owner also accepted compact Chapter / Round / raid area line with wave bar below, HP beside Settings, localization implementation during next increment. See RAID-UI-12–16, LOC-SPEC-001, FR-059–063/T40–44. HP-loss trail and exact animation timing remain proposals. No mechanic or balance change. Next unused question Q290. Earlier Q286-unused notes are historical. Documentation only; wait for explicit implementation authorization.
