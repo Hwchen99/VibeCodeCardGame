@@ -35,3 +35,19 @@ Requirements captured 2026-12-30; implementation on hold pending explicit author
 | Burn | Display red gradients at the left and right screen edges to convey Burn. Proposed interpretation: player Burn is the screen-edge cue; enemy Burn remains locally indicated. Whether the edge effect persists while stacks remain or pulses on application/tick is TBD. |
 
 Keep the baseline raid background black. Do not let visual overlays obscure card controls, HP, targeting or debuff text. Animate actual event ordering and resolved values, including reaction kills and wave transitions; never invent intermediate damage or alter the engine result. Preserve existing original musical impact sounds and independent volume settings. Respect 0.5x/1x/2x/instant; instant and reduced-motion modes omit shaking and animated counting, retaining readable static values/status cues. Avoid rapid strobing, full-screen red flashes and excessive shaking; proposed bounded, short effects, exact duration/intensity TBD through playtest. The owner-approved v0.2 earnings popup stays unchanged.
+
+## Impact and enemy HP refinement after v0.3 playtest (2026-12-30)
+Owner reports existing attack feedback lacks punch, damage text covers enemy illustration, and HP bar decrease is not smooth. Preserve existing local red flash/shake, landed-critical screen shake, Frozen dim and Burn edge cues.
+
+Required: damage numbers become visibly larger during each impact sequence; position in dedicated free space beside/above the affected avatar, never over its illustration, intent, HP or another target. Enemy HP bar itself contains legible remaining/max HP and smoothly decreases following actual resolved damage. Sequential attacks use exact event values, not prediction.
+
+Proposed playback choreography (timing and scale subject to visual review):
+1. Start from displayed pre-hit HP and existing fill.
+2. Land the resolved hit, show the exact damage beside its target; grow number with bounded scale (e.g. 0.9x to 1.35x), with a stronger emphasis for landed criticals. Distinguish growth in size from changing the damage value; do not invent damage or apply an extra multiplier.
+3. Set remaining/max HP label to resolved post-hit HP; animate fill from previous to new fraction, optionally retain a short contrasting lost-HP trail. Numeric label is readable throughout; use contrasting text over both filled/unfilled portions.
+4. Complete the transition or intentionally aggregate long chains before next impact, then clear transient number. Wave transitions must not animate damage against the wrong enemy; final HP matches simulation exactly. Use exact integer event data for number/HP, clamp display fraction, no gameplay rounding changes.
+5. Respect 0.5x/1x/2x; instant/reduced-motion shows static resolved values and final bar without shaking, scaling or tweening. Prevent overlap at large-number formats and narrow landscape heights. Retain original audio and reward popup unchanged.
+
+![Hit sequence reference](ui-concepts/hit-sequence.svg)
+
+Documentation only; no animation implementation or acceptance claim.
