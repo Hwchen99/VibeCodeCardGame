@@ -16,3 +16,6 @@ Precommit ordered sequence and targets; full sequence bonuses apply to executed 
 
 ## Confirmed decisions and implementation notes
 See linked specifications and decision register for source decisions.
+
+## Exact tenths and flat modifiers (Q301,303)
+All combat HP, damage, healing, attack, flat mitigation and damage-event amounts use BigInt tenths (scale 10). Existing whole-unit constants multiplied by 10; percentages and counters unchanged. Ratio stages truncate toward zero at 0.1 precision; minimum ordinary landed damage remains 1.0 (10 units), explicit avoidance zero. Flat outgoing and incoming necklace adjustments after multiplicative stages before flat/percentage mitigation; pipe bonus after multipliers (experimental direct-hit interpretation). No integer currency scaling. Versioned old-save migration scales only combat quantities; avoid scaling reward, money or counters. UI formats exact decimal values, no Number conversion for large magnitudes.
