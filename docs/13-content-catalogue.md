@@ -23,7 +23,7 @@ Frying Pan hit count, crit factor, reset and eligible hit sources TBD. Katana th
 ## Approved equipment rules (Q142–149)
 - Q142: Default critical multiplier x2; modifiers may alter it under existing outgoing scaling rules.
 - Q143: Flat damage reductions stack additively when applied together.
-- Q144: Minimum 1 damage for otherwise damaging incoming attacks after mitigation; explicit blocking remains separate.
+- Q144 (revised): Minimum 1 damage for otherwise damaging incoming attacks after mitigation. Selected bosses may bypass damage reduction through explicitly defined abilities; bypass scope and interaction with explicit blocking TBD. Explicit blocking remains separate.
 - Q145: Named weapon variants may be direct upgrades or offer trade-offs.
 - Q146: Fixed numerical attributes per named item, no randomized stat rolls for identical named items.
 - Q147: Conditional evolution, special rewards and item-specific upgrade methods; exact recipes TBD.
