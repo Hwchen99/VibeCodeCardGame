@@ -102,3 +102,16 @@ All upgrades are run-scoped, not permanent account stat progression, consistent 
 - Q207: Shop discounts arise from equipment or permanent upgrades, not random discounts. Time-limited listings are separate from discount eligibility.
 - Q208: Refresh shop inventory after every completed raid; no paid reroll, consistent with previous decisions.
 - Q209: Listings may expire after a raid or persist across multiple refreshes according to item-specific rules. Owner example: Ugly Necklace (GEAR-005) persists for multiple refreshes as a recurring joke. Combat effect, price, persistence count and flavour text TBD. Shop refresh persistence does not imply inventory duplication.
+
+## Approved economy and shop rules (Q210–219)
+- Q210: Online shopping application interface.
+- Q211: Immediate purchases; no shopping cart.
+- Q212: Standard resale percentage with item-specific exceptions; rates TBD.
+- Q213: Buyback available before leaving current shop; exact pricing TBD.
+- Q214: Fictional customer reviews, ratings and humorous shopping metadata; not reliable signals of item strength or hidden rarity.
+- Q215: One purchase per listing. Owner intent: prevent bulk buying seven rings in one shop round. Duplicate gear across distinct acquisition opportunities remains allowed; same-item multiple distinct listings policy TBD.
+- Q216: No free shop gifts; previous earned rewards and non-shop rewards unaffected.
+- Q217: Gold interest unlocked through equipment or permanent upgrades; rates, cap and timing TBD.
+- Q218: Shop special events may be random or triggered by equipment/upgrades.
+- Q219: No ordinary gold cap in Endless Mode; use large-number representation as needed.
+- Revised GEAR-005 Ugly Necklace: persists for two consecutive shop visits only (interpreting owner '2 rounds' in shop-refresh context), then listing removed if unsold. Effect and price TBD.
