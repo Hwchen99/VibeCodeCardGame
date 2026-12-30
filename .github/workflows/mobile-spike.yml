@@ -1,0 +1,48 @@
+name: Mobile WASM spike
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: cargo test --manifest-path spike/Cargo.toml
+      - run: cargo run --quiet --manifest-path spike/Cargo.toml --bin replay > /tmp/native-replay.json
+      - run: cargo install wasm-pack --locked
+      - run: wasm-pack build spike --target web --out-dir web/pkg
+      - run: npx --yes --package typescript@5.8.3 tsc spike/web/app.ts --target ES2022 --module ES2022 --moduleResolution bundler --strict --skipLibCheck
+      - name: Verify actual WASM replay against native
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; import init,{replay_probe} from './spike/web/pkg/zombie_spike.js'; await init({module_or_path:fs.readFileSync('./spike/web/pkg/zombie_spike_bg.wasm')}); if(JSON.stringify(JSON.parse(replay_probe()))!==JSON.stringify(JSON.parse(fs.readFileSync('/tmp/native-replay.json','utf8')))) throw Error('Replay mismatch');"
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: spike/web
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5
