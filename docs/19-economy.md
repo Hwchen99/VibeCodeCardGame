@@ -1,5 +1,5 @@
 # Economy, eShop, crates and upgrades
-ID: ECO-SPEC-001 | Revision 0.1 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
+ID: ECO-SPEC-001 | Revision 0.2 | 2026-12-30 | Owner-confirmed direction; unresolved values TBD; implementation pending.
 
 Digital dollars only (Q228/Q230); no real payments or commerce integrations. Themed shopping categories explain contents. Direct listings and themed crates; no paid rerolls. Listings refresh after completed raids; predetermined seeded contents proposed to prevent reload rerolls. Permanent upgrades are run-scoped, not account stat progression. See [layout](17-layout-and-ui.md) for presentation and [catalogue](13-content-catalogue.md) for named economy gear.
 
@@ -54,3 +54,5 @@ Digital dollars only (Q228/Q230); no real payments or commerce integrations. The
 - Q247: Crate category and selection count disclosed before purchase; exact contents and full pool not shown.
 - Q248: Core shop categories always available, with rotating special categories; exact core list TBD.
 - Q256: Manual multi-selection and bulk sale permitted; no automatic sale filters.
+
+- Q277: Upgraded cards have increased resale value based on upgrade level; exact formula TBD and must preserve anti-farming constraints.
