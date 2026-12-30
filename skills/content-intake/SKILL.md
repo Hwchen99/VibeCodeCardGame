@@ -39,3 +39,6 @@ Record concept first; clarify whether it blocks incoming hits or triggers from o
 
 ## Mandatory weapon and gear record fields
 Use one heading per stable ID and name with a field/value table: ID; Name; Status; Description 1 (mechanical, combat); Description 2 (flavour/lore, home); Effect / parameters; Trigger / eligible sources; Combat / system logic; Stacking / restrictions; Duration / reset / evolution; Slot / capacity; Acquisition / availability; Internal rarity (hidden); Base purchase price ($, undiscounted); Resale value ($); Visual / audio feedback; Open decisions / tests. Unknown values are TBD, not zero. Mark draft flavour as proposed; no invented approved prices. Each defined variant gets its own ID. General rules belong in 21, not repeated as new item-specific decisions. Catalogue 13 contains only ID, name and register link for these items.
+
+## Language review
+Apply docs/22-localization.md to every new or revised content entry. Mechanical text states actual trigger, source/target, effect, conditions and relevant duration/reset; flavour is separate. Preserve owner-approved flavour verbatim. Use glossary terms and parameters from authoritative content; do not invent balance or omit restrictions to fit. Mark provisional wording and test description against mechanics before shipping.
