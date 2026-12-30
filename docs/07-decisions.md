@@ -289,3 +289,21 @@ Settings lives inside existing raid drawer, not gameplay header. Safehouse Setti
 
 ## Q291 and drawer/status refinements (accepted)
 Q291 C: safehouse navigation icon above visible label in portrait; icon left of label in landscape, including Depart. Owner also requires a single-step raid drawer with tabs at top and selected cards/log/options below; no nested menu. Debuffs use icons with exact localized name available on long press, accessible equivalents. See HOME-UI-09, RAID-UI-17–18, FR-064–065/T45–46. Next unused Q292. Documentation only.
+
+## Q292–304: v0.3.2 owner decisions (2026-12-31)
+| Q | Decision | Owner specification |
+|---|---|---|
+| 292 | Landscape side action stack; portrait bottom actions; preserve tall cards, smooth selection/departure, enemy boundaries and orientation-specific gear | 17 |
+| 293 | Player actual healing green edge pulse; enemy local feedback | 10 |
+| 294 | Electrical damage including reactions eligible; no flash on status application; shared cooldown | 10 |
+| 295 | Count-up medium/heavy damage; small pop | 10 |
+| 296 | Spongey squash/stretch growth (confirmed by Q298 refinement) | 10 |
+| 297 | Shared two-second flash cooldown | 10 |
+| 298 | Severity-dependent fade/float/hold; squash at each numerical step | 10 |
+| 299 | Shield block; zoom-out for intangible, dodge and evasion | 10 |
+| 300 | Ugly Necklace flat outgoing bonus and lesser incoming penalty; provisional +10/+3 | 15 |
+| 301 | Flat after multipliers before mitigation | 20/21 |
+| 302 | Rusty Pipe deteriorates +2 by 0.1 per landed hit, becomes Broken Pipe at exhaustion, permanent +0.1 (transformation overrides continued negative proposal) | 14 |
+| 303 | Exact BigInt tenths for HP and damage, not currency or counters | 04/20 |
+| 304 | Pipe deterioration never resets during run | 14 |
+Owner explicitly authorized documentation and implementation. New question Q305 only for consequential unresolved details; prioritize playtest. Plumber Zombie content approved in concept; encounter placement, loot, exact enemy balance pending. No new dodge/immunity mechanic authorized.
