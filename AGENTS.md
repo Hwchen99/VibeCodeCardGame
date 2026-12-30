@@ -1,5 +1,5 @@
 # Agent instructions
-Revision 0.7 | 2026-12-30 | Owner: repository maintainer
+Revision 0.8 | 2026-12-30 | Owner: repository maintainer
 
 ## Start every session
 1. Read README.md, docs/07-decisions.md, docs/03-requirements.md and docs/06-roadmap.md.
@@ -25,12 +25,12 @@ Do not choose an engine without owner approval. Separate simulation, content, UI
 Use feature branches and PRs after initial documentation baseline; prefer conventional commits. Record each product decision in its owning subsystem specification and index it in the decision register. Weapon and gear item details belong in registers 14 and 15; general rules in 21. Catalogue 13 indexes those items and holds other content until dedicated registers exist. Always use the structured item record in content-intake skill; do not invent prices or flavour approval. Avoid duplicate authoritative rules; cross-link instead. Record architectural changes in ADRs. Reconcile requirements and tests before implementing changed rules. Definition of done: requirement trace, tests and evidence, current docs, review of save compatibility and platform impact. No engine or license approved yet.
 
 ## Next task
-Q141 Android feasibility: CI build passed (run 52738073602); actual device installation, offline play, saves and audio remain unverified. Production engine approval pending owner decision. Experimental M2 demo may proceed before final engine approval; execute M2 plan (docs/12-combat-implementation-plan.md). Q134–285 are indexed in docs/07-decisions.md and owned by subsystem docs. Experimental TypeScript Combat Alpha approved under Q280–284; provisional numerical balance delegated, not general rule changes. Q285 Arrh9 eligibility approved. Prioritize Combat Alpha implementation and executable test suite; next design question Q286 only when needed for a blocker or playtest feedback. Do not assume approval of new proposals. Keep original browser lab available. Maintain PR workflow and do not claim unverified tests.
+Q141 Android feasibility: CI build passed (run 52738073602); actual device installation, offline play, saves and audio remain unverified. Production engine approval pending owner decision. Experimental M2 demo may proceed before final engine approval; execute M2 plan (docs/12-combat-implementation-plan.md). Q134–290 are indexed in docs/07-decisions.md and owned by subsystem docs. Experimental TypeScript Combat Alpha approved under Q280–284; provisional numerical balance delegated, not general rule changes. Q285 Arrh9 eligibility approved. Prioritize Combat Alpha implementation and executable test suite; next design question Q291 only when needed for a blocker or playtest feedback. Do not assume approval of new proposals. Keep original browser lab available. Maintain PR workflow and do not claim unverified tests.
 
 ## Next playtest increment
 Merged Combat Alpha PR #9; CI 52762346916 passed 23 tests and mobile-width Chromium smoke. Prioritize approved UI redesign in docs/17-layout-and-ui.md and reward presentation in docs/10-audio-presentation.md; FR-046–048, T27–29. Preserve combat rules and save compatibility. Q286 remains next unused question.
 
-## Current owner hold (2026-12-30)
+## Historical owner hold (2026-12-30; lifted for v0.3 below)
 Raid screen v0.3 requirements recorded in UI-SPEC-001 / AV-001, FR-049–052 and T30–33. Owner explicitly requests documentation first and no implementation changes. Do not begin v0.3 coding, CSS, SVG, deployment or gameplay changes until further explicit owner authorization. Scope raid screen only; preserve v0.2 earnings popup. Q286 remains unused.
 
 Home feedback HOME-UI-01–07, FR-053–056 and T34–37 also captured under the same documentation-only hold. Do not implement home/deck/encyclopaedia polish until explicitly authorized; treat as separate acceptance increment from raid polish. Earlier home tap inspection and standalone Upgrades navigation superseded by latest owner feedback.
@@ -42,4 +42,4 @@ Owner lifted the prior implementation hold after merging PRs #12 and #13. Experi
 Use Chapter (not Ante) in active player-facing text. Use stable resource keys and the language, terminology and content writing standard in docs/22-localization.md. RESX is experimental, not required. Each implementation increment reviews touched player-facing text for mechanical accuracy, comprehension, consistency and localization readiness. Preserve exact approved flavour and stable IDs. Do not duplicate hardcoded translations or truncate to fit.
 
 ## Next raid refinement (2026-12-30)
-PR #14 merged and owner provided v0.3 device feedback. New RAID-UI-12–15, FR-059–061/T40–42 captured in documentation only. Do not implement this refinement until explicitly authorized. Preserve combat rules, reward popup and home pages. Apply LOC-SPEC-001 language standard.
+PR #14 merged and owner provided v0.3 device feedback. New RAID-UI-12–17 and HOME-UI-08, Q286–290, FR-059–064/T40–45 captured in documentation only. Do not implement this refinement until explicitly authorized. Preserve combat rules, reward popup and home pages except Q290 navigation. Implement localization infrastructure and touched raid/navigation text per LOC-SPEC-001 during the next increment. Future critical-HP breathing BGM is deferred to music work. Read pre-cook review in docs/23-pre-cook-review.md. Q291 is next unused. Review all affected specs, tests and current code before implementing; no coding until owner explicitly authorizes.
