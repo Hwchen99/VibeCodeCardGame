@@ -26,3 +26,6 @@ Implement from the relevant subsystem documents [weapons](14-weapons.md), [gear]
 - Q284: Simple original illustrations; use CSS/SVG where practical (interpreting owner 'css?' as preferred implementation approach, not an exclusive constraint).
 - Q285 approved all explicitly electrical damage for Arrh9; x1.5 provisional demo multiplier. Proceed with Combat Alpha implementation; prefer playtest-driven follow-up to broad grilling.
 - Before coding: allocate requirement and test coverage; preserve existing public lab; use separate feature branch/PR when appropriate. No new implementation or verification claimed here.
+
+## Post-v0.3 increment gate
+See [pre-cook review](23-pre-cook-review.md), UI-SPEC-001, AV-001 and LOC-SPEC-001 for Q286–290 and FR-059–064/T40–45. Documentation review first; no implementation until owner authorization. No production engine or balance change. Critical-HP breathing music is future music scope.
