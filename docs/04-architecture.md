@@ -1,5 +1,5 @@
 # Software architecture description
-ID SAD-001 | Revision 0.4 | Proposed | 2026-12-30
+ID SAD-001 | Revision 0.5 | Proposed | 2026-12-30
 
 ## Context and concerns
 Single-player local client, browser/native desktop, mobile planned. Player: responsiveness, accessibility, save integrity. Developer: deterministic testing, extensible content, platform parity. No live commerce or backend required initially.
@@ -18,7 +18,7 @@ flowchart TD
 ```
 
 ## State and interfaces
-RunState: seed, content version, mode, Ante/raid, gold, card collection/deck, gear instances/storage, shop listings/checkpoint. CombatState: player/enemies, intentions, draw/hand/spent, retention, status application order, trigger counters, wave, pending effects, RNG state. Content definitions: Card, Gear, Enemy, Reaction, Encounter, ShopListing. Stable instance IDs, immutable definitions, mutable instance data. Commands: StartRaid, CommitSequence, PassTurn, RetainCards, ReorderGear, PurchaseListing, LoadCheckpoint. UI consumes events; never mutates damage or RNG.
+RunState: seed, content version, mode, Chapter/raid, gold, card collection/deck, gear instances/storage, shop listings/checkpoint. CombatState: player/enemies, intentions, draw/hand/spent, retention, status application order, trigger counters, wave, pending effects, RNG state. Content definitions: Card, Gear, Enemy, Reaction, Encounter, ShopListing. Stable instance IDs, immutable definitions, mutable instance data. Commands: StartRaid, CommitSequence, PassTurn, RetainCards, ReorderGear, PurchaseListing, LoadCheckpoint. UI consumes events; never mutates damage or RNG.
 
 ## Runtime contract (proposed)
 Validate command, snapshot committed sequence and gear order, evaluate combinations, resolve cards and targets in order, apply damage/status/reactions and bounded gear events, enemy phase, retention/draw, stable checkpoint. Apply debuffs/reactions before direct damage; Burn before affected action; leftmost live retarget. Gear events declare damage-source eligibility. Dual elements can match either element per sequence position and both gear bonuses. Exact subphase tie-break, rounding, freeze guard and numeric bounds still need approval. Preserve committed combo bonuses and continue queued cards across waves; do not reset combat counters or card piles. Refill hand to capacity; no opening redraw. Gear evolution and curse restrictions require instance state and validated commands. Home overflow must be resolved before departure. Rank representation must support values beyond nine. Use deterministic tie-breaks, event queue, per-item and global trigger budgets; no unbounded recursion. Ensure card conservation and slot capacity invariants. Preview reports combo names only; no predicted damage or hidden rolls. Freeze activates immediately; reaction kill cancels current card direct damage. Show current gear counters.
@@ -34,3 +34,6 @@ Independent combat/shop/loot RNG streams; immutable definitions; effect registry
 
 ## Mobile feasibility deployment
 Public static GitHub Pages target; no backend or secrets. Rust/WASM core, TypeScript bridge and responsive HTML/CSS. Touch-first interaction, relative asset paths and local browser save. See docs/09-mobile-spike.md. Hosting configuration and real-device validation remain pending.
+
+## Presentation and localization refinement
+For post-v0.3 work, structured immutable events carry stable source/target IDs and wave identity, exact before/after/max HP, actual loss, critical flags and status deltas where relevant. Animation and language consume these events, not parsed log strings or RNG. Keep viewport/scroll state separate from simulation and saved preferences shared by raid drawer and safehouse Settings. Resource format remains experimental; stable semantic keys and full templates independent of save IDs. See AV-001 and LOC-SPEC-001.
