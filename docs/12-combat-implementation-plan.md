@@ -1,0 +1,11 @@
+# M2 combat implementation plan
+Status: proposed production stack; owner approval pending. 2026-12-30.
+SPIKE-002 owner-reported mobile benchmark: parity PASS; 200 seeded raids x 3 trials, TS/WASM median 28 ms each; WASM first import/init 51 ms; 1000-step exact integer workload TS 1 ms/WASM 0 ms (timer resolution, not zero cost); displayed 1.747e978; idle frame p95 11.1 ms. PR #7 merged and CI run 52729481427 succeeded. Recommend TypeScript production simulation with BigInt abstraction, HTML/CSS presentation and Web Audio; retain Rust/WASM reference. No production-scale chain or audio-under-load validation yet.
+## Proposed implementation sequence
+1. Extract deterministic TypeScript simulation from spike; versioned commands, structured combat events, seeded RNG, exact integer/fixed-ratio arithmetic, serialization, validation and invariant tests.
+2. Finite deck, retention, ordered five-card attacks, rank combinations and explicit rounding fixtures; no live damage prediction.
+3. Four elements, all six reactions, dual-element matching, immediate freeze and player anti-lock; resolve remaining coefficient/tie-break questions as provisional fixtures.
+4. Equipment registry, criticals, counters, trigger budgets, capacity and passive-only primary weapons; seeded random effects.
+5. Multi-enemy and wave transitions, targeting, fallback, abandon, checkpoint; mobile playable combat vertical test.
+6. Shared event playback, rising elemental pitches, music/SFX controls, fast/instant and long-chain aggregation. Measure real mobile frame/audio pacing; original audio assets only.
+No full campaign or shop until combat gate. Retain current deployed lab. 
