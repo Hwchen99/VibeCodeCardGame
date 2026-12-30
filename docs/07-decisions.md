@@ -1,6 +1,6 @@
 # Decision register
-ID DEC-001 | Revision 0.6 | 2026-12-30
-Source: owner discussion through Q259. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+ID DEC-001 | Revision 0.7 | 2026-12-30
+Source: owner discussion through Q269. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -86,7 +86,7 @@ ID/title, date, status (proposed/accepted/superseded), context, options, decisio
 | Q141 | Accepted | Android APK feasibility before production engine approval. [M2 plan](12-combat-implementation-plan.md) |
 
 ## Decisions Q142–259 (system ownership)
-Full decision text, conditions and unresolved details are maintained in the linked specification. Q144 includes the later boss-bypass clarification; Q257 supersedes D19 card sorting. Q260–269 have not been answered.
+Full decision text, conditions and unresolved details are maintained in the linked specification. Q144 includes the later boss-bypass clarification; Q257 supersedes D19 card sorting. Q260–269 answered; see below.
 
 | Source | Status | Authoritative document |
 |---|---|---|
@@ -210,3 +210,17 @@ Full decision text, conditions and unresolved details are maintained in the link
 | Q259 | Accepted | [Layout and UI](17-layout-and-ui.md) |
 
 Item-specific details are authoritative in registers 14 and 15; shared equipment rules and historical decision text are in 21. This is a documentation change only.
+
+## Decisions Q260–269
+| Source | Status | Authoritative document |
+|---|---|---|
+| Q260 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q261 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q262 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q263 | Accepted | [Cards and deck](16-cards-and-deck.md); [UI details](17-layout-and-ui.md) |
+| Q264 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q265 | Accepted | [Layout and UI](17-layout-and-ui.md) |
+| Q266 | Accepted | [Cards and deck](16-cards-and-deck.md); [UI details](17-layout-and-ui.md) |
+| Q267 | Accepted (natural range interpretation) | [Cards and deck](16-cards-and-deck.md) |
+| Q268 | Accepted | [Cards and deck](16-cards-and-deck.md) |
+| Q269 | Accepted | [Cards and deck](16-cards-and-deck.md) |
