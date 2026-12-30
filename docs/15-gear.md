@@ -202,5 +202,26 @@ One record per named item. Description 1 is the short mechanical description sho
 | Open decisions / tests | Confirm eligibility and price; test stacking with standard card. |
 
 
+## GEAR-010 — Arrh9
+| Field | Specification |
+|---|---|
+| ID | GEAR-010 |
+| Name | Arrh9 |
+| Status | Owner concept; demo balance provisional |
+| Description 1 (mechanical) | Multiplies electrical damage. |
+| Description 2 (flavour/lore) | *The demo that never get to released* |
+| Effect / parameters | Electrical damage multiplier; exact value TBD. |
+| Trigger / eligible sources | Electrical damage while equipped; direct Electric, dual-element and electrical reactions eligibility TBD. |
+| Combat / system logic | Apply multiplier to explicitly eligible electrical damage events, without implicitly increasing Shock stacks or unrelated damage. Exact source eligibility pending Q285. |
+| Stacking / restrictions | Duplicate gear permitted; multiplicative stacking proposed for this effect. |
+| Duration / reset / evolution | While equipped; no special expiry or evolution approved. |
+| Slot / capacity | 1 universal equipped slot |
+| Acquisition / availability | Album; electronics category proposed; source TBD. |
+| Internal rarity | TBD (hidden from player) |
+| Base purchase price ($) | TBD |
+| Resale value ($) | TBD |
+| Visual / audio feedback | Original fictional album artwork, CSS/SVG where practical; electrical activation cue. Owner tribute to Rihanna's anticipated R9 album; no copied artwork or music. |
+| Open decisions / tests | Q285 electrical source eligibility; provisional multiplier delegated for demo; test non-electric exclusions, dual-element/reaction eligibility, duplicates and disabled gear. |
+
 ## Unassigned concepts (not finalized)
 Backpack (+2 equipped slots proposed); Recycling Bin (destroyed after card recovery; quantity TBD); Squishy Rubber Slippers (effect TBD); separate percentage damage reduction item (name and amount TBD). These remain concept entries pending detailed intake and stable IDs. Cashback Card was replaced by GEAR-008 and is not approved.
