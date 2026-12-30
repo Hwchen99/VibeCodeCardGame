@@ -40,3 +40,6 @@ Owner lifted the prior implementation hold after merging PRs #12 and #13. Experi
 
 ## Language governance
 Use Chapter (not Ante) in active player-facing text. Use stable resource keys and the language, terminology and content writing standard in docs/22-localization.md. RESX is experimental, not required. Each implementation increment reviews touched player-facing text for mechanical accuracy, comprehension, consistency and localization readiness. Preserve exact approved flavour and stable IDs. Do not duplicate hardcoded translations or truncate to fit.
+
+## Next raid refinement (2026-12-30)
+PR #14 merged and owner provided v0.3 device feedback. New RAID-UI-12–15, FR-059–061/T40–42 captured in documentation only. Do not implement this refinement until explicitly authorized. Preserve combat rules, reward popup and home pages. Apply LOC-SPEC-001 language standard.
