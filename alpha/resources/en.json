@@ -1,0 +1,532 @@
+[
+  {
+    "key": "Game.Title",
+    "text": "Zombie Heist",
+    "maxChars": 40
+  },
+  {
+    "key": "Home.Title",
+    "text": "Safehouse",
+    "maxChars": 32
+  },
+  {
+    "key": "Progress.Chapter",
+    "text": "Chapter {0}",
+    "maxChars": 24
+  },
+  {
+    "key": "Progress.Wave",
+    "text": "Wave {0} of {1}",
+    "maxChars": 32
+  },
+  {
+    "key": "Progress.Round",
+    "text": "Round {0}",
+    "maxChars": 24
+  },
+  {
+    "key": "Raid.Area.Standard",
+    "text": "Raid zone",
+    "maxChars": 32
+  },
+  {
+    "key": "Raid.Area.Solo",
+    "text": "Kitchen Zombie encounter",
+    "maxChars": 40
+  },
+  {
+    "key": "Raid.Area.Boss",
+    "text": "Drawer Zombie encounter",
+    "maxChars": 40
+  },
+  {
+    "key": "Action.Attack",
+    "text": "Attack",
+    "maxChars": 16
+  },
+  {
+    "key": "Action.PassKeep",
+    "text": "Pass / Keep",
+    "maxChars": 24
+  },
+  {
+    "key": "Action.Clear",
+    "text": "Clear",
+    "maxChars": 16
+  },
+  {
+    "key": "Action.EndRound",
+    "text": "End round",
+    "maxChars": 24
+  },
+  {
+    "key": "Action.Depart",
+    "text": "Depart",
+    "maxChars": 16
+  },
+  {
+    "key": "Action.Back",
+    "text": "Back",
+    "maxChars": 16
+  },
+  {
+    "key": "Action.Continue",
+    "text": "Continue",
+    "maxChars": 16
+  },
+  {
+    "key": "Nav.Deck",
+    "text": "Deck",
+    "maxChars": 16
+  },
+  {
+    "key": "Nav.Inventory",
+    "text": "Inventory",
+    "maxChars": 24
+  },
+  {
+    "key": "Nav.Equipment",
+    "text": "Equipment",
+    "maxChars": 24
+  },
+  {
+    "key": "Nav.Encyclopaedia",
+    "text": "Encyclopaedia",
+    "maxChars": 24
+  },
+  {
+    "key": "Nav.Shop",
+    "text": "eShop",
+    "maxChars": 16
+  },
+  {
+    "key": "Nav.Settings",
+    "text": "Settings",
+    "maxChars": 16
+  },
+  {
+    "key": "Pile.Draw",
+    "text": "Draw pile",
+    "maxChars": 24
+  },
+  {
+    "key": "Pile.Spent",
+    "text": "Spent pile",
+    "maxChars": 24
+  },
+  {
+    "key": "Status.Burn",
+    "text": "Burn",
+    "maxChars": 16
+  },
+  {
+    "key": "Status.Shock",
+    "text": "Shock",
+    "maxChars": 16
+  },
+  {
+    "key": "Status.Chill",
+    "text": "Chill",
+    "maxChars": 16
+  },
+  {
+    "key": "Status.Drench",
+    "text": "Drench",
+    "maxChars": 16
+  },
+  {
+    "key": "Status.Frozen",
+    "text": "Frozen",
+    "maxChars": 16
+  },
+  {
+    "key": "Combat.Critical",
+    "text": "Critical",
+    "maxChars": 16
+  },
+  {
+    "key": "Combat.Target",
+    "text": "Target",
+    "maxChars": 16
+  },
+  {
+    "key": "Progress.Header",
+    "text": "Chapter {0} · Round {1} · {2}",
+    "maxChars": 49
+  },
+  {
+    "key": "Combat.HP",
+    "text": "{0}/{1} HP",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Money",
+    "text": "${0}",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Damage",
+    "text": "{0} damage",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Loss",
+    "text": "−{0}",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Heal",
+    "text": "+{0} HP",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.StatusDelta",
+    "text": "{0} +{1}",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Low",
+    "text": "Low HP",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Danger",
+    "text": "Critical HP",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Resolving",
+    "text": "Resolving…",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Select",
+    "text": "Select attacks · {0}/5",
+    "maxChars": 42
+  },
+  {
+    "key": "Combat.Retain",
+    "text": "Tap cards to keep · {0}/5",
+    "maxChars": 45
+  },
+  {
+    "key": "Combat.AttackCount",
+    "text": "Attack {0}",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.IntentAttack",
+    "text": "Attack",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.IntentSteal",
+    "text": "Theft",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.IntentDebuff",
+    "text": "Debuff",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Drawer",
+    "text": "Raid drawer",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Composition",
+    "text": "Composition only",
+    "maxChars": 36
+  },
+  {
+    "key": "Combat.Log",
+    "text": "Combat log",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.OpenDrawer",
+    "text": "Open raid drawer",
+    "maxChars": 36
+  },
+  {
+    "key": "Combat.EnemyDamage",
+    "text": "{0} took {1} damage.",
+    "maxChars": 40
+  },
+  {
+    "key": "Combat.PlayerDamage",
+    "text": "Survivor lost {0} HP.",
+    "maxChars": 41
+  },
+  {
+    "key": "Combat.PlayerHeal",
+    "text": "Survivor recovered {0} HP.",
+    "maxChars": 46
+  },
+  {
+    "key": "Combat.StatusApply",
+    "text": "{0} +{1}",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Freeze",
+    "text": "Frozen",
+    "maxChars": 32
+  },
+  {
+    "key": "Status.Steam",
+    "text": "Steam",
+    "maxChars": 32
+  },
+  {
+    "key": "Status.Electrocution",
+    "text": "Electrocution",
+    "maxChars": 33
+  },
+  {
+    "key": "Status.Stacks",
+    "text": "{0} · {1} stacks",
+    "maxChars": 36
+  },
+  {
+    "key": "Action.Abandon",
+    "text": "Abandon raid",
+    "maxChars": 32
+  },
+  {
+    "key": "Action.Retry",
+    "text": "Retry",
+    "maxChars": 32
+  },
+  {
+    "key": "Action.Fallback",
+    "text": "Fallback",
+    "maxChars": 32
+  },
+  {
+    "key": "Action.Earnings",
+    "text": "Earnings",
+    "maxChars": 32
+  },
+  {
+    "key": "Action.Close",
+    "text": "Close",
+    "maxChars": 32
+  },
+  {
+    "key": "Phase.Victory",
+    "text": "Victory",
+    "maxChars": 32
+  },
+  {
+    "key": "Phase.Defeat",
+    "text": "Defeat",
+    "maxChars": 32
+  },
+  {
+    "key": "Phase.Abandoned",
+    "text": "Abandoned",
+    "maxChars": 32
+  },
+  {
+    "key": "Pile.DrawCount",
+    "text": "Draw pile {0}",
+    "maxChars": 33
+  },
+  {
+    "key": "Pile.SpentCount",
+    "text": "Spent pile {0}",
+    "maxChars": 34
+  },
+  {
+    "key": "Nav.DeckCount",
+    "text": "Deck · {0}",
+    "maxChars": 32
+  },
+  {
+    "key": "Home.GearCount",
+    "text": "{0}/{1} gear",
+    "maxChars": 32
+  },
+  {
+    "key": "Home.Hint",
+    "text": "Tap to manage · Hold to inspect.",
+    "maxChars": 52
+  },
+  {
+    "key": "Home.Overflow",
+    "text": "Resolve capacity overflow before departure.",
+    "maxChars": 63
+  },
+  {
+    "key": "Home.Loaned",
+    "text": "All gear is loaned for testing.",
+    "maxChars": 51
+  },
+  {
+    "key": "Settings.Animation",
+    "text": "Animation",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Sfx",
+    "text": "Sound effects",
+    "maxChars": 33
+  },
+  {
+    "key": "Settings.Volume",
+    "text": "Effects volume",
+    "maxChars": 34
+  },
+  {
+    "key": "Settings.Music",
+    "text": "Music",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.MusicVolume",
+    "text": "Music volume",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Layout",
+    "text": "Layout",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Numbers",
+    "text": "Numbers",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Instant",
+    "text": "Instant",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Auto",
+    "text": "Auto",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Portrait",
+    "text": "Portrait",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Landscape",
+    "text": "Landscape",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Full",
+    "text": "Full",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Scientific",
+    "text": "Scientific",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Test",
+    "text": "Alpha testing only",
+    "maxChars": 38
+  },
+  {
+    "key": "Settings.Loaners",
+    "text": "Loaners",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.Config",
+    "text": "Raid setup",
+    "maxChars": 32
+  },
+  {
+    "key": "Card.Inspect",
+    "text": "Rank {0} · {1} base damage",
+    "maxChars": 46
+  },
+  {
+    "key": "Card.Stacks",
+    "text": "{0} · {1} debuff stacks per applicable element",
+    "maxChars": 66
+  },
+  {
+    "key": "Card.Accessible",
+    "text": "{0}, rank {1}",
+    "maxChars": 33
+  },
+  {
+    "key": "Element.Fire",
+    "text": "Fire",
+    "maxChars": 32
+  },
+  {
+    "key": "Element.Electric",
+    "text": "Electric",
+    "maxChars": 32
+  },
+  {
+    "key": "Element.Ice",
+    "text": "Ice",
+    "maxChars": 32
+  },
+  {
+    "key": "Element.Water",
+    "text": "Water",
+    "maxChars": 32
+  },
+  {
+    "key": "Element.Physical",
+    "text": "Physical",
+    "maxChars": 32
+  },
+  {
+    "key": "Combo.Matching",
+    "text": "Matching ranks",
+    "maxChars": 34
+  },
+  {
+    "key": "Combo.Consecutive",
+    "text": "Consecutive ranks",
+    "maxChars": 37
+  },
+  {
+    "key": "Combo.Ordered",
+    "text": "Ordered ranks",
+    "maxChars": 33
+  },
+  {
+    "key": "Combo.Element",
+    "text": "{0} sequence",
+    "maxChars": 32
+  },
+  {
+    "key": "Status.None",
+    "text": "No active debuffs",
+    "maxChars": 37
+  },
+  {
+    "key": "Enemy.Kitchen",
+    "text": "Kitchen Zombie",
+    "maxChars": 34
+  },
+  {
+    "key": "Enemy.Leaky",
+    "text": "Leaky Zombie",
+    "maxChars": 32
+  },
+  {
+    "key": "Enemy.Faulty",
+    "text": "Faulty Zombie",
+    "maxChars": 33
+  },
+  {
+    "key": "Enemy.Drawer",
+    "text": "Drawer Zombie",
+    "maxChars": 33
+  }
+]
