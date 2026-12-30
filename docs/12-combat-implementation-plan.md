@@ -24,5 +24,5 @@ Implement from the relevant subsystem documents [weapons](14-weapons.md), [gear]
 - Q282: Combat plus simple pre-raid deck/equipment configuration screen.
 - Q283: All previously discussed equipment in demo scope, including newly captured Arrh9. Cover all named weapons and gear, earlier unassigned concepts and relevant equipment interactions. Where a concept lacks an effect or key semantic rule, flag it and seek targeted clarification or use clearly labelled provisional demo-only behavior if within delegated balance scope; never claim incomplete equipment implemented. Shop-only effects can be exercised through test fixtures/pre-raid sandbox without implementing complete eShop. Full campaign and shop remain deferred.
 - Q284: Simple original illustrations; use CSS/SVG where practical (interpreting owner 'css?' as preferred implementation approach, not an exclusive constraint).
-- Next question Q285 concerns Arrh9 eligible damage sources. Prefer playtest-driven follow-up to broad grilling.
+- Q285 approved all explicitly electrical damage for Arrh9; x1.5 provisional demo multiplier. Proceed with Combat Alpha implementation; prefer playtest-driven follow-up to broad grilling.
 - Before coding: allocate requirement and test coverage; preserve existing public lab; use separate feature branch/PR when appropriate. No new implementation or verification claimed here.
