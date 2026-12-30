@@ -9,3 +9,6 @@ SPIKE-002 owner-reported mobile benchmark: parity PASS; 200 seeded raids x 3 tri
 5. Multi-enemy and wave transitions, targeting, fallback, abandon, checkpoint; mobile playable combat vertical test.
 6. Shared event playback, rising elemental pitches, music/SFX controls, fast/instant and long-chain aggregation. Measure real mobile frame/audio pacing; original audio assets only.
 No full campaign or shop until combat gate. Retain current deployed lab. 
+
+## Platform packaging consideration (Q133 pending)
+Owner requests Android APK consideration before production engine approval. Recommend web-first TypeScript core, with Capacitor as proposed Android/iOS wrapper and Tauri as desktop/native alternative. Keep storage, audio lifecycle and calendar behind adapters; bundle assets locally for offline APK. Add Android debug APK feasibility gate before production commitment, verify installation, offline play, touch, audio pause/resume, saves and parity on device. Signed release APK/AAB and store distribution deferred. No wrapper installed or APK built yet. References: https://capacitorjs.com/docs/android and https://capacitorjs.com/docs/basics/workflow and https://v2.tauri.app/distribute/google-play/.
