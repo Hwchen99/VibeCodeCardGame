@@ -62,3 +62,12 @@ This controlled requirements baseline predates Q131–279. The later decisions a
 Q261–262 confirm minimum one card and no maximum deck size. Q263–269 acquisition, deck UI and upgrades require detailed traceability before implementation.
 
 Q270–279 card upgrade levels, per-instance changes, selection, visual treatment, resale and discovery require detailed traceability before their implementation increment.
+
+## Combat Alpha increment trace (Q280–285)
+| ID | Requirement | Verification |
+|---|---|---|
+| FR-041 | Experimental pre-raid configuration of owned deck, weapon and ordered gear; valid capacity and minimum one card. | T23 |
+| FR-042 | Named equipment effects including electrical-source filtering for Arrh9; provisional parameters isolated; undefined concepts identified. | T20, T21, T25 |
+| FR-043 | All six reactions and multi-wave combat with structured events, deterministic replay and stable save snapshots. | T21–T24 |
+| FR-044 | Original responsive CSS/SVG presentation, selectable playback and audio; separate browser alpha artifact. | T24, T26 |
+| FR-045 | Economy gear logic in isolated fixtures without requiring full shop or campaign. | T25 |

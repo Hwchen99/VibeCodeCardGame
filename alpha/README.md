@@ -1,0 +1,30 @@
+# Zombie Heist Combat Alpha
+Experimental increment under Q280–285. Production engine approval remains deferred; all non-owner-approved numerical parameters are provisional. This is not a complete M2 acceptance or a release.
+
+## Play
+- Download the successful Combat Alpha Actions artifact (zombie-heist-combat-alpha-web), extract and open combat-alpha-offline.html in a modern browser; no server or network assets are required for that file. Local file storage and Android file-opening behavior vary by browser.
+- Alternatively serve dist locally: from repo root run node alpha/build.mjs, then python -m http.server 8000 --directory alpha/dist and open http://localhost:8000.
+- After PR #8 and #9 merge and successful Pages deployment, open the separate /alpha/ page. Existing index and comparison lab remain intact.
+- Choose weapon, ordered gear, deck, seed, digital balance, scenario and mode; tap Depart. Tap enemy then cards in desired order; commit. Choose cards to retain and end round; Pass retains selected cards without attacks. Fallback available when exhausted. Settings control speed, sound, music and notation.
+- All items are loaned in this sandbox, including seasonal items. Duplicate gear can be selected. The 30-instance safety ceiling and 24 available card instances are demo content/implementation bounds, not production capacity limits.
+
+## Provisional fixture decisions
+See content.ts and engine.ts for exact values. Starting HP 100, hand 8, 24 supplied cards, damage 8+2*rank, three stacks per element, combo length scaling 1/1.2/1.5/2/3 with provisional consecutive premium, shock +5% per stack (player shock amplification capped at 3x before electrocution), burn 1/stack and 5% healing reduction per stack, drench 5%/stack with minimum 10% outgoing factor, freeze threshold 6 (boss 12), up to 2 frozen cards next hand leaving at least 3 playable, reaction damage 3/paired stack, steam 50% next attack, electrocution 1.5x next hit, deep freeze adds twice consumed stacks as chill. Dual element direct damage tagged with both elements, not split; electrical reactions Overload and Shatter tagged Electric; Electrocution is a modifier rather than direct damage. Rounding uses BigInt floor at defined stages. These coefficients and ordering details are test fixtures, not production balance.
+- Frying Pan every 3 direct hits; Katana <=15% remaining HP, selected boss immune; Christmas Tree Trunk direct-hit 25% proc, boss immune.
+- Lid -3, percentage reduction -20%, Wedding Rings x1.5, Arrh9 x1.5, Empty Wallet x2 at zero, Piggy Bank $1/round capped $5, Bag of Fruit 10 heal/5 uses, Backpack +2 slots, Recycling Bin recovers up to 3 spent cards on exhaustion. Discount and Ugly Necklace persistence isolated fixtures. No production prices invented.
+- Gear disabled by theft retains occupied slot. Simplified boss theft of ordinary gear only; full weapon theft, pot transformation, Painter Set loot, variant definitions, curses, hidden sets, temporary gear from encounters, seasonal calendar, and other unspecified content still pending. Ugly Necklace combat effect and Squishy Rubber Slippers effect are undefined and explicitly marked pending. No full eShop, crate upgrades, campaign, account unlocks or production art.
+- Sandbox is a fresh raid on New sandbox raid; no cross-raid inventory/currency progression. Casual retry resets checkpoint. Stable phase snapshots are separate from original spike storage; not production migration. Playback uses final state plus event log/pulses, not staged intermediate HP snapshots. Terminal round handling and exact source eligibility beyond documented fixtures require playtest/requirements review.
+
+## Verification
+From repo root:
+```sh
+node alpha/build.mjs
+node --test alpha/engine.test.mjs
+node --check alpha/ui.js
+npm install --prefix alpha --no-save --package-lock=false playwright@1.51.1
+npx --prefix alpha playwright install chromium
+node alpha/browser-smoke.mjs
+```
+CI: Combat Alpha workflow builds, executes tests and uploads artifact. Initial tested commit e24353dd48c420aa18a551e764248e1ceb7d4ad52300a5e189ace3e3c1ae762c, run 52755538158, 21 tests passed, UI syntax check passed and artifact uploaded. Later revisions add two player-phase regressions, offline bundle syntax validation and mobile-width Chromium smoke; verify corresponding latest workflow before claiming pass. Headless Chromium does not establish real iOS/Android device acceptance, audio quality, or balance. Android debug APK from PR #8 is the older engine lab, not this alpha.
+
+Trace: FR-041–045; T20–26 and existing T01–18 as applicable. See docs/12-combat-implementation-plan.md, docs/05-test-plan.md.
