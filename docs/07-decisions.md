@@ -1,6 +1,6 @@
 # Decision register
 ID DEC-001 | Revision 0.9 | 2026-12-30
-Source: owner discussion through Q289. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
+Source: owner discussion through Q290. Earlier D decisions remain historical; newer Q decisions supersede conflicting details. Accepted direction does not imply final numbers. Superseded: energy, replenishing deck, paid removal, defense cards, attack types, compound chains, sequence leveling.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -283,3 +283,6 @@ Owner likes overall v0.3 visual improvement. Move survivor HP beside Settings, l
 | Q288 | D: gentle low-HP breathing starts at 30%, more intense below 15%. | AV-001 |
 | Q289 | C: orange-red Burn left/right; when low HP coexists red danger top/bottom, otherwise all four edges. | AV-001 |
 Owner also accepted compact Chapter / Round / raid area line with wave bar below, HP beside Settings, localization implementation during next increment. See RAID-UI-12–16, LOC-SPEC-001, FR-059–063/T40–44. HP-loss trail and exact animation timing remain proposals. No mechanic or balance change. Next unused question Q290. Earlier Q286-unused notes are historical. Documentation only; wait for explicit implementation authorization.
+
+## Q290 (accepted) and future music note
+Settings lives inside existing raid drawer, not gameplay header. Safehouse Settings joins the navigation area beside Encyclopaedia; remove standalone safehouse header. Keep player HP/balance in compact raid header; keep home balance and capacity in content. RAID-UI-17/HOME-UI-08, FR-064/T45. This supersedes prior beside-Settings and home-header guidance. Critical HP breathing background music accepted as future music scope (AV-001), below 15% per Q288; not required in next presentation increment. Q291 next unused. Documentation only.
