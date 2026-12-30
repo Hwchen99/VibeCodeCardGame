@@ -1,5 +1,5 @@
 # Verification and validation plan
-ID VVP-001 | Revision 0.3 | Planned | 2026-12-30
+ID VVP-001 | Revision 0.4 | Planned | 2026-12-30
 
 Unit, property/invariant, integration, seeded balance simulations, browser/native smoke and manual playtests. Record build SHA, content version, platform, seed, commands, expected/actual, pass/fail and defects. No tests executed; no implementation exists.
 
@@ -30,7 +30,13 @@ Unit, property/invariant, integration, seeded balance simulations, browser/nativ
 - T05/T06: debuff before damage, six approved reaction effects, all-source Shock, Burn before action, threshold-only Chill consumption, selected freeze resistance and Drench minimum 1.
 - T07/T08: in-raid capacity shrink retains active gear; reserve swap restrictions; explicit damage-source trigger filters.
 - T09: fixed fallback without multipliers or crit; abandonment available.
-- T16/T17: identical detailed/instant outcomes; Rust native versus WASM seeded replay, snapshot round-trip and browser smoke in feasibility spike. No live damage counter assumption pending confirmation.
+- T16/T17: identical detailed/instant outcomes; Rust native versus WASM seeded replay, snapshot round-trip and browser smoke in feasibility spike. No live predicted damage; show combo names and square gear counters.
+
+## Round 10 additions
+- T03: no default rank wrapping or negative ranks; recognized combo names only.
+- T05/T06: reaction kills consume current card without transferring remaining direct damage; immediate freeze; preserve several playable player cards.
+- T02/T09/T13: pass retains/refills; fallback once per exhausted round; abandonment restores Casual checkpoint or ends Classic without rewards.
+- T19: public Pages deployment, touch interaction on iOS Safari and Android Chrome, desktop smoke, no horizontal page overflow at 360px, save/reload, native/WASM deterministic parity, extreme-number probe. Record actual browser/device evidence; not yet executed.
 
 ## Gates
 Prototype: T01–T06, T09, T17 against approved contract. Vertical slice: T07–T13, T18. Release: all applicable tests, platform matrix, accessibility review, balance tests and owner acceptance. Critical data-loss, hangs and progression blockers prevent release. Exact metrics TBD.
