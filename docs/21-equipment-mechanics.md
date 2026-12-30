@@ -55,5 +55,5 @@ Primary weapons share these rules where applicable; see [weapons](14-weapons.md)
 
 
 
-## Q301/303 flat modifier stage
-Ugly Necklace flat outgoing/incoming adjustments after multipliers before mitigation; exact BigInt tenths, duplicates additive, experimental direct-only eligibility. Pipe register owns deterioration. Currency unaffected.
+## Q301/305 flat modifier stage
+Ugly Necklace flat outgoing/incoming adjustments after multipliers before mitigation; exact whole-number BigInt, duplicates additive, experimental direct-only eligibility. Pipe register owns deterioration. Currency unaffected.
