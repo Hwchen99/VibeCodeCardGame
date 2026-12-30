@@ -107,4 +107,6 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. PR #14 implemented an 
 | FR-061 | Grow resolved damage numerals outside enemy art; show remaining/max HP within bar and smooth event-ordered fill decrease, with instant/reduced-motion alternatives. | T42 |
 | FR-062 | Incoming damage and debuffs use Q286–289 feedback, exact HP drain, heavy-hit thresholds, distinct low-HP and Burn cues and motion safeguards. | T43 |
 | FR-063 | Next raid increment implements resource-backed localized HUD/actions/status/event feedback and accurate touched descriptions; validate key/placeholder integrity, terminology and expanded mobile text; inventory remaining Alpha migration gaps. | T44 |
-| FR-064 | Settings accessible in existing raid drawer and safehouse navigation beside Encyclopaedia; remove redundant standalone Settings/title headers as specified, preserve state/preferences and existing commands. | T45 |
+| FR-064 | Settings accessible via top-level tabs in single-step raid drawer, with content below; safehouse navigation beside Encyclopaedia uses icon above label in portrait and icon left in landscape; remove redundant standalone Settings/title headers as specified, preserve state/preferences and existing commands. | T45 |
+
+| FR-065 | Active player/enemy debuffs use distinct icons and applicable stack counts; long press or equivalent accessible inspection reveals exact localized names without mutating combat. | T46 |
