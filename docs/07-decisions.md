@@ -271,3 +271,6 @@ Replace Ante with Chapter; raid title shows area rather than game name, display 
 
 ## Language clarification (owner, 2026-12-30)
 Owner clarifies that RESX was an example, not a required file format. Approved direction is player comprehension, standardized terminology and descriptions, and localization readiness. See LOC-SPEC-001 rev 0.2. Existing RESX experiment may remain; no production format decision. Apply review in subsequent implementation increments.
+
+## Raid refinement following v0.3 playtest (owner, 2026-12-30)
+Owner likes overall v0.3 visual improvement. Move survivor HP beside Settings, landscape gear upper right and portrait gear remains bottom-middle; fix hand jumping to first card after selecting from far end; grow impact numbers without covering avatars and animate enemy HP decreases smoothly with numeric remaining HP within bar. See RAID-UI-12–15 / AV-001 refinement, FR-059–061 / T40–42. Exact animation scale/timing and optional lost-HP trail proposals. Documentation only; no implementation authorization. Q286 unused.
