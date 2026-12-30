@@ -84,3 +84,5 @@ Run suite on PR; report counts and failures, seed/reproduction data, unrun tests
 | T39 | Resource build validates duplicate keys and character budgets, offline bundle resolves keys; future translation key/placeholder parity, long text, Unicode, and layout tests pending. |
 
 PR #14 initial CI 52780134882 failed browser smoke: Attack button overflow after landscape-to-portrait switch (x=181.83, width=330.84 at 360px viewport). Mobile WASM spike 52780134914 passed. Grid minimum-width fix submitted; rerun evidence pending.
+
+T39 extension: review touched card/item/UI descriptions against actual triggers, conditions and parameters; consistent glossary and separate flavour; placeholder/key parity, representative expanded text and accessibility. No translation or comprehension playtest claim without evidence. PR #14 head 7ffb08ce6f3bce0213749aca26281b6d5af26aba2e6e6af76cbf6be50b24d3b8: Combat Alpha 52781384826 and Mobile WASM spike 52781384717 completed successfully before this documentation-only update. Actual-device visual acceptance pending.
