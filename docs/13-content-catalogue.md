@@ -1,29 +1,29 @@
 # Content catalogue
-ID CAT-001 | Revision 0.2 | 2026-12-30 | Owner concepts; implementation and balancing pending.
+ID CAT-001 | Revision 0.3 | 2026-12-30 | Owner concepts; implementation and balancing pending.
 
-This is the inventory of named game content, not the authoritative system rules. For mechanics see [weapons](14-weapons.md), [gear](15-gear.md), [cards](16-cards-and-deck.md), [combat](20-combat.md), [economy](19-economy.md), [game flow](18-game-flow.md) and [UI](17-layout-and-ui.md). Do not treat illustrative examples or TBD values as approved balance.
+This is the master content index. Detailed weapon and gear records are maintained in [weapons](14-weapons.md) and [gear](15-gear.md); shared rules are in [equipment mechanics](21-equipment-mechanics.md). Other named content remains here until a dedicated register exists. Do not duplicate item statistics or mechanics in this index.
 
-## Primary weapons
-| ID | Name | Effect / concept | Open details |
-|---|---|---|---|
-| WPN-001 | Christmas Tree Trunk | 25% chance to stun an enemy; Christmas-only acquisition; usable afterward for the run | Exact seasonal window, timezone, source, eligible hit types, rarity, price and stun duration. Independent direct-hit roll and next-action stun are proposed. |
-| WPN-002 | Frying Pan | Guaranteed critical after variant-specific hit count | Count, eligible sources, item variants; default crit x2. |
-| WPN-003 | Katana | Execute after direct damage reaches variant-specific remaining HP threshold; selected boss resistance | Exact thresholds, eligible boss restrictions. |
+## Weapons
+| ID | Name | Detailed specification |
+|---|---|---|
+| WPN-001 | Christmas Tree Trunk | [Record](14-weapons.md#wpn-001--christmas-tree-trunk) |
+| WPN-002 | Frying Pan | [Record](14-weapons.md#wpn-002--frying-pan) |
+| WPN-003 | Katana | [Record](14-weapons.md#wpn-003--katana) |
 
 ## Gear
-| ID | Name | Effect / concept | Open details |
-|---|---|---|---|
-| GEAR-001 | Lid | Fixed incoming damage reduction | Amount; percentage reduction is separate item. |
-| GEAR-002 | Plastic Bag | +1 equipped slot while occupying one | Price, rarity. |
-| GEAR-003 | Wedding Rings | x1.5 outgoing damage while equipped; duplicates multiply independently | Eligible sources. |
-| GEAR-004 | Bag of Fruit | Heal 10 HP after enemy attacks per round; consumes a charge even at full HP; five charges then evolves into Plastic Bag. If unevolved, reset to five on next raid. | Terminal-round and death handling, capacity transition. |
-| GEAR-005 | Ugly Necklace | Listing persists for two consecutive shop visits, then removed if unsold | Combat effect and price; flavour text TBD. |
-| GEAR-006 | Empty Wallet | x2 outgoing damage when digital balance is zero | Eligible sources and evaluation phase. |
-| GEAR-007 | Piggy Bank | Earn $1 per completed combat round, payable on successful raid | Per-raid payout cap. |
-| GEAR-008 | eShop Member Card | 5% shop discount while equipped | Eligible listings; no loyalty evolution. |
-| GEAR-009 | eShop Premium Member Card | 15% shop discount while equipped | Eligible listings. |
+| ID | Name | Detailed specification |
+|---|---|---|
+| GEAR-001 | Lid | [Record](15-gear.md#gear-001--lid) |
+| GEAR-002 | Plastic Bag | [Record](15-gear.md#gear-002--plastic-bag) |
+| GEAR-003 | Wedding Rings | [Record](15-gear.md#gear-003--wedding-rings) |
+| GEAR-004 | Bag of Fruit | [Record](15-gear.md#gear-004--bag-of-fruit) |
+| GEAR-005 | Ugly Necklace | [Record](15-gear.md#gear-005--ugly-necklace) |
+| GEAR-006 | Empty Wallet | [Record](15-gear.md#gear-006--empty-wallet) |
+| GEAR-007 | Piggy Bank | [Record](15-gear.md#gear-007--piggy-bank) |
+| GEAR-008 | eShop Member Card | [Record](15-gear.md#gear-008--eshop-member-card) |
+| GEAR-009 | eShop Premium Member Card | [Record](15-gear.md#gear-009--eshop-premium-member-card) |
 
-Earlier GDD concepts without assigned catalogue IDs: Backpack (+2 equipped slots proposed), Recycling Bin (destroyed after recovery use; quantity TBD), Squishy Rubber Slippers (effect TBD). Percentage damage-reduction item requested, name/effect amount TBD. Cashback Card replaced by eShop Member Card; not approved.
+[Unassigned gear concepts](15-gear.md#unassigned-concepts-not-finalized)
 
 ## Enemies and sets
 | Concept | Direction | Open details |
