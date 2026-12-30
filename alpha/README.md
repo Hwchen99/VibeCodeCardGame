@@ -34,3 +34,6 @@ FR-046–048 / T27–29. Compact portrait and landscape safehouse and combat; op
 
 ## Alpha 0.3 and next design increment
 PR #14 merged: black outline presentation, dedicated deck and preliminary Encyclopaedia, responsive layout options, Chapter/area/wave HUD and initial resource strings. Final pre-merge CI runs 52782120409 and 52782120451 passed. Owner screenshots confirm mobile layout playtest, not complete functional acceptance. Current playback and discovery remain experimental; see docs/23-pre-cook-review.md for planned event, localization, navigation and HP animation work. No new runtime implementation in PR #15.
+
+## Experimental 0.3.1 refinement
+FR-059–065 / T40–46: compact HUD, icon-led home navigation, single-step settings drawer, hand anchor, structured HP/status events and incoming/outgoing presentation, initial resource migration. Existing save version retained; event fields optional. English resource coverage expanded but residual hardcoded legacy logs, item names/descriptions, deck, discovery, reward and developer text remain. Production locale selection, locale parity, pseudo-localization and full mobile layout acceptance pending. Critical HP breathing music deferred. CI and actual-device acceptance pending.
