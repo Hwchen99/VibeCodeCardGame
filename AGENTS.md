@@ -46,3 +46,10 @@ PR #14 merged and owner provided v0.3 device feedback. New RAID-UI-12–18 and H
 
 ## Owner authorization, 2026-12-31
 Owner says “Ok cook it” after Q291. Experimental v0.3.1 FR-059–065/T40–46 implementation authorized on feature branch based on PR #15 design. Do not merge without explicit approval. Preserve mechanics, reward popup, and save compatibility; record partial localization and unverified checks. Future critical HP breathing music deferred.
+
+
+## Owner authorization v0.3.2 (2026-12-31)
+Q292–304 accepted; owner says document everything and start cooking. Implement FR-066–069/T47–51 on feat/alpha-v032. Q305 supersedes fixed-point: retain whole-number BigInt and v1 saves; no production engine or merge authorization. Q306 next unused. Preserve JSON, rewards and existing mechanics except approved changes. Record all sandbox limitations and test evidence.
+
+## Owner authorization Q306–316
+Owner requests documentation and immediate implementation on current open PR17. FR-070–071/T52–53. Q317 next unused. Keep whole-number combat, no new engine approval. Record 11 cards/15 damage and direct-only hammer modifiers as provisional interpretation; no merge without approval.

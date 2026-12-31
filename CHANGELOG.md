@@ -22,3 +22,10 @@
 
 ## Experimental Combat Alpha v0.3.1 (implementation branch)
 - Compact raid HUD, single-step drawer with shared persisted settings, icon-led headerless safehouse, scroll anchor, exact HP/status event metadata, damage feedback and status inspection. Expanded English resources; migration incomplete. No deliberate balance or reward change. Verification pending.
+
+
+## Unreleased experimental v0.3.2
+Q292–304: orientation corrections, card animations, healing/electric/stepped damage/defensive feedback, whole-number damage preserved (Q305), Ugly Necklace and round-based Rusty/Broken Pipe. Plumber Zombie concept. Implementation and acceptance pending.
+
+## Unreleased equipment addition
+Q306–316: independent Meatball Hammer, Slaughter Hammer → Legendary Hammer, Walkie Talkie Physical area damage/execution. Experimental numbers 11 cards/15 base damage.

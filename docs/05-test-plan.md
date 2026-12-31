@@ -100,3 +100,14 @@ Owner provided portrait and landscape screenshots of deployed v0.3, approved ove
 | T46 | Player and enemy with multiple debuffs, stack changes, Frozen vs Chill and reaction statuses: recognizable icons/counts, no persistent name clutter; long press/hover/focus reveals exact localized names, no selection/target/command mutation, no clipping in either orientation or during impact. Check accessible names and contrast without relying on colour. |
 
 PR #14 final head 5c6018cc055e44c2a3a977da852b00d6b34215d19532e0babad99fbddef2ed7f: Combat Alpha 52782120409 and Mobile WASM spike 52782120451 passed; merged bf67bca7c7df9ecaed0b3873b81bab97e8e8fa1e12d71a3c91f475604234db6c. T40–46 planned, not executed.
+
+## v0.3.2 acceptance (pending evidence)
+T47 mobile portrait/landscape: gear relative position, card width/height, enemy names below header, controls reachable, scroll unchanged, select/deselect/discard animation, instant/reduced motion.
+T48 actual healing only, electric eligible event tags and shared 2s cooldown, exact stepped values incl huge BigInt, blocked vs ordinary minimum, avoidance only explicit event, no state mutation.
+T49 unchanged whole-number combat, 1 minimum, identical internal/display numbers, v1 saves without migration, unchanged reward/money, huge values and staged integer truncation.
+T50 flat necklace after multiplier before mitigation; duplicate copies; pipe +20 first round, -2 each completed round including pass, no per-hit decay, tenth round +2 then transform to +1, no incomplete-round decay, wave/reload/checkpoint/run persistence.
+T51 Plumber concept/fixture and localization coverage; no invented guaranteed loot.
+All new checks pending until executed.
+
+## T52–53 (pending evidence)
+T52: 9/10 kills, disabled/unequipped exclusion, kill sources, 99/100 evolution, 199/200 multiplier, huge counts, retry and save, no retroactive bonus. T53: 10/11 played cards, reaction-only card, multi-target snapshot, strict 2% boundary, boss resistance, independent copies, no recursive activation, no cross-wave leakage, save/reload. Provisional 11/15 fixture.

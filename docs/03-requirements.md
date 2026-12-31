@@ -110,3 +110,12 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. PR #14 implemented an 
 | FR-064 | Settings accessible via top-level tabs in single-step raid drawer, with content below; safehouse navigation beside Encyclopaedia uses icon above label in portrait and icon left in landscape; remove redundant standalone Settings/title headers as specified, preserve state/preferences and existing commands. | T45 |
 
 | FR-065 | Active player/enemy debuffs use distinct icons and applicable stack counts; long press or equivalent accessible inspection reveals exact localized names without mutating combat. | T46 |
+
+## v0.3.2 requirements
+- FR-066: RAID-UI-19 orientation, bounded arena, rectangular cards and identity-preserving animation (T47).
+- FR-067: AV-002 healing, electric cooldown, stepped impact and defensive presentation (T48).
+- FR-068: exact whole-number BigInt, unchanged v1 save compatibility and currency (T49).
+- FR-069: Ugly Necklace flat modifiers and Rusty/Broken Pipe lifecycle (T50); Plumber Zombie concept and provisional sandbox fixture only (T51).
+
+## FR-070–071 equipment progression
+FR-070: exact equipped-only hammer kill progression and deterministic Slaughter evolution (T52). FR-071: independent Walkie Talkie card counters, Physical area damage then strict below-2% execution with resistant boss exclusions (T53).

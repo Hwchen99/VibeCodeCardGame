@@ -289,3 +289,27 @@ Settings lives inside existing raid drawer, not gameplay header. Safehouse Setti
 
 ## Q291 and drawer/status refinements (accepted)
 Q291 C: safehouse navigation icon above visible label in portrait; icon left of label in landscape, including Depart. Owner also requires a single-step raid drawer with tabs at top and selected cards/log/options below; no nested menu. Debuffs use icons with exact localized name available on long press, accessible equivalents. See HOME-UI-09, RAID-UI-17–18, FR-064–065/T45–46. Next unused Q292. Documentation only.
+
+## Q292–304: v0.3.2 owner decisions (2026-12-31)
+| Q | Decision | Owner specification |
+|---|---|---|
+| 292 | Landscape side action stack; portrait bottom actions; preserve tall cards, smooth selection/departure, enemy boundaries and orientation-specific gear | 17 |
+| 293 | Player actual healing green edge pulse; enemy local feedback | 10 |
+| 294 | Electrical damage including reactions eligible; no flash on status application; shared cooldown | 10 |
+| 295 | Count-up medium/heavy damage; small pop | 10 |
+| 296 | Spongey squash/stretch growth (confirmed by Q298 refinement) | 10 |
+| 297 | Shared two-second flash cooldown | 10 |
+| 298 | Severity-dependent fade/float/hold; squash at each numerical step | 10 |
+| 299 | Shield block; zoom-out for intangible, dodge and evasion | 10 |
+| 300 | Ugly Necklace flat outgoing bonus and lesser incoming penalty; provisional +10/+3 | 15 |
+| 301 | Flat after multipliers before mitigation | 20/21 |
+| 302 | Superseded by Q305: Rusty Pipe transforms to Broken Pipe at exhaustion | 14 |
+| 303 | Superseded by Q305: retain existing whole-number BigInt combat | 04/20 |
+| 304 | Pipe deterioration never resets during run | 14 |
+Owner explicitly authorized documentation and implementation. New question Q306 only for consequential unresolved details; prioritize playtest. Plumber Zombie content approved in concept; encounter placement, loot, exact enemy balance pending. No new dodge/immunity mechanic authorized.
+
+
+Q305 (owner correction, 2026-12-31): retain whole integer combat and display; no fixed-point scaling or save migration. Rusty Pipe starts +20 direct damage, loses 2 after each completed round, becomes Broken Pipe after ten completed rounds; Broken Pipe +1. No per-hit deterioration or natural repair. Supersedes Q302–303 numerical/trigger details. Q304 permanence remains. Owner authorizes implementation in PR #17.
+
+## Q306–316: hammer and radio equipment
+Q306 superseded by Q313: both hammer instances count kills only while equipped and active. Q307: owner prefers 11 or 12 cards; experimental choice 11, provisional damage 15 (not final balance). Q308 B: area damage first, then execute surviving targets strictly below 2%. Q309 C: selected bosses resist execution. Q310/Q312: Meatball Hammer independent, Slaughter Hammer evolves into Legendary Hammer; no intermediate Meatball evolution. Q311 A: Physical damage. Q313 B: equipped-only kills, pause unequipped, instance progression retained. Q314 D/Q315 B: Slaughter ×0.8, transforms at 100 kills into Legendary ×2. Q316 C: +0.1 additive multiplier per additional 100 eligible kills, no cap. Owner authorizes implementation; Q317 next unused. Provisional source eligibility and counter scope documented in item registers.

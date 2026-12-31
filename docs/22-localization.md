@@ -51,3 +51,7 @@ Q290: localize raid drawer navigation/settings and safehouse navigation/settings
 Q291 and status correction: retain visible localized safehouse navigation labels alongside icons, portrait stacked / landscape inline. Use semantic keys for drawer tabs and exact debuff/status names in long-press/hover/focus inspection and accessible names; stack counts/deltas formatted separately, no English-only tooltip strings.
 
 Owner feedback after PR #16 failed: use native JSON resources for the TypeScript browser implementation. No RESX or XML parsing in the active Alpha localization pipeline. Keep the language standard format-neutral at product level; future native implementations may choose their appropriate format.
+
+
+## v0.3.2 language gate
+Use existing exact whole-number formatter for HP, damage and currency; Q305 supersedes fixed-point. New weapon/gear descriptions distinguish direct hits, flat post-multiplier bonus and actual deterioration once per completed round. New feedback labels require semantic JSON keys. No additional language or unapproved flavour.

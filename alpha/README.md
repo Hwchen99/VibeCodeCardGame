@@ -40,3 +40,6 @@ FR-059–065 / T40–46: compact HUD, icon-led home navigation, single-step sett
 
 ### Resource build correction
 PR #16 Combat Alpha run 52795408802 failed after TypeScript compilation: validator mistook dynamic `Element.` prefix for a literal key. JSON catalogue `resources/en.json` replaces RESX; `resources/validate.mjs` checks complete literals, HTML labels and explicit dynamic families, duplicates and placeholder syntax. Run `node --test alpha/localization.test.mjs`. All 106 existing entries migrated and validated; no new locale or complete translation claim. CI rerun pending.
+
+## v0.3.2 refinement
+Combat and currency units remain whole BigInt; v1 saves unchanged. Q305 supersedes proposed fixed-point migration. Rusty Pipe starts +20, decreases by 2 per completed round, becomes Broken Pipe +1 after ten completed rounds. Q292–304 implementation includes proportional cards, side controls, portrait gear, animation feedback, necklace and pipe prototype. Pipe state persists in raid saves and in-memory sandbox home checkpoint, not a full persistent campaign inventory. Plumber Zombie is documented concept, encounter fixture pending. Actual device and CI acceptance pending. Avoidance animation hook only; no new immunity or dodge rule.

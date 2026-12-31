@@ -38,4 +38,10 @@ This is the master content index. Detailed weapon and gear records are maintaine
 Named production cards and crate/upgrade contents not finalized. Existing spike cards, illustrative UI cards and proposed upgrade examples are not approved production balance. Add named concepts here with stable IDs when approved.
 
 ## Traceability
-Q134–259 system decisions now live in the subsystem specifications and [decision register](07-decisions.md). The pre-reorganization catalogue remains available in Git history (commit 064f5441c2d701c8542cfc14a8461492be6c4cd4593835b63e91c3b63d2ff0cc). 
+Q134–259 system decisions now live in the subsystem specifications and [decision register](07-decisions.md). The pre-reorganization catalogue remains available in Git history (commit 064f5441c2d701c8542cfc14a8461492be6c4cd4593835b63e91c3b63d2ff0cc).
+
+## New concepts (Q300–304)
+Plumber Zombie (enemy, stable ID/encounter placement and loot table pending); Rusty Pipe WPN-004 and Broken Pipe WPN-005 (see weapon register); GEAR-005 Ugly Necklace effect approved (see gear register). All unapproved flavour, rarity and price remain pending.
+
+## Q306–316 equipment index
+WPN-006 Meatball Hammer, WPN-007 Slaughter Hammer, WPN-008 Legendary Hammer (evolution), GEAR-011 Walkie Talkie. See owning registers 14/15. No approved price, rarity or flavour.
