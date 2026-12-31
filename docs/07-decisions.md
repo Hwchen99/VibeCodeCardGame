@@ -310,3 +310,6 @@ Owner explicitly authorized documentation and implementation. New question Q306 
 
 
 Q305 (owner correction, 2026-12-31): retain whole integer combat and display; no fixed-point scaling or save migration. Rusty Pipe starts +20 direct damage, loses 2 after each completed round, becomes Broken Pipe after ten completed rounds; Broken Pipe +1. No per-hit deterioration or natural repair. Supersedes Q302–303 numerical/trigger details. Q304 permanence remains. Owner authorizes implementation in PR #17.
+
+## Q306–316: hammer and radio equipment
+Q306 superseded by Q313: both hammer instances count kills only while equipped and active. Q307: owner prefers 11 or 12 cards; experimental choice 11, provisional damage 15 (not final balance). Q308 B: area damage first, then execute surviving targets strictly below 2%. Q309 C: selected bosses resist execution. Q310/Q312: Meatball Hammer independent, Slaughter Hammer evolves into Legendary Hammer; no intermediate Meatball evolution. Q311 A: Physical damage. Q313 B: equipped-only kills, pause unequipped, instance progression retained. Q314 D/Q315 B: Slaughter ×0.8, transforms at 100 kills into Legendary ×2. Q316 C: +0.1 additive multiplier per additional 100 eligible kills, no cap. Owner authorizes implementation; Q317 next unused. Provisional source eligibility and counter scope documented in item registers.
