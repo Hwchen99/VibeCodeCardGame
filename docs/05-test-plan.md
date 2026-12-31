@@ -108,3 +108,6 @@ T49 unchanged whole-number combat, 1 minimum, identical internal/display numbers
 T50 flat necklace after multiplier before mitigation; duplicate copies; pipe +20 first round, -2 each completed round including pass, no per-hit decay, tenth round +2 then transform to +1, no incomplete-round decay, wave/reload/checkpoint/run persistence.
 T51 Plumber concept/fixture and localization coverage; no invented guaranteed loot.
 All new checks pending until executed.
+
+## T52–53 (pending evidence)
+T52: 9/10 kills, disabled/unequipped exclusion, kill sources, 99/100 evolution, 199/200 multiplier, huge counts, retry and save, no retroactive bonus. T53: 10/11 played cards, reaction-only card, multi-target snapshot, strict 2% boundary, boss resistance, independent copies, no recursive activation, no cross-wave leakage, save/reload. Provisional 11/15 fixture.
