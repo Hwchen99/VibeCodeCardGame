@@ -42,3 +42,6 @@ Q134–259 system decisions now live in the subsystem specifications and [decisi
 
 ## New concepts (Q300–304)
 Plumber Zombie (enemy, stable ID/encounter placement and loot table pending); Rusty Pipe WPN-004 and Broken Pipe WPN-005 (see weapon register); GEAR-005 Ugly Necklace effect approved (see gear register). All unapproved flavour, rarity and price remain pending.
+
+## Q306–316 equipment index
+WPN-006 Meatball Hammer, WPN-007 Slaughter Hammer, WPN-008 Legendary Hammer (evolution), GEAR-011 Walkie Talkie. See owning registers 14/15. No approved price, rarity or flavour.
