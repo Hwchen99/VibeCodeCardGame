@@ -26,3 +26,6 @@
 
 ## Unreleased experimental v0.3.2
 Q292–304: orientation corrections, card animations, healing/electric/stepped damage/defensive feedback, whole-number damage preserved (Q305), Ugly Necklace and round-based Rusty/Broken Pipe. Plumber Zombie concept. Implementation and acceptance pending.
+
+## Unreleased equipment addition
+Q306–316: independent Meatball Hammer, Slaughter Hammer → Legendary Hammer, Walkie Talkie Physical area damage/execution. Experimental numbers 11 cards/15 base damage.
