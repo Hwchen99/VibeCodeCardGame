@@ -35,3 +35,5 @@ Include AV-004/FR-076/T58 when explicitly authorized: structured attacker identi
 
 ## Q321–324 feedback scope
 Before implementation inspect resolved card/gear attribution, structured status snapshots (including freeze decrement and reaction consumption), playback hand DOM/anchor and Encyclopaedia inspection. Add T59–62 and Kitchen T58 profile. Keep exact arithmetic and state; no fake multiplier hits, hidden variant disclosure or final upgrade cap. Documentation only.
+
+Q325: refer to individual motion profiles in 25–27 and shared conventions 24. Leaky splash and Kitchen swing approved; remaining fallback shake. No new combat effect or migration from documentation ENM IDs. Q326 next unused.
