@@ -83,3 +83,8 @@ Status is the umbrella; elemental debuffs, reaction statuses and special statuse
 
 ## Maintenance gate
 For every accepted UI or presentation change, update the affected static reference and this index (or explicitly record why no new reference is required). Review against owning specifications before implementation/merge. Static concepts are not device screenshots or motion/audio acceptance evidence.
+
+## Post-v0.3.3 device feedback (Q340–343)
+![Landscape header and action sizing proposal](landscape-header-v034.svg)
+Equal action dimensions, equipment left of HP, freed arena, same card detail renderer from raid drawer and Encyclopaedia. Arrh9 stronger electrical feedback storyboard below is a proposal pending Q343; existing exact mechanics unchanged.
+![Arrh9 electrical attribution proposal](arrh9-feedback-v034.svg)
