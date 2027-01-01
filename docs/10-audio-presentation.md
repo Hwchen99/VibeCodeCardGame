@@ -99,3 +99,6 @@ Only eligible active equipment that actually contributes to a resolved event rec
 
 ## Status terminology reconciliation (Q338–339)
 AV-001–006 status feedback applies according to actual condition category (28–31). Elemental debuff application is distinct from derived status creation/expiration and instantaneous reaction events; no generic damage or extra trigger. Preserve existing effects and motion safeguards.
+
+## Q343 Arrh9 feedback refinement (owner report)
+Owner reports R9 feedback remains weak with three equipped copies. Current Alpha gearFeedback generic scale and brief simultaneous contribution tags lack distinctive electrical energy and causal link to target. Proposed stronger profile: each eligible instance visibly lights in equipped order, shows actual multiplier and sends a restrained local electrical connection toward the executing card/target, final actual damage impact follows. Distinguish duplicate copies without fake intermediate hits, no repeated full-screen flashes; shared 2s electric flash cooldown and motion/audio preferences unchanged. Exact choreography and sound pending owner choice Q343. No damage/balance change.
