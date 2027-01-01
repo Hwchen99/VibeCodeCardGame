@@ -143,3 +143,6 @@ Individual Encyclopaedia card inspection supports pointer/touch-driven 3D tilt, 
 
 ## RAID-UI-25 discard interaction (Q327 A)
 Retain phase shows Select cards to discard; selected cards visibly marked for discard with accessible state, unselected kept. Show keep/discard counts; End round only actionable when at most five remain unselected; hide irrelevant Attack, Clear only with selection. No mandatory discard. On confirmation, animate discarded cards out together before closing gaps and refilling at existing resolved round boundary. Preserve hand anchor, card identities, gear sorting Q317, motion preferences and actual card conservation. See 16.
+
+## Status terminology reconciliation (Q338–339)
+Mixed player/enemy status rows and inspection use Status as umbrella. Elemental debuff is reserved for Burn/Shock/Chill/Drench; Frozen/Steam/Electrocution are reaction statuses. RAID-UI-18/24 apply to all active statuses, with actual category-specific counts/durations, exact names and no stale indicators. No new mechanics.
