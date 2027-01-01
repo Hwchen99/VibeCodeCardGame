@@ -37,3 +37,6 @@ Include AV-004/FR-076/T58 when explicitly authorized: structured attacker identi
 Before implementation inspect resolved card/gear attribution, structured status snapshots (including freeze decrement and reaction consumption), playback hand DOM/anchor and Encyclopaedia inspection. Add T59–62 and Kitchen T58 profile. Keep exact arithmetic and state; no fake multiplier hits, hidden variant disclosure or final upgrade cap. Documentation only.
 
 Q325: refer to individual motion profiles in 25–27 and shared conventions 24. Leaky splash and Kitchen swing approved; remaining fallback shake. No new combat effect or migration from documentation ENM IDs. Q326 next unused.
+
+## Q328–339 status migration gate
+Audit repository-wide active terminology across docs, skills, Alpha engine, UI, JSON and tests. Mixed collections use Status; actual elemental application remains elemental debuff. Preserve stable keys, v1 save fields and old decision history. Add category-specific eligibility helpers and tests without changing simulation; Drawer Pen trigger still pending. Existing PR18 remains documentation scope apart from separately authorized taxonomy-only refactoring if requested. No claim of exhaustive repository migration before verification.
