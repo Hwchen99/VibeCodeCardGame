@@ -1,7 +1,7 @@
 # Content catalogue
 ID CAT-001 | Revision 0.3 | 2026-12-30 | Owner concepts; implementation and balancing pending.
 
-This is the master content index. Detailed weapon and gear records are maintained in [weapons](14-weapons.md) and [gear](15-gear.md); shared rules are in [equipment mechanics](21-equipment-mechanics.md). Other named content remains here until a dedicated register exists. Do not duplicate item statistics or mechanics in this index.
+This is the master content index. Detailed weapon and gear records are maintained in [weapons](14-weapons.md) and [gear](15-gear.md); shared rules are in [equipment mechanics](21-equipment-mechanics.md). Enemy records are in [shared enemy mechanics](24-enemy-mechanics.md), [Normal](25-normal-zombies.md), [Elite](26-elite-zombies.md) and [Boss](27-boss-zombies.md). Other named content remains here until a dedicated register exists. Do not duplicate item statistics or mechanics in this index.
 
 ## Weapons
 | ID | Name | Detailed specification |
@@ -28,11 +28,15 @@ This is the master content index. Detailed weapon and gear records are maintaine
 [Unassigned gear concepts](15-gear.md#unassigned-concepts-not-finalized)
 
 ## Enemies and sets
-| Concept | Direction | Open details |
+| ID | Name | Record |
 |---|---|---|
-| Drawer Zombie | Boss carrying lootable Painter Set | Set components, effects and drop rules |
-| Pot-transforming elite | Transforms frying pans into pots | Name, duration, reversibility and replacement effect |
-| Painter Set | Rare equipment set associated with Drawer Zombie | Exact family requirements and effects |
+| ENM-001 | Kitchen Zombie | [Normal](25-normal-zombies.md) |
+| ENM-002 | Leaky Zombie | [Normal](25-normal-zombies.md) |
+| ENM-003 | Faulty Zombie | [Normal](25-normal-zombies.md) |
+| ENM-004 | Drawer Zombie | [Boss](27-boss-zombies.md) |
+| ENM-005 | Plumber Zombie | [Unclassified concept](24-enemy-mechanics.md#enm-005-plumber-zombie) |
+| ENM-006 | Pot-transforming elite | [Elite](26-elite-zombies.md) |
+| TBD | Painter Set | Rare equipment set associated with Drawer Zombie; exact components, effects and requirements TBD |
 
 ## Cards, upgrades and crates
 Named production cards and crate/upgrade contents not finalized. Existing spike cards, illustrative UI cards and proposed upgrade examples are not approved production balance. Add named concepts here with stable IDs when approved.
@@ -41,13 +45,10 @@ Named production cards and crate/upgrade contents not finalized. Existing spike 
 Q134–259 system decisions now live in the subsystem specifications and [decision register](07-decisions.md). The pre-reorganization catalogue remains available in Git history (commit 064f5441c2d701c8542cfc14a8461492be6c4cd4593835b63e91c3b63d2ff0cc).
 
 ## New concepts (Q300–304)
-Plumber Zombie (enemy, stable ID/encounter placement and loot table pending); Rusty Pipe WPN-004 and Broken Pipe WPN-005 (see weapon register); GEAR-005 Ugly Necklace effect approved (see gear register). All unapproved flavour, rarity and price remain pending.
+Plumber Zombie (ENM-005; see 24); Rusty Pipe WPN-004 and Broken Pipe WPN-005 (see weapon register); GEAR-005 Ugly Necklace effect approved (see gear register). All unapproved flavour, rarity and price remain pending.
 
 ## Q306–316 equipment index
 WPN-006 Meatball Hammer, WPN-007 Slaughter Hammer, WPN-008 Legendary Hammer (evolution), GEAR-011 Walkie Talkie. See owning registers 14/15. No approved price, rarity or flavour.
 
-## Enemy presentation profile index (Q320)
-Kitchen Zombie, Leaky Zombie, Faulty Zombie and Drawer Zombie (current Alpha); Plumber Zombie (concept). All use AV-004 shared avatar shake until individual owner-approved attack motion profiles exist. No new enemy mechanics, encounter placement or loot implied. AV-004 owns motion specification; archetype-specific choices pending Q321 onward.
-
-## Enemy motion profile update Q321
-Kitchen Zombie: sideways wind-up and swing (AV-004). Leaky, Faulty, Drawer and future Plumber retain shared shake until owner-approved profiles.
+## Enemy presentation profile index (Q320–325)
+Individual enemy attack profiles now belong to their tier registers (25–27), with unclassified concepts in 24; shared presentation contract in AV-004 (10). See Q321 and Q325 in the decision register.
