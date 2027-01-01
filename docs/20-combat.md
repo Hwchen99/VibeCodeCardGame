@@ -12,3 +12,7 @@ See linked specifications and decision register for source decisions.
 
 ## Whole-number combat and flat modifiers (Q301,305)
 Keep existing exact BigInt whole units for HP, damage, healing, attack, flat mitigation and combat event quantities. Display same values (optional scientific notation). No scaling, no decimal residues, no v2 migration; keep v1 saves. Percentage stages truncate toward zero as before; minimum ordinary landed damage 1; explicit avoidance zero. Necklace +10 outgoing / +3 incoming direct damage and pipe bonus after multipliers before mitigation. Currency and counters unchanged. Q305 supersedes fixed-point Q303.
+
+
+## Implementation navigation (PR20)
+Combat ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
