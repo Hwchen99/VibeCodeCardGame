@@ -24,3 +24,5 @@ See [combat](20-combat.md), [economy](19-economy.md) and [catalogue](13-content-
 
 ## Terminology correction (owner, 2026-12-30)
 Chapter replaces Ante in all active player-facing terminology and future design documents. Existing eight-stage structure and small/big/boss raids unchanged. Hierarchy: Chapter → Raid (named area) → Wave → Round. Alpha currently represents one provisional Chapter 1 with scenario-specific encounter labels; final location names remain TBD. Display current and total waves from encounter definition, with completed/current/upcoming segments. Do not invent campaign progression.
+
+Named enemy records are owned by [Normal](25-normal-zombies.md), [Elite](26-elite-zombies.md), [Boss](27-boss-zombies.md), and [shared enemy mechanics/unclassified concepts](24-enemy-mechanics.md). Encounter structure and progression remain here; tier-specific rules beyond existing owner decisions TBD.
