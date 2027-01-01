@@ -104,3 +104,8 @@ Anticipation, amplification, hitstop/recoil, resolved aftermath; illustration on
 ## Q347 rhythm / Q348 damage typography
 ![Damage typography proposal](damage-typography-v034.svg)
 Q347 approved hybrid acceleration and reset on chain break/target change; instant bypass. Q348 illustrative styles pending approval; execute distinct from ordinary lethal hit, critical bold, Burn compact.
+
+## Q348–350 approved feedback identities
+[Damage typography](damage-typography-v034.svg) approved, with stronger dynamic Bonk-style critical impact and individual reaction identities.
+![Reaction identities](reaction-identities-v034.svg)
+Thermal Shock revised to warm glow then icy fracture; static symbolic reference, not motion/audio proof. Non-damaging reactions show status changes, not damage.
