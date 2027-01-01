@@ -48,3 +48,6 @@ WPN-006 Meatball Hammer, WPN-007 Slaughter Hammer, WPN-008 Legendary Hammer (evo
 
 ## Enemy presentation profile index (Q320)
 Kitchen Zombie, Leaky Zombie, Faulty Zombie and Drawer Zombie (current Alpha); Plumber Zombie (concept). All use AV-004 shared avatar shake until individual owner-approved attack motion profiles exist. No new enemy mechanics, encounter placement or loot implied. AV-004 owns motion specification; archetype-specific choices pending Q321 onward.
+
+## Enemy motion profile update Q321
+Kitchen Zombie: sideways wind-up and swing (AV-004). Leaky, Faulty, Drawer and future Plumber retain shared shake until owner-approved profiles.
