@@ -321,3 +321,6 @@ Q306 superseded by Q313: both hammer instances count kills only while equipped a
 | Q318 | Accepted owner direction: hide phase-irrelevant actions; contextual control matrix and reserved layout space are implementation interpretation. | 17 |
 | Q319 | Accepted stronger incoming impact and visual demonstrations of Blocked, Intangible and Dodge; exact duration/strength and sound timbre remain tuning proposals, audio was not demonstrated. | 10 |
 Device screenshot shows portrait gear selected in retain without sorting arrows, enemy HP bars at differing heights and duplicated target outline. Record latter as visual defects, not new combat rules. PR #17 merged; documentation only requested. Q320 next unused. No coding authorization for this increment.
+
+## Q320: enemy attack motion fallback (accepted, 2027-01-01)
+Every zombie visibly moves when attacking; distinct enemy-specific motion profiles desired later. First increment uses shared simple avatar shake as fallback, superseding mandatory generic lunge in AV-003. Individual animations pending owner interview beginning Q321. AV-004 / FR-076 / T58. Documentation only; no runtime authorization.
