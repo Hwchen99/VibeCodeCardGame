@@ -357,3 +357,5 @@ Q351 D accepted: shared defeat animation enhanced by actual source/severity; ove
 Q352 D accepted: simultaneous wave announcement and slide entrance, boss emphasis, immediate at zero speed. Q353 D hybrid sound approved; low-HP weaker volume proposed, Q354 to refine affected audio and intensity. No runtime authorization.
 
 Q354 D accepted: HP-dependent quieter/muffled ordinary combat audio with clear warnings, breathing intensity follows actual health. Proposed onset <=30% and smooth intensity curve; precise audio routing pending Q355. No runtime authorization.
+
+Q355 A breathing via SFX, music/atmosphere routing future preference. Q356 D progressive pitch with subtle variation and reset on chain/target change. Q357 B combine simultaneous gear audio with internal per-second sound trigger limit; exact limits pending Q358. No runtime authorization.
