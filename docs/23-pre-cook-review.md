@@ -40,3 +40,6 @@ Q325: refer to individual motion profiles in 25–27 and shared conventions 24. 
 
 ## Q328–339 status migration gate
 Audit repository-wide active terminology across docs, skills, Alpha engine, UI, JSON and tests. Mixed collections use Status; actual elemental application remains elemental debuff. Preserve stable keys, v1 save fields and old decision history. Add category-specific eligibility helpers and tests without changing simulation; Drawer Pen trigger still pending. Existing PR18 remains documentation scope apart from separately authorized taxonomy-only refactoring if requested. No claim of exhaustive repository migration before verification.
+
+## Current modular ownership and visual trace
+Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
