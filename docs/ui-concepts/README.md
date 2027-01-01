@@ -92,3 +92,7 @@ Equal action dimensions, equipment left of HP, freed arena, same card detail ren
 ## Revised Q341 / accepted Q343
 ![Right-side equipment header proposal](landscape-header-right-v034.svg)
 Earlier left-of-HP header is superseded as a proposal. Right-side placement preferred for equipment arrangement; Q344 overflow/sorting details pending. Q343 D hybrid accepted, B sequential for actual chains, applies to all equipment; Arrh9 storyboard is one example, not the entire scope. Individual effect styles remain tuning proposals.
+
+## Q343–345 simplified feedback and compact HUD
+![Compact landscape header](landscape-header-right-v034.svg)
+Supersedes earlier segmented-wave and bespoke gear effect proposals: exact wave text only, subtle breathing light (static illustration; no dimming to unreadability), gear right of HP with horizontal scroll/contextual arrows. Shared gear glow/pop and actual contribution label; sequential only for actual chains. Item-specific effects remain future ideas. Portrait wave bar also proposed to be replaced with text; portrait equipment placement unchanged.
