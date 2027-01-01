@@ -133,3 +133,6 @@ Close local lanes preserve same-card identity; adaptive positioning and faster o
 ## Q361–362 victory and discovery
 ![Victory summary and new equipment reveal](victory-discovery-v034.svg)
 Aggregate stats in victory only; first-time actually acquired gear special reveal within existing reward presentation, duplicates normal. Static values/layout illustrative. No new reward mechanics.
+
+## Q363 adaptive playback budget
+Existing attack/impact and cluster storyboards remain applicable; this timing-only change adds adaptive compression scaled by existing animation speed, with instant bypass. No new static SVG needed; actual timing requires runtime playtest.
