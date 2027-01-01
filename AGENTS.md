@@ -53,3 +53,6 @@ Q292–304 accepted; owner says document everything and start cooking. Implement
 
 ## Owner authorization Q306–316
 Owner requests documentation and immediate implementation on current open PR17. FR-070–071/T52–53. Q317 next unused. Keep whole-number combat, no new engine approval. Record 11 cards/15 damage and direct-only hammer modifiers as provisional interpretation; no merge without approval.
+
+## Post-PR17 owner feedback (2027-01-01)
+PR17 merged, final CI Combat Alpha 52868345781 and Mobile WASM 52868345725 passed. Q317–319 documented in RAID-UI-20–22/AV-003, FR-072–075/T54–57. Owner requested documentation only. Do not implement or deploy until explicit authorization. Q320 next unused. Preserve whole-number combat, v1 saves, equipment progression, reward flow, JSON resources and accessibility; no new dodge/immunity mechanics or production engine approval.
