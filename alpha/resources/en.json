@@ -451,7 +451,7 @@
   },
   {
     "key": "Card.Stacks",
-    "text": "{0} · {1} debuff stacks per applicable element",
+    "text": "{0} · {1} elemental debuff stacks per applicable element",
     "maxChars": 66
   },
   {
@@ -506,7 +506,7 @@
   },
   {
     "key": "Status.None",
-    "text": "No active debuffs",
+    "text": "No active statuses",
     "maxChars": 37
   },
   {
