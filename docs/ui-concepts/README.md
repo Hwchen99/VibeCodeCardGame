@@ -140,3 +140,7 @@ Existing attack/impact and cluster storyboards remain applicable; this timing-on
 ## Q364 icon-only combo activation
 ![Combo activation icons](combo-icons-v034.svg)
 Brief icon pop and card glow, no execution text banner. Both actual qualifying categories shown independently; proposed glyphs subject to consistent iconography. Selection retains full combo information. Static concept only.
+
+## Q365–366 status transformation and persistent intensity
+![Status icon transformation and capped intensity](status-intensity-v034.svg)
+Ordinary application icon/count only; reactions brighten consumed icons and transform into actual status or instant reaction effect. Persistent intensity uses bounded stages; illustrative visuals, not balance thresholds.
