@@ -23,3 +23,6 @@ Item registers own individual content; shared mechanics own general rules; the c
 
 ## Implementation boundaries
 M2 implements combat foundations, cards, elements, gear, enemies and presentation before the full safehouse/economy vertical slice. See [M2 plan](12-combat-implementation-plan.md). No production implementation implied by a confirmed design.
+
+## Current modular ownership and visual trace
+Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
