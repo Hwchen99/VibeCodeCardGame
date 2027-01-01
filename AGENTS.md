@@ -76,3 +76,6 @@ Owner says cook approved PR18 changes. Implement FR-072–082/T54–64 on existi
 
 ## UI concept maintenance gate
 For any UI/presentation decision or implementation, update docs/ui-concepts/README.md and affected SVG references, or explicitly document why existing references suffice. Review alignment with owning specs before PR review; distinguish illustrative frames from actual runtime screenshots/tests.
+
+## Owner authorization v0.3.4 (2027-01-02)
+Owner approves Q371–373 and explicitly requests documentation then implementation on open PR19. Implement approved combat presentation Q340–373, FR-083–088/T65–70, without changing simulation arithmetic, v1 save compatibility or production engine. Deferred room/window, weather, campaign seed/level, Drawer Pen and production acquisition remain out of scope. No merge authorization. Record partial implementation and actual checks.
