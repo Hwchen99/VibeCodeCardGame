@@ -116,3 +116,33 @@ Localization is in scope for next implementation, not merely future planning. Fo
 
 ## RAID-UI-19 (Q292)
 Restore portrait equipment centered immediately above hand, landscape upper right. Portrait actions bottom, landscape vertical action stack beside hand. Preserve rectangular cards (target width:height 2:3), horizontal scrolling, identity/selection, no overflow, exact labels and enemy HP. Constrain enemy title/art/HP/status inside arena below header; target marker around artwork only. Animate selection lift/lower and card departure/discard before visual removal; do not change resolved simulation or hand order. Instant/reduced motion bypass movement; preserve existing reward/settings and scroll anchor.
+
+## RAID-UI-20: contextual equipment sorting (Q317 A)
+Allow equipped gear reorder in select and retain while not resolving. Primary weapon cannot be reordered into gear slots. Show contextual left/right arrows for selected eligible gear; hide irrelevant directions at boundaries, hide sorting controls during resolution and terminal phases. Tapping/holding for inspection retains existing semantics. Preserve selected cards/order, target, scroll anchor, equipped instance IDs, counters, disabled state, slots and RNG. Reorder affects subsequent unresolved effects only; no replay or retroactive change to completed hits. Persist valid order and reject illegal commands in simulation as well as UI.
+
+## RAID-UI-21: phase-sensitive controls (Q318)
+Hide irrelevant controls, rather than leaving unusable buttons visible. Implementation interpretation:
+| Phase | Action visibility |
+|---|---|
+| Select, idle | Pass/Keep; Attack when a valid sequence is selected; Clear only if selection exists; fallback only when existing eligibility holds |
+| Retain, idle | End round; Clear only if cards selected |
+| Resolving/enemy action | No combat action or sorting buttons; no new inputs accepted |
+| Victory | Existing Earnings and Continue/return flow, no duplicate payout |
+| Defeat/abandoned | Retry only when existing Casual rules permit; Return home as existing |
+Reserve stable layout area to avoid hand/arena jumps; keep portrait bottom actions and landscape side stack. Do not remove drawer/inspection/settings access unnecessarily or change their existing restrictions. Preserve touch targets, focus/accessibility and translations; hidden buttons must not be keyboard actionable. No new commands, phase rules or pause mechanism.
+
+## RAID-UI-22: device visual defects
+Owner screenshot after PR17 shows mismatched enemy HP-bar vertical positions (selected target marker changes height) and duplicated target outline. Use a common aligned HP baseline independent of target, status count or title wrapping; reserve equivalent art/impact/marker space. Exactly one visible targeting outline around art, label legible without affecting layout; no overlap of name, intent, HP, status or damage. Verify both orientations, single/multiple enemies, changing target and compact browser height. Preserve centered portrait equipment and existing card aspect ratio. Source: owner Android portrait playtest; no pixel-perfect acceptance claimed.
+
+## RAID-UI-23: card attack and delayed hand reflow
+Follow AV-005/Q322 E. Preserve source card visual and reserved slot until full attack playback completes; animate each executed card towards actual resolved target, no early hand compaction. Unplayed/unexecuted cards stay stationary through playback; after all animations finish, smoothly close gaps, clamp/anchor surviving hand. No change to selection, target, card conservation or simulation. Instant/reduced motion bypass movement.
+## RAID-UI-24: enemy status correction
+Owner reports Frozen and Burn icons not updating. Restore RAID-UI-18 for all enemy statuses using actual event-ordered snapshots, application/consumption/expiration, including freeze action skip and reaction consumption. Frozen distinct icon and frozen avatar treatment (not Chill); remove when resolved freeze clears. Burn flame and actual stack count, local orange-red glow and periodic damage feedback. Other statuses remain distinct, actual counts and accessible exact localized labels. No false status, duplicate icons, stale status across waves, layout jump or new debuff mechanics. Exact icon styling tunable.
+## HOME-UI-10: collectible card inspection physics (Q324 D)
+Individual Encyclopaedia card inspection supports pointer/touch-driven 3D tilt, reflective lighting, artwork parallax and elastic spring return; grid remains static for scrolling. Upgrade-specific animated cosmetic effects; very high-level Ice card snowfall owner example. Unlimited upgrades mean milestone-based tiers, no assumed maximum. Exact milestone values and other elemental effects (Fire embers, Electric arcs, Water droplets, Physical metallic/impact glints) proposals only. Respect discovery/hidden variants, highest known level and existing upgrade colours, text readability, keyboard accessibility, reduced motion and mobile performance. No gameplay changes.
+
+## RAID-UI-25 discard interaction (Q327 A)
+Retain phase shows Select cards to discard; selected cards visibly marked for discard with accessible state, unselected kept. Show keep/discard counts; End round only actionable when at most five remain unselected; hide irrelevant Attack, Clear only with selection. No mandatory discard. On confirmation, animate discarded cards out together before closing gaps and refilling at existing resolved round boundary. Preserve hand anchor, card identities, gear sorting Q317, motion preferences and actual card conservation. See 16.
+
+## Status terminology reconciliation (Q338–339)
+Mixed player/enemy status rows and inspection use Status as umbrella. Elemental debuff is reserved for Burn/Shock/Chill/Drench; Frozen/Steam/Electrocution are reaction statuses. RAID-UI-18/24 apply to all active statuses, with actual category-specific counts/durations, exact names and no stale indicators. No new mechanics.

@@ -111,3 +111,25 @@ All new checks pending until executed.
 
 ## T52–53 (pending evidence)
 T52: 9/10 kills, disabled/unequipped exclusion, kill sources, 99/100 evolution, 199/200 multiplier, huge counts, retry and save, no retroactive bonus. T53: 10/11 played cards, reaction-only card, multi-target snapshot, strict 2% boundary, boss resistance, independent copies, no recursive activation, no cross-wave leakage, save/reload. Provisional 11/15 fixture.
+
+## Post-PR17 v0.3.3 acceptance (not executed)
+PR17 final head 0266ae79befc13c48adfd4ed39cb2554269544caf22f86931e1264bd18bb51be: Combat Alpha run 52868345781 and Mobile WASM spike 52868345725 completed successfully; PR17 merged. Owner screenshot confirms remaining visual/interaction issues; not complete device acceptance.
+T54: select and retain reorder first/middle/last gear, invalid directions, primary weapon, disabled gear identity, terminal and busy rejection; preserve selected sequence, target, hand offset, counters, capacity, RNG, save/reload; subsequent order-sensitive effects resolve in new order, prior events unchanged.
+T55: assert visible actions for select empty/selected/valid fallback, retain empty/selected, resolving, victory, Casual/Classic defeat/abandon. No hidden focusable controls, accidental command or duplicate payout. Stable hand/arena geometry and reachable drawer in both orientations, expanded localized labels, instant/reduced-motion.
+T56: ordinary light/medium/heavy/actual critical, threshold boundaries, attacker lunge for direct attack only, periodic/reaction events without false attacker, blocked -1 vs unmitigated 1, explicit intangible/dodge zero loss, exact HP/number/labels, layered Burn/low HP/healing/electric cooldown, speed and motion settings, audio mute/volume. Visual prototypes not executable game acceptance; use synthetic avoidance fixtures until real mechanics approved; verify no RNG/state/payout differences. Actual device/audio test pending.
+T57: portrait 360x780, landscape 780x360 and shorter 780x280, actual Android browser chrome/rotation; compare HP baseline across enemies with varying titles/status/target, one outline and no overlap; preserve portrait gear and landscape side controls.
+
+## T58 enemy action motion (planned, not executed)
+Test each current Alpha zombie attacking alone and in multi-enemy waves; only actual attacker shakes before its resolved player impact, including block/avoidance fixture; no shake on dead/frozen/skipped or independent periodic damage. Multiple attacks preserve order and correct wave/instance identity. Verify default fallback with absent profile, stable HP/name/status/outline positions, 0.5x/1x/2x/instant and reduced motion, no RNG/save/reward changes. Unique motion acceptance added when individually approved.
+
+## T59–62 planned, not executed
+T59: normal/exceptional/critical card motion, reaction-only kill, queued retarget/wave, unexecuted card preservation, no hand reflow until all attack/gear animations finish, one smooth final compaction, scroll anchor, instant/reduced motion, exact card conservation.
+T60: 1/2/3 duplicate Arrh9 with electrical direct/dual/reaction and ineligible non-electric/Shock-only, disabled gear, counter/heal/mitigation/execute attribution; actual per-instance contribution and exact final damage, no extra hits or RNG, bounded duplicate playback, shared flash cooldown.
+T61: individual discovered card pointer/touch tilt, reflection/parallax, spring return, high-level Ice snowfall fixture without inventing final threshold; static grid, scrolling, hidden variants, upgrade colours, motion preference, keyboard and mobile performance.
+T62: enemy Burn application/tick/reaction consumption, Chill threshold/Frozen icon and skip/expiration, multiple statuses, target switching, wave transition and reload; exact resolved stack counts and no stale icons, no overlap. T58 additionally verifies Kitchen swing versus fallback shake.
+
+T58 extension Q325: Leaky compress/expand/splash ordinary attack, Kitchen swing, remaining archetypes fallback shake; no additional Water hit/debuff or weapon effect. Tier register documentation review: stable unique archetype IDs, valid index links, distinguish provisional Alpha stats and unclassified concepts. Runtime tests pending.
+
+T58 extension Q326: Faulty ordinary glitch vs Electric debuff discharge; no extra damage/status, motion safeguards. T63: discard selection inversion, zero discard with <=5 cards, reject >5 retained, clear/toggle selection, discard all, frozen cards under existing rules, return selected cards to draw bottom not spent, preserve order/conservation, simultaneous departure then reflow/refill, both orientations and reduced motion. Planned, not executed.
+
+T64 planned: four elemental debuffs vs three reaction statuses; immediate reactions not persistent; mixed UI labels and localized category-specific descriptions, existing application/consumption/expiration and v1 save roundtrip, unchanged deterministic combat. Future Drawer Pen fixture excludes derived/special statuses, highest stacks/random tie/independent counters/no eligible reset; trigger pending. No test evidence claimed.

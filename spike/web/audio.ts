@@ -5,7 +5,11 @@ export class Sound {
  volumes(){if(this.fx)this.fx.gain.value=this.enabled?this.fxVolume:0;if(this.bg)this.bg.gain.value=this.music?this.musicVolume:0}
  private tone(f:number,type:OscillatorType,t:number,d:number,amp:number,out:GainNode,ratio=1){const c=this.ctx!;const o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(Math.max(25,f*ratio),t+d*.8);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,amp),t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(out);o.start(t);o.stop(t+d+.02);o.onended=()=>{o.disconnect();g.disconnect()}}
  hit(kind:string,index:number,crit=false){if(!this.enabled||!this.ctx||this.ctx.state!=="running"||!this.fx)return;const t=this.ctx.currentTime+.005;const f=196*Math.pow(2,[0,3,5,7,10,12,15,17][Math.min(index,7)]/12);const out=this.fx;
- if(kind==="Fire"){this.tone(f,"triangle",t,.19,.28,out,.7);this.tone(f*2.72,"sine",t,.09,.11,out,.85)}
+ if(kind==="blocked"){this.tone(780,"triangle",t,.12,.24,out,.72);this.tone(1330,"sine",t,.17,.13,out,.86)}
+ else if(kind==="avoided"){this.tone(440,"sine",t,.20,.18,out,.35)}
+ else if(kind==="incoming-heavy"){this.tone(82,"triangle",t,.24,.45,out,.38);this.tone(145,"sine",t,.16,.24,out,.52)}
+ else if(kind==="incoming"){this.tone(110,"triangle",t,.12,.25,out,.45)}
+ else if(kind==="Fire"){this.tone(f,"triangle",t,.19,.28,out,.7);this.tone(f*2.72,"sine",t,.09,.11,out,.85)}
  else if(kind==="Electric"){this.tone(f*2,"sine",t,.16,.23,out);this.tone(f*3.01,"triangle",t,.075,.1,out,1.2)}
  else if(kind==="Ice"){this.tone(f*1.5,"sine",t,.27,.22,out);this.tone(f*3.49,"sine",t,.15,.095,out)}
  else if(kind==="Water"){this.tone(f*.7,"sine",t,.25,.3,out,.52);this.tone(f*1.4,"sine",t,.12,.1,out,.8)}

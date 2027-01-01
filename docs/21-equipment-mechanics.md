@@ -57,3 +57,6 @@ Primary weapons share these rules where applicable; see [weapons](14-weapons.md)
 
 ## Q301/305 flat modifier stage
 Ugly Necklace flat outgoing/incoming adjustments after multipliers before mitigation; exact whole-number BigInt, duplicates additive, experimental direct-only eligibility. Pipe register owns deterioration. Currency unaffected.
+
+## Q317 sorting availability
+RAID-UI-20 owns contextual controls. Valid reorder of equipped gear allowed during select and retain only when not resolving; primary weapon fixed. Effects remain ordered left-to-right for subsequent unresolved events. Preserve gear instance identity, counters, theft/disabled status and capacity; no retroactive recalculation, no RNG consumption. Reject out-of-range/terminal commands. Safehouse rules unchanged.

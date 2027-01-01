@@ -46,7 +46,7 @@
   },
   {
     "key": "Action.PassKeep",
-    "text": "Pass / Keep",
+    "text": "Pass / Discard",
     "maxChars": 24
   },
   {
@@ -451,7 +451,7 @@
   },
   {
     "key": "Card.Stacks",
-    "text": "{0} · {1} debuff stacks per applicable element",
+    "text": "{0} · {1} elemental debuff stacks per applicable element",
     "maxChars": 66
   },
   {
@@ -506,7 +506,7 @@
   },
   {
     "key": "Status.None",
-    "text": "No active debuffs",
+    "text": "No active statuses",
     "maxChars": 37
   },
   {
@@ -528,5 +528,25 @@
     "key": "Enemy.Drawer",
     "text": "Drawer Zombie",
     "maxChars": 33
+  },
+  {
+    "key": "Combat.Discard",
+    "text": "Select cards to discard · {0} discard · {1} keep",
+    "maxChars": 64
+  },
+  {
+    "key": "Combat.DiscardMore",
+    "text": "Discard {0} more",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.Blocked",
+    "text": "Blocked · −{0}",
+    "maxChars": 48
+  },
+  {
+    "key": "Combat.Avoided",
+    "text": "Avoided",
+    "maxChars": 24
   }
 ]

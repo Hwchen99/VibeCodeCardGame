@@ -26,3 +26,17 @@ PR #14 merged bf67bca7c7df9ecaed0b3873b81bab97e8e8fa1e12d71a3c91f475604234db6c. 
 
 ## Before coding
 Merge/review PR #15 and obtain explicit owner authorization. Read owning specifications and current code, confirm branch state, add regression fixtures and test exact event data/scroll behavior. Implement in coherent small increments; run engine, build/offline, browser viewport and localization checks. Inspect actual device and reduced motion/audio where feasible; report unrun checks, no deployment or device claim from CI alone. Do not change production engine, balance, save contract or hidden discovery rules without approval. Q292 next unused.
+
+## Next increment after merged PR17 (2027-01-01)
+Q317–319 / FR-072–075 / T54–57 replace the historical next-increment list above for current planning. Scope: reorder gear during select and retain, phase-relevant controls, stronger incoming and distinct defensive feedback, common enemy HP baseline and single target outline. Inspect current reorder validation (select-only), render gating, target marker CSS and structured event metadata before changes. Preserve exact whole-number arithmetic, v1 saves, hammer/radio/pipe progression and earnings. Incoming medium cutoff, audio timbre and exact animation timing require tuning, not new mechanics. Avoidance demo is visual only; no actual dodge/intangible mechanics approved. Actual device and new tests pending. Documentation only, wait for explicit cook authorization. Q320 next unused.
+
+## Enemy attack motion addition (Q320)
+Include AV-004/FR-076/T58 when explicitly authorized: structured attacker identity (currently incoming events lack explicit attacker ID), shared local avatar shake before impact, stable layout, fallback profile resolution. Individual archetype motion decisions pending Q321 onward. No simulation or enemy behavior change.
+
+## Q321–324 feedback scope
+Before implementation inspect resolved card/gear attribution, structured status snapshots (including freeze decrement and reaction consumption), playback hand DOM/anchor and Encyclopaedia inspection. Add T59–62 and Kitchen T58 profile. Keep exact arithmetic and state; no fake multiplier hits, hidden variant disclosure or final upgrade cap. Documentation only.
+
+Q325: refer to individual motion profiles in 25–27 and shared conventions 24. Leaky splash and Kitchen swing approved; remaining fallback shake. No new combat effect or migration from documentation ENM IDs. Q326 next unused.
+
+## Q328–339 status migration gate
+Audit repository-wide active terminology across docs, skills, Alpha engine, UI, JSON and tests. Mixed collections use Status; actual elemental application remains elemental debuff. Preserve stable keys, v1 save fields and old decision history. Add category-specific eligibility helpers and tests without changing simulation; Drawer Pen trigger still pending. Existing PR18 remains documentation scope apart from separately authorized taxonomy-only refactoring if requested. No claim of exhaustive repository migration before verification.

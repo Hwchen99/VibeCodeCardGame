@@ -313,3 +313,28 @@ Q305 (owner correction, 2026-12-31): retain whole integer combat and display; no
 
 ## Q306–316: hammer and radio equipment
 Q306 superseded by Q313: both hammer instances count kills only while equipped and active. Q307: owner prefers 11 or 12 cards; experimental choice 11, provisional damage 15 (not final balance). Q308 B: area damage first, then execute surviving targets strictly below 2%. Q309 C: selected bosses resist execution. Q310/Q312: Meatball Hammer independent, Slaughter Hammer evolves into Legendary Hammer; no intermediate Meatball evolution. Q311 A: Physical damage. Q313 B: equipped-only kills, pause unequipped, instance progression retained. Q314 D/Q315 B: Slaughter ×0.8, transforms at 100 kills into Legendary ×2. Q316 C: +0.1 additive multiplier per additional 100 eligible kills, no cap. Owner authorizes implementation; Q317 next unused. Provisional source eligibility and counter scope documented in item registers.
+
+## Q317–319: post-PR17 device feedback (2027-01-01)
+| Q | Decision / status | Authority |
+|---|---|---|
+| Q317 A | Accepted: reorder equipped gear in attack-selection and retain phases, not while resolving or terminal. Primary weapon stays fixed. | 17/21 |
+| Q318 | Accepted owner direction: hide phase-irrelevant actions; contextual control matrix and reserved layout space are implementation interpretation. | 17 |
+| Q319 | Accepted stronger incoming impact and visual demonstrations of Blocked, Intangible and Dodge; exact duration/strength and sound timbre remain tuning proposals, audio was not demonstrated. | 10 |
+Device screenshot shows portrait gear selected in retain without sorting arrows, enemy HP bars at differing heights and duplicated target outline. Record latter as visual defects, not new combat rules. PR #17 merged; documentation only requested. Q320 next unused. No coding authorization for this increment.
+
+## Q320: enemy attack motion fallback (accepted, 2027-01-01)
+Every zombie visibly moves when attacking; distinct enemy-specific motion profiles desired later. First increment uses shared simple avatar shake as fallback, superseding mandatory generic lunge in AV-003. Individual animations pending owner interview beginning Q321. AV-004 / FR-076 / T58. Documentation only; no runtime authorization.
+
+## Q321–324 accepted; status correction
+Q321 C: Kitchen Zombie sideways wind-up and swing. Other archetypes retain Q320 fallback pending interviews. Q322 E: hybrid card attack animation (normal shrink/launch, exceptional brief showcase), one executed card at a time in resolved order; reserve gaps until all attack animations finish, then smoothly reflow remaining cards. Q323 D: gear-specific activation feedback, actual contribution attribution including duplicate Arrh9 copies. Q324 D: individual Encyclopaedia card inspection tilt, reflective lighting, parallax, spring return and upgrade-specific visual effects; owner example snowfall for very high-level Ice cards. Exact thresholds and other elemental effects proposals. Owner reports enemy Frozen and Burn indicators not updated; restore event-ordered status display. AV-004–006, RAID-UI-23–24, HOME-UI-10, FR-077–080/T59–62. Documentation only. Q325 next unused.
+
+## Q325 and enemy register split (owner, 2027-01-01)
+Q325 B accepted: Leaky Zombie uses splash motion for ordinary attacks, no new Water damage/debuff. Owner requests 3–4 enemy documents split by Normal/Elite/Boss. Adopt four documents 24 shared enemy mechanics, 25 Normal, 26 Elite, 27 Boss; catalogue 13 indexes only. Normal placement of existing non-boss Alpha fixtures is provisional; Plumber tier remains unclassified. Stable ENM IDs are documentation archetype identifiers, not runtime/save migration. Q321 Kitchen and Q325 Leaky profiles owned by 25; AV-004 shared contract unchanged. Q326 next unused. Documentation only.
+
+## Q326–327 accepted
+Q326 D: Faulty Zombie glitch ordinary attack and electrical discharge for Electric debuff action; record 25, AV-004/T58. Q327 A: select cards to discard rather than retain; retain maximum five, selected unplayed cards return to bottom of draw pile, not spent pile. Zero discard allowed if retention limit met. UI selection inversion only; existing combat and draw semantics preserved. RAID-UI-25, FR-081/T63. Q328 next unused. Documentation only.
+
+## Q328–339 status and Drawer Pen decisions
+Q328 D Drawer heavy slam normal / drawer thrust theft. Q329 E+B hidden Painter Set component, periodic cleansing. Q330 B universal gear. Q331–332 11 cards/one type vs 10% full cleanse proposed; final trigger pending confirmation, do not implement. Q333 A guaranteed Drawer Pen loot, existing victory credit. Q334 B highest stack count; Q335 A waste activation if no eligible status; Q336 A random tie; Q337 A independent copies. Q338–339 owner endorses Status umbrella, elemental debuffs / reaction statuses / special statuses; Drawer Pen only elemental debuffs. Other categories may have separate future cleansing gear. Docs 28–31 own taxonomy; no new combat mechanics. Q340 next unused.
+
+Owner authorizes cooking approved PR18 changes; environmental weather/location status modifiers are ideas only (28), no new mechanic approval. Q340 remains unused. Drawer Pen trigger pending final confirmation.

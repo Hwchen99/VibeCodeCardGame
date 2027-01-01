@@ -40,3 +40,5 @@ For post-v0.3 work, structured immutable events carry stable source/target IDs a
 
 ## ADR: retain exact whole-number combat (Q305; supersedes Q303)
 Owner revised pipe balance to integer +20 decreasing by 2 per completed round, Broken Pipe +1. Reject the proposed fixed-point migration as unnecessary; keep BigInt whole combat values and v1 save schema, optional weaponCount checkpoint field. Existing HP and currency values are unchanged. Production engine still undecided. Full campaign persistence pending.
+
+Status taxonomy: docs 28–31; keep v1 elemental stacks and derived reaction fields, category-specific eligibility independent of display names. No save migration.
