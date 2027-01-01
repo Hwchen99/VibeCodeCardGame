@@ -1,0 +1,13 @@
+# Zombie Heist repository ownership
+# Default owner; more specific patterns document subsystem ownership.
+* @Hwchen99
+/.github/ @Hwchen99
+/AGENTS.md @Hwchen99
+/skills/ @Hwchen99
+/docs/ @Hwchen99
+/alpha/combat/ @Hwchen99
+/alpha/shared/ @Hwchen99
+/alpha/presentation/ @Hwchen99
+/alpha/resources/ @Hwchen99
+/alpha/*.mjs @Hwchen99
+/spike/ @Hwchen99
