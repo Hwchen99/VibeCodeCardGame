@@ -70,3 +70,6 @@ Q326–327 accepted: Faulty hybrid motion in 25; discard selection with max five
 
 ## Q328–339 status taxonomy
 Use Status umbrella, elemental debuff only for four stackable types. Docs 28–31 authoritative; combat 20 owns resolution. Drawer Pen GEAR-012 limited to elemental debuffs; trigger pending final confirmation. Q340 next unused. Preserve v1 saves and mechanics; classification migration must review code/UI/resources/tests; no blanket renaming of actual elemental debuff semantics.
+
+## Owner authorization v0.3.3 (2027-01-01)
+Owner says cook approved PR18 changes. Implement FR-072–082/T54–64 on existing PR18 branch; preserve exact combat, v1 saves and existing rewards. Weather/location modifiers are ideas only; no runtime effect. Drawer Pen trigger remains unconfirmed and production loot/upgrade system not implemented. No merge authorization.
