@@ -161,3 +161,6 @@ Landscape: equipment right of player HP; horizontally scrollable slots, contextu
 
 ## Future safehouse atmosphere (owner concept, 2027-01-02)
 Use empty header area for a room/window view rather than restore title header. Potential preview of next raid location, upcoming zombies and eventual weather. Concept only: actual encounter information, visibility rules, seed generation, level progression, environmental mechanics and art pending. Prioritize attack feedback; no runtime authorization for this concept.
+
+## v0.3.4 accepted implementation scope
+Q340 equal action geometry; Q341/Q344 landscape equipment right of HP, horizontal scrolling/contextual arrows, portrait placement unchanged; Q345 wave text only and gentle glow; Q342 shared collectible inspection from drawer/deck/encyclopaedia. Q371 auto quality/manual override; Q372 empty arena tap skips animations only; Q373 acceptance gate. Future window/room view deferred, no weather/seed/level changes.
