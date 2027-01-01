@@ -347,3 +347,5 @@ Q343 D accepted with B for actual chained effects; equipment-wide feedback, not 
 Q343 revised by owner: common gear feedback now; bespoke gear profiles are future ideas only. Q344 A: landscape gear right of HP, horizontal scrolling/contextual arrows. Q345 owner requests text-only wave indicator replacing segmented bar for space savings, optional gentle breathing light; both orientations proposed default, reduced motion static. No runtime authorization; Q346 next unused.
 
 Q346 C accepted: anticipation/hitstop/recoil/impact release scaled to attack strength. Owner prioritizes combat feedback and commonly plays demo muted; visuals must stand alone. Q347 combat rhythm next. No runtime authorization.
+
+Q347 D accepted with pacing reset on chain break/new enemy and instant speed bypass. Q348 damage typography proposal: execute slash, critical heavy bold text, Burn small text. No runtime authorization.
