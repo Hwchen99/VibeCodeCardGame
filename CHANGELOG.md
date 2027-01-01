@@ -34,3 +34,5 @@ Q306–316: independent Meatball Hammer, Slaughter Hammer → Legendary Hammer, 
 Q317–319: gear sorting in select/retain, phase-sensitive controls, stronger incoming and distinct defensive feedback; enemy HP alignment and duplicate target outline defects. FR-072–075/T54–57. No runtime changes or release claim.
 
 Documentation-only: Q320–325 enemy attack fallback and Kitchen/Leaky profiles, card motion, gear activation, collectible physics, status fixes; split enemy records into shared/Normal/Elite/Boss documents (24–27).
+
+Q328–339: Drawer boss motion and Drawer Pen concept; Status umbrella split into 28–31, category-specific cleansing eligibility. No new status mechanics or confirmed Drawer Pen trigger.
