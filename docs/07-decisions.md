@@ -333,3 +333,6 @@ Q325 B accepted: Leaky Zombie uses splash motion for ordinary attacks, no new Wa
 
 ## Q326–327 accepted
 Q326 D: Faulty Zombie glitch ordinary attack and electrical discharge for Electric debuff action; record 25, AV-004/T58. Q327 A: select cards to discard rather than retain; retain maximum five, selected unplayed cards return to bottom of draw pile, not spent pile. Zero discard allowed if retention limit met. UI selection inversion only; existing combat and draw semantics preserved. RAID-UI-25, FR-081/T63. Q328 next unused. Documentation only.
+
+## Q328–339 status and Drawer Pen decisions
+Q328 D Drawer heavy slam normal / drawer thrust theft. Q329 E+B hidden Painter Set component, periodic cleansing. Q330 B universal gear. Q331–332 11 cards/one type vs 10% full cleanse proposed; final trigger pending confirmation, do not implement. Q333 A guaranteed Drawer Pen loot, existing victory credit. Q334 B highest stack count; Q335 A waste activation if no eligible status; Q336 A random tie; Q337 A independent copies. Q338–339 owner endorses Status umbrella, elemental debuffs / reaction statuses / special statuses; Drawer Pen only elemental debuffs. Other categories may have separate future cleansing gear. Docs 28–31 own taxonomy; no new combat mechanics. Q340 next unused.
