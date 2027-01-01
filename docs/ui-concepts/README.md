@@ -129,3 +129,7 @@ Provisional category-specific rate limits accepted; static visual references unc
 ## Q359–360 clustered feedback and outcome priority
 ![Compact impact cluster and wave arrival](impact-cluster-v034.svg)
 Close local lanes preserve same-card identity; adaptive positioning and faster older fade prevent congestion. Defeat and wave arrival get visual priority, with actual event causality preserved. Static example, not runtime validation.
+
+## Q361–362 victory and discovery
+![Victory summary and new equipment reveal](victory-discovery-v034.svg)
+Aggregate stats in victory only; first-time actually acquired gear special reveal within existing reward presentation, duplicates normal. Static values/layout illustrative. No new reward mechanics.
