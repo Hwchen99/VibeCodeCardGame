@@ -336,3 +336,5 @@ Q326 D: Faulty Zombie glitch ordinary attack and electrical discharge for Electr
 
 ## Q328–339 status and Drawer Pen decisions
 Q328 D Drawer heavy slam normal / drawer thrust theft. Q329 E+B hidden Painter Set component, periodic cleansing. Q330 B universal gear. Q331–332 11 cards/one type vs 10% full cleanse proposed; final trigger pending confirmation, do not implement. Q333 A guaranteed Drawer Pen loot, existing victory credit. Q334 B highest stack count; Q335 A waste activation if no eligible status; Q336 A random tie; Q337 A independent copies. Q338–339 owner endorses Status umbrella, elemental debuffs / reaction statuses / special statuses; Drawer Pen only elemental debuffs. Other categories may have separate future cleansing gear. Docs 28–31 own taxonomy; no new combat mechanics. Q340 next unused.
+
+Owner authorizes cooking approved PR18 changes; environmental weather/location status modifiers are ideas only (28), no new mechanic approval. Q340 remains unused. Drawer Pen trigger pending final confirmation.
