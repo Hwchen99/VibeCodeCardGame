@@ -129,3 +129,6 @@ Quieter and slightly muffled ordinary combat audio at low HP, important warning 
 
 ## Q355–357 accepted: audio routing, rhythm and rate limits
 Q355 A: breathing uses SFX channel initially; owner prefers atmospheric music routing in future but avoids added complexity now. Q356 D: ordinary consecutive attack pitch rises with subtle cosmetic variation; reset on chain break or target change; preserve heavy critical bass, low-HP attenuation and combat RNG independence. Q357 B refinement: simultaneous equipment activations combine into one audio cue; internal maximum trigger count per second prevents sound spam. Rolling one-second window proposed, exact per-category limits pending Q358. Suppressed sound never suppresses visual attribution, delays combat, or affects mechanics. No runtime authorization.
+
+## Q358 approved: provisional audio rate limits
+Rolling one-second per-category trigger budgets: equipment 3, card movement 5, ordinary impact 6, elemental reaction 3, critical/execution shared 4; wave arrival once per wave, breathing single continuous layer. Merge simultaneous equipment sounds under Q357. Excess cues dropped, never deferred or queued; visual feedback and combat resolution unchanged. Preserve mute and HP-dependent mixing. Tune from gameplay; no runtime authorization.
