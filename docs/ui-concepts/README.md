@@ -136,3 +136,7 @@ Aggregate stats in victory only; first-time actually acquired gear special revea
 
 ## Q363 adaptive playback budget
 Existing attack/impact and cluster storyboards remain applicable; this timing-only change adds adaptive compression scaled by existing animation speed, with instant bypass. No new static SVG needed; actual timing requires runtime playtest.
+
+## Q364 icon-only combo activation
+![Combo activation icons](combo-icons-v034.svg)
+Brief icon pop and card glow, no execution text banner. Both actual qualifying categories shown independently; proposed glyphs subject to consistent iconography. Selection retains full combo information. Static concept only.
