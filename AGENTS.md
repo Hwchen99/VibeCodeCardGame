@@ -73,3 +73,6 @@ Use Status umbrella, elemental debuff only for four stackable types. Docs 28–3
 
 ## Owner authorization v0.3.3 (2027-01-01)
 Owner says cook approved PR18 changes. Implement FR-072–082/T54–64 on existing PR18 branch; preserve exact combat, v1 saves and existing rewards. Weather/location modifiers are ideas only; no runtime effect. Drawer Pen trigger remains unconfirmed and production loot/upgrade system not implemented. No merge authorization.
+
+## UI concept maintenance gate
+For any UI/presentation decision or implementation, update docs/ui-concepts/README.md and affected SVG references, or explicitly document why existing references suffice. Review alignment with owning specs before PR review; distinguish illustrative frames from actual runtime screenshots/tests.
