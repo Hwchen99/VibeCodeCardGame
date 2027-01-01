@@ -85,3 +85,6 @@ Owner reports PR19 visual mismatch; audit all Q340–373 against actual code, ex
 
 ## PR20 naming and documentation reconciliation
 Owner approves scoped combat engine name, subsystem folders, repo-wide document alignment and CODEOWNERS. Read docs/33-source-ownership.md before editing; `alpha/combat/combat-engine.ts` is combat-only. Do not create a catch-all engine or empty future systems. Maintain all affected docs/tests/imports and distinguish historical paths. CODEOWNERS is not authorization to bypass owner review. Q374 remains unused.
+
+## Branch preparation and CI queue control
+Owner requires preparing the full feature branch before opening its PR: finish logically grouped commits, review owning specifications, visual concepts, code, imports and executable tests together, then create the PR. Do not open a PR prematurely or request repeated workflow runs. For an existing PR, prepare corrections on a staging branch based on its current head, then fast-forward it once after review. Never force-push. Report actual CI evidence, do not equate test success with device acceptance.
