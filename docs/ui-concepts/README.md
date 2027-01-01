@@ -116,3 +116,6 @@ Ordinary collapse, overkill exclamation prefix and heavier recoil, fast actual e
 
 ## Q352–353 wave and sound direction
 Wave announcement overlaps enemy slide-in, with boss emphasis and no prolonged interruption of queued attacks. Hybrid physical/arcade/comedic original SFX approved; sound reinforces visual feedback. Low-HP attenuation pending Q354. No playable audio or runtime evidence.
+
+## Q354 low-health audio direction
+HP-dependent attenuation/muffling and a single smoothly intensifying breathing layer; existing low-HP visual reference remains applicable. Audio routing and exact mix pending; static gallery cannot demonstrate sound. No runtime or audio acceptance claimed.
