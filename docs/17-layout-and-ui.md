@@ -155,3 +155,6 @@ Owner landscape screenshots show unequal Pass/Attack/Clear dimensions and a lone
 
 ## Q341 revised landscape header proposal
 Owner reconsidered equipment left of HP because central placement may be difficult to arrange. Prefer equipment on right of player HP, near right edge; exact overflow and sorting placement pending Q344. Portrait unchanged. Preserve HP/status/balance readability, stable slots, accessible sorting and short landscape. Earlier left-of-HP concept superseded as current proposal, not runtime acceptance.
+
+## Q344 A and Q345 compact header
+Landscape: equipment right of player HP; horizontally scrollable slots, contextual arrows underneath, fixed primary and no gear reorder during resolution. No expanded panel or drag/drop required. Owner requests removing segmented wave bar to save space; show exact Wave current/total text, gently breathing light as proposed presentation. Keep text continuously readable; instant/reduced motion static. Preserve chapter/round/area, HP, balance and status readability. Apply compact wave text in both orientations as proposed default; exact typography and cadence tunable. No change to progression. See revised visual gallery.
