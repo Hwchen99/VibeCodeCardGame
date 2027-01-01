@@ -29,3 +29,6 @@ Merge/review PR #15 and obtain explicit owner authorization. Read owning specifi
 
 ## Next increment after merged PR17 (2027-01-01)
 Q317–319 / FR-072–075 / T54–57 replace the historical next-increment list above for current planning. Scope: reorder gear during select and retain, phase-relevant controls, stronger incoming and distinct defensive feedback, common enemy HP baseline and single target outline. Inspect current reorder validation (select-only), render gating, target marker CSS and structured event metadata before changes. Preserve exact whole-number arithmetic, v1 saves, hammer/radio/pipe progression and earnings. Incoming medium cutoff, audio timbre and exact animation timing require tuning, not new mechanics. Avoidance demo is visual only; no actual dodge/intangible mechanics approved. Actual device and new tests pending. Documentation only, wait for explicit cook authorization. Q320 next unused.
+
+## Enemy attack motion addition (Q320)
+Include AV-004/FR-076/T58 when explicitly authorized: structured attacker identity (currently incoming events lack explicit attacker ID), shared local avatar shake before impact, stable layout, fallback profile resolution. Individual archetype motion decisions pending Q321 onward. No simulation or enemy behavior change.
