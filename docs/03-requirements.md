@@ -127,3 +127,6 @@ FR-070: exact equipped-only hammer kill progression and deterministic Slaughter 
 | FR-073 | Phase-relevant actions only; stable layout and accessible controls; unchanged command/payout semantics | T55 |
 | FR-074 | AV-003 stronger incoming impact and distinct block/intangible/dodge feedback from resolved events, with motion/audio protections | T56 |
 | FR-075 | Common enemy HP baseline and single target outline; no clipping/overlap | T57 |
+
+## FR-076 enemy attack motion
+Actual enemy attacks shall identify the attacking avatar and play its archetype/action-specific motion when defined, otherwise shared local shake; stable layout and resolved outcome ordering, motion preferences and unchanged simulation. See AV-004 / T58.
