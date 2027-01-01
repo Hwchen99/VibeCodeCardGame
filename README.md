@@ -38,6 +38,10 @@ Next: post-v0.3 raid refinement (documentation review before owner-authorized im
 | [Boss zombies](docs/27-boss-zombies.md) | Boss archetypes and abilities |
 | [Economy](docs/19-economy.md) | Currency, shop, crates and upgrades |
 | [Combat](docs/20-combat.md) | Elements and resolution |
+| [Status system](docs/28-status-system.md) | Status taxonomy and shared rules |
+| [Elemental debuffs](docs/29-elemental-debuffs.md) | Four stackable elemental conditions |
+| [Reaction statuses](docs/30-reaction-statuses.md) | Derived conditions and reactions |
+| [Special statuses](docs/31-special-statuses.md) | Future individually defined conditions |
 | [Audio](docs/10-audio-presentation.md) | Music, sound and combat feedback |
 | [Localization](docs/22-localization.md) | Language and content writing standard |
 | [UI concepts](docs/ui-concepts/README.md) | Static layout and feedback references |
