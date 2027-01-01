@@ -56,3 +56,6 @@ Owner requests documentation and immediate implementation on current open PR17. 
 
 ## Post-PR17 owner feedback (2027-01-01)
 PR17 merged, final CI Combat Alpha 52868345781 and Mobile WASM 52868345725 passed. Q317–319 documented in RAID-UI-20–22/AV-003, FR-072–075/T54–57. Owner requested documentation only. Do not implement or deploy until explicit authorization. Q320 next unused. Preserve whole-number combat, v1 saves, equipment progression, reward flow, JSON resources and accessibility; no new dodge/immunity mechanics or production engine approval.
+
+## Q320 enemy motion refinement
+Documentation-only addition to open PR18: AV-004 / FR-076 / T58. Shared local avatar shake first, individual profiles pending Q321 onward. Do not implement new motions or mechanics until authorized; preserve post-PR17 Q317–319 scope.
