@@ -151,3 +151,6 @@ Bounded local enemy effects must not obscure artwork or indicators. Player icons
 
 ## Q370 optional haptics
 Significant combat impacts plus very faint heartbeat at extremely low HP. Existing visual references unchanged; haptics cannot be validated by static SVG and require real device testing.
+
+## Q371–373 implementation authorization
+Existing attack, status, header, combo and reward storyboards cover visual intent; adaptive quality and skip are interaction/timing changes not demonstrated by static art. Owner authorizes implementation; screenshots and device acceptance remain separate.
