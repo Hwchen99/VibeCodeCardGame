@@ -353,3 +353,5 @@ Q347 D accepted with pacing reset on chain break/new enemy and instant speed byp
 Q348 typography accepted with distinct reaction colours/effects. Q349 D dynamic critical impact, Bonk foundation. Q350 six reaction identities accepted, Thermal Shock redesign delegated (warm glow then cold fracture proposed). Q351 next; no runtime authorization.
 
 Q351 D accepted: shared defeat animation enhanced by actual source/severity; overkill ! amount, execution very fast clean bamboo-cut-like slash. Exact timing/overkill threshold pending, no runtime authorization. Q352 next.
+
+Q352 D accepted: simultaneous wave announcement and slide entrance, boss emphasis, immediate at zero speed. Q353 D hybrid sound approved; low-HP weaker volume proposed, Q354 to refine affected audio and intensity. No runtime authorization.
