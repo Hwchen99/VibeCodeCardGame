@@ -11,9 +11,9 @@ Use shared record conventions in 24.
 | Alpha element / intents | Ice; attack, debuff, theft |
 | Alpha resistance | Existing boss fixture resists Katana/Walkie Talkie executions and Christmas Tree Trunk stun; higher Chill threshold 12 |
 | Alpha reward | $8 credited on raid victory |
-| Owner loot concept | Q164 carries lootable Painter Set; components, effects and exact drop rules TBD |
-| Actual attack motion | Q320 simple local avatar shake fallback; signature motion pending |
-| Special action motion | TBD |
+| Owner loot concept | Q164 carries lootable Painter Set; Q333 guaranteed Drawer Pen (GEAR-012), credited on raid victory; other components/bonus TBD |
+| Actual attack motion | Q328 D heavy slam |
+| Special action motion | Q328 D drawer thrust for theft; frantic rummaging proposed |
 | Production stats, encounter placement, resistances, loot, flavour and sound | TBD |
 
-No additional boss mechanic or guaranteed loot introduced. See 18/20/21 for shared rules and 13 for Painter Set concept.
+Guaranteed Drawer Pen is approved design only; no runtime loot implementation. See 18/20/21 for shared rules and 13 for Painter Set concept.
