@@ -25,3 +25,6 @@ Status taxonomy ownership: 28 shared status system, 29 elemental debuffs, 30 rea
 
 ## Source and review ownership
 [Source ownership map](33-source-ownership.md) ties active code paths to authoritative specifications and tests. Every rename/move reviews repo docs, workflows, scripts, imports and links; retain historical evidence. `.github/CODEOWNERS` assigns @Hwchen99 as owner for default and listed subsystem paths. Required owner review is separate GitHub protection/ruleset configuration; no enforcement change claimed.
+
+## PR preparation gate
+Owner-approved workflow: complete and review documentation, UI references, code and tests on the feature branch before opening its PR. For corrections to an open PR, stage related commits and publish a consolidated fast-forward update. CI is requested only by the resulting PR/update; report actual run evidence and do not repeatedly dispatch checks.
