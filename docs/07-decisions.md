@@ -363,3 +363,5 @@ Q355 A breathing via SFX, music/atmosphere routing future preference. Q356 D pro
 Q358 accepted provisional rolling one-second limits: equipment 3, movement 5, ordinary impact 6, reaction 3, critical/execution 4; wave once per wave, breathing single continuous layer. Drop excess cues; no combat delays. Q359 damage number congestion next.
 
 Q359 D+C accepted with compact local impact cluster, adaptive collision avoidance and close distinct lanes. Q360 B readability-first visual grouping; enemy defeat and new wave arrival receive priority. Actual engine order/mechanics unchanged. Q361 next.
+
+Q361 A no attack summary, aggregate combat statistics in victory popup only; new equipment discovery exception. Q362 D+C first-time collectible reveal integrated into existing rewards; duplicates normal. Q363 next, playback budget. No runtime authorization.
