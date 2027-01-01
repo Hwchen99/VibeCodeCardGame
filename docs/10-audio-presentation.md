@@ -138,3 +138,6 @@ Q359 D+C: adaptive collision avoidance, distinct close lanes for direct/reaction
 
 ## Q361–362 accepted: summaries and discovery
 Q361 A: no post-attack summary during combat; aggregate statistics only in victory popup. New equipment discovery exceptional. Q362 D+C: integrate first-time equipment collectible reveal into existing loot/victory presentation, normal presentation for duplicates. Reveal only actually acquired/discovered items, respect discovery persistence and existing reward semantics. No extra blocking popup. Exact statistics and reveal choreography pending tuning. Q363 next: combat playback budget. No runtime authorization.
+
+## Q363 D approved: adaptive playback budget
+Compress secondary effects and overlap compatible animations when complexity grows; preserve meaningful critical impacts, executions, defeats and wave arrivals. Proposed soft target ~3.5 seconds for complex five-card sequence at normal speed, not a hard cutoff. Scale budget and animation timing with existing player animation speed setting; zero speed bypasses all visual delays and hitstop. Do not introduce new speed options merely from illustrative examples. Preserve actual outcomes and simulation semantics. Exact timing subject to playtest. Q364 combo activation next.
