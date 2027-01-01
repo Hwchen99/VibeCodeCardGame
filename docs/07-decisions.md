@@ -371,3 +371,5 @@ Q363 D accepted: adaptive playback compression preserves important outcomes; nor
 Q364 accepted revised icon-only combo announcement plus brief selected-card glow; both qualifying categories together, names/bonus information retained during selection. Q365 elemental status feedback next. No runtime authorization.
 
 Q365 A accepted icon/count only for ordinary application, consumed icons brighten and transform on reaction. Q366 C staged persistent intensity with cap, thresholds presentation-only and tunable. Q367 next. No runtime authorization.
+
+Q367 D clean layered persistent status effects with shared budget and unobscured artwork. Q368 D player icons always, edge effects significant outcomes only. Q369 D persistent baseline plus temporary priority, restore latest state. Q370 haptics next. No runtime authorization.
