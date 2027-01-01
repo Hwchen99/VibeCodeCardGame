@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {FeedbackSystem,HapticSystem} from './feedback.js';
+import {FeedbackSystem,HapticSystem} from './presentation/feedback/feedback.js';
 
 test('T66 speed ratios preserve base duration',()=>{
  assert.equal(FeedbackSystem.time(400,1),400);
