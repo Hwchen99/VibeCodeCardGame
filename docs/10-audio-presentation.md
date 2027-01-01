@@ -141,3 +141,6 @@ Q361 A: no post-attack summary during combat; aggregate statistics only in victo
 
 ## Q363 D approved: adaptive playback budget
 Compress secondary effects and overlap compatible animations when complexity grows; preserve meaningful critical impacts, executions, defeats and wave arrivals. Proposed soft target ~3.5 seconds for complex five-card sequence at normal speed, not a hard cutoff. Scale budget and animation timing with existing player animation speed setting; zero speed bypasses all visual delays and hitstop. Do not introduce new speed options merely from illustrative examples. Preserve actual outcomes and simulation semantics. Exact timing subject to playtest. Q364 combo activation next.
+
+## Q364 accepted: icon-only combo activation
+When actual rank/element combo qualifies, briefly pop corresponding icons above selected cards with brief card glow before or overlapping launch. Both categories visible when both qualify; no text banner or separate ceremony. Matching rank equality, ascending/descending direction, consecutive rank sequence and corresponding element symbols are proposed iconography; reuse existing icons where suitable, preserve accessible labels and actual combo preview names/bonuses during selection. No false combo activation, no delay at zero speed, respect adaptive playback budget and reduced motion. No runtime authorization.
