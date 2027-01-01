@@ -361,3 +361,5 @@ Q354 D accepted: HP-dependent quieter/muffled ordinary combat audio with clear w
 Q355 A breathing via SFX, music/atmosphere routing future preference. Q356 D progressive pitch with subtle variation and reset on chain/target change. Q357 B combine simultaneous gear audio with internal per-second sound trigger limit; exact limits pending Q358. No runtime authorization.
 
 Q358 accepted provisional rolling one-second limits: equipment 3, movement 5, ordinary impact 6, reaction 3, critical/execution 4; wave once per wave, breathing single continuous layer. Drop excess cues; no combat delays. Q359 damage number congestion next.
+
+Q359 D+C accepted with compact local impact cluster, adaptive collision avoidance and close distinct lanes. Q360 B readability-first visual grouping; enemy defeat and new wave arrival receive priority. Actual engine order/mechanics unchanged. Q361 next.
