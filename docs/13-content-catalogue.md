@@ -45,3 +45,6 @@ Plumber Zombie (enemy, stable ID/encounter placement and loot table pending); Ru
 
 ## Q306–316 equipment index
 WPN-006 Meatball Hammer, WPN-007 Slaughter Hammer, WPN-008 Legendary Hammer (evolution), GEAR-011 Walkie Talkie. See owning registers 14/15. No approved price, rarity or flavour.
+
+## Enemy presentation profile index (Q320)
+Kitchen Zombie, Leaky Zombie, Faulty Zombie and Drawer Zombie (current Alpha); Plumber Zombie (concept). All use AV-004 shared avatar shake until individual owner-approved attack motion profiles exist. No new enemy mechanics, encounter placement or loot implied. AV-004 owns motion specification; archetype-specific choices pending Q321 onward.
