@@ -144,3 +144,7 @@ Brief icon pop and card glow, no execution text banner. Both actual qualifying c
 ## Q365–366 status transformation and persistent intensity
 ![Status icon transformation and capped intensity](status-intensity-v034.svg)
 Ordinary application icon/count only; reactions brighten consumed icons and transform into actual status or instant reaction effect. Persistent intensity uses bounded stages; illustrative visuals, not balance thresholds.
+
+## Q367–369 clean layers and edge priority
+![Clean status layers and edge priority](clean-status-layers-v034.svg)
+Bounded local enemy effects must not obscure artwork or indicators. Player icons remain readable; significant temporary edge effects override persistent baseline and restore latest state. Static concept only.
