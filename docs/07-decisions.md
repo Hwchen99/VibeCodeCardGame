@@ -375,3 +375,5 @@ Q365 A accepted icon/count only for ordinary application, consumed icons brighte
 Q367 D clean layered persistent status effects with shared budget and unobscured artwork. Q368 D player icons always, edge effects significant outcomes only. Q369 D persistent baseline plus temporary priority, restore latest state. Q370 haptics next. No runtime authorization.
 
 Q370 B accepted significant-impact haptics with very faint heartbeat at extremely low HP; below 5% proposed, device capability dependent. Single toggle, bounded triggers, stop on recovery/exit/defeat. Q371 performance next. No runtime authorization.
+
+Q371 D accepted auto quality with manual override, independent of speed. Q372 B accepted empty arena tap skips playback, final state/log intact; settings/inspection available where safe. Q373 acceptance gate accepted. Owner explicitly authorizes documentation then implementation on PR19; no merge or new mechanics. Q374 next.
