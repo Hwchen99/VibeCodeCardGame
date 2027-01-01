@@ -95,3 +95,38 @@ body.inraid[data-layout=landscape] #combat .hand .card{--raid-card-h:clamp(83px,
 body.instant .raid-feedback-layer{display:none!important}
 
 .blocked-hit .hp-meter{animation:block-ripple .24s ease-out}@keyframes block-ripple{50%{box-shadow:0 0 0 5px #a6c3df70;outline:1px solid #a6c3df}}.avoided-hit{animation:avoid-zoom .26s ease-out}@keyframes avoid-zoom{35%{transform:scale(.97)}100%{transform:scale(1)}}.combatgear .slotwrap .meter{width:100%;height:5px}.combatgear .slotwrap .meter>div{background:#b98a61}
+
+/* v0.3.3 stable action geometry, single target marker and event feedback */
+body.inraid #combat .enemy strong{height:2.3em;display:grid;place-items:center;width:100%;overflow:hidden}
+body.inraid #combat .enemy-art{margin:0 auto;flex:none}
+body.inraid #combat .enemy.selected svg{outline:none!important}
+body.inraid #combat .target-marker{position:absolute;left:50%;bottom:0;transform:translate(-50%,35%);background:#080808;white-space:nowrap;font-size:8px;z-index:1}
+body.inraid #combat .enemy-impact{height:clamp(18px,4dvh,30px);min-height:clamp(18px,4dvh,30px)}
+body.inraid #combat .sortbar{height:24px;min-height:24px}
+body.inraid #combat .controls{min-height:39px;align-items:center}
+body.inraid #combat .controls .retain-limit{font-size:11px;color:#eac16f;flex:1;text-align:center}
+body.inraid #combat .hand .card.discard-pick{outline-color:#e36b62;border-color:#e36b62;box-shadow:0 0 8px #e36b6255}
+body.inraid #combat .hand .card.discard-pick .order{background:#e36b62}
+body.inraid #combat .hand .card.departed{visibility:hidden;pointer-events:none}
+.flying-card{z-index:15;pointer-events:none;box-shadow:0 0 15px var(--element);opacity:1!important}
+.gear-contribution{display:block;position:absolute;z-index:5;top:0;left:50%;transform:translate(-50%,-30%);color:#f4db8d;font-size:clamp(10px,2.8vw,15px);font-weight:900;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 5px #000;pointer-events:none}
+.gear-contribution[data-item="GEAR-010"]{color:#ffe26c;text-shadow:0 0 8px #e4ce4c,0 1px 3px #000}
+.gear-contribution[data-item="GEAR-004"]{color:#82e79a}
+.gear-contribution[data-item="GEAR-001"]{color:#b8dbf0}
+.combatgear .slotwrap{position:relative}
+.enemy-burning .enemy-art svg{filter:drop-shadow(0 0 6px #e26b28aa)}
+.enemy-frozen .enemy-art svg{filter:grayscale(.7) drop-shadow(0 0 5px #9ce3ff)}
+.enemy-burning.enemy-frozen .enemy-art svg{filter:grayscale(.5) drop-shadow(-3px 0 4px #ee8439) drop-shadow(3px 0 4px #9ce3ff)}
+.splash-action{filter:drop-shadow(0 0 9px #6cbde8)!important}
+.discharge-action{filter:drop-shadow(0 0 8px #e8ce66)!important}
+.raid-feedback-layer.hit-light{background:radial-gradient(ellipse,transparent 55%,#c72b2944);animation:raid-feedback .24s ease-out}
+.raid-feedback-layer.hit-medium{background:radial-gradient(ellipse,transparent 45%,#d83e3c88);animation:raid-feedback .35s ease-out}
+.raid-feedback-layer.hit-heavy{background:radial-gradient(ellipse,transparent 35%,#ed2d2da8);animation:raid-feedback .48s ease-out}
+.medium-shake{animation:medium-recoil .22s ease-out}@keyframes medium-recoil{25%{transform:translateX(-3px)}65%{transform:translateX(3px)}}
+.collectible-stage{display:grid;place-items:center;perspective:700px;min-height:235px;touch-action:pan-y;overflow:hidden;padding:15px}
+.collectible-card{width:150px;position:relative;transform-style:preserve-3d}
+.collectible-card .card{width:100%;height:210px;pointer-events:none;transform-style:preserve-3d;justify-content:space-between}
+.collectible-card .card svg{height:88px;transform:translateZ(15px)}
+.collectible-shine{position:absolute;inset:0;border-radius:10px;pointer-events:none;background:radial-gradient(circle at var(--shine-x,35%) var(--shine-y,25%),#fff4,transparent 65%)}
+@media(max-height:420px){body.inraid #combat .sortbar{height:20px;min-height:20px}body.inraid #combat .controls{min-height:27px}.collectible-stage{min-height:175px}.collectible-card .card{height:160px}}
+@media(prefers-reduced-motion:reduce){.collectible-card,.collectible-card .card svg{transform:none!important;transition:none!important}.medium-shake{animation:none!important}}
