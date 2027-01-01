@@ -79,3 +79,6 @@ For any UI/presentation decision or implementation, update docs/ui-concepts/READ
 
 ## Owner authorization v0.3.4 (2027-01-02)
 Owner approves Q371–373 and explicitly requests documentation then implementation on open PR19. Implement approved combat presentation Q340–373, FR-083–088/T65–70, without changing simulation arithmetic, v1 save compatibility or production engine. Deferred room/window, weather, campaign seed/level, Drawer Pen and production acquisition remain out of scope. No merge authorization. Record partial implementation and actual checks.
+
+## PR20 corrective acceptance gate
+Owner reports PR19 visual mismatch; audit all Q340–373 against actual code, existing concepts and executable tests. Use docs/32-feedback-acceptance-audit.md as open trace. Separate code-present, automated pass and actual device acceptance. No merge based on compilation alone; no new mechanics.
