@@ -116,3 +116,20 @@ Localization is in scope for next implementation, not merely future planning. Fo
 
 ## RAID-UI-19 (Q292)
 Restore portrait equipment centered immediately above hand, landscape upper right. Portrait actions bottom, landscape vertical action stack beside hand. Preserve rectangular cards (target width:height 2:3), horizontal scrolling, identity/selection, no overflow, exact labels and enemy HP. Constrain enemy title/art/HP/status inside arena below header; target marker around artwork only. Animate selection lift/lower and card departure/discard before visual removal; do not change resolved simulation or hand order. Instant/reduced motion bypass movement; preserve existing reward/settings and scroll anchor.
+
+## RAID-UI-20: contextual equipment sorting (Q317 A)
+Allow equipped gear reorder in select and retain while not resolving. Primary weapon cannot be reordered into gear slots. Show contextual left/right arrows for selected eligible gear; hide irrelevant directions at boundaries, hide sorting controls during resolution and terminal phases. Tapping/holding for inspection retains existing semantics. Preserve selected cards/order, target, scroll anchor, equipped instance IDs, counters, disabled state, slots and RNG. Reorder affects subsequent unresolved effects only; no replay or retroactive change to completed hits. Persist valid order and reject illegal commands in simulation as well as UI.
+
+## RAID-UI-21: phase-sensitive controls (Q318)
+Hide irrelevant controls, rather than leaving unusable buttons visible. Implementation interpretation:
+| Phase | Action visibility |
+|---|---|
+| Select, idle | Pass/Keep; Attack when a valid sequence is selected; Clear only if selection exists; fallback only when existing eligibility holds |
+| Retain, idle | End round; Clear only if cards selected |
+| Resolving/enemy action | No combat action or sorting buttons; no new inputs accepted |
+| Victory | Existing Earnings and Continue/return flow, no duplicate payout |
+| Defeat/abandoned | Retry only when existing Casual rules permit; Return home as existing |
+Reserve stable layout area to avoid hand/arena jumps; keep portrait bottom actions and landscape side stack. Do not remove drawer/inspection/settings access unnecessarily or change their existing restrictions. Preserve touch targets, focus/accessibility and translations; hidden buttons must not be keyboard actionable. No new commands, phase rules or pause mechanism.
+
+## RAID-UI-22: device visual defects
+Owner screenshot after PR17 shows mismatched enemy HP-bar vertical positions (selected target marker changes height) and duplicated target outline. Use a common aligned HP baseline independent of target, status count or title wrapping; reserve equivalent art/impact/marker space. Exactly one visible targeting outline around art, label legible without affecting layout; no overlap of name, intent, HP, status or damage. Verify both orientations, single/multiple enemies, changing target and compact browser height. Preserve centered portrait equipment and existing card aspect ratio. Source: owner Android portrait playtest; no pixel-perfect acceptance claimed.
