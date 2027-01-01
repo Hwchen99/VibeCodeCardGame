@@ -108,3 +108,6 @@ Owner clarifies weak gameplay feedback affects all gear, not only Arrh9. D hybri
 
 ## Q343 simplification (owner correction)
 Use one shared gear activation feedback profile for all equipment initially: visible glow, brief scale/pop and actual contribution label; independent effects may play together, actual chained contributions sequential in resolved order, followed by actual outcome. D/B remains timing principle, not a mandate for bespoke effects. Prior per-item personalities, electrical discharge paths and dedicated sounds are future polish ideas only; no new mechanics. Keep exact damage, bounded playback, reduced motion and audio preferences.
+
+## Q346 C approved: attack choreography
+Scale anticipation, brief visual-only hitstop, recoil and impact release by actual attack strength. Preserve exact event order (including reactions before direct hits), speed/instant/reduced motion, actual damage and HP. Ordinary attacks quick; exceptional attacks receive emphasis; no simulation pause or extra damage. Exact pacing, severity thresholds, SFX and chain budget pending interview. Visual feedback must be understandable with audio muted; sound reinforces synchronized activation and impact. See attack-impact-v034.svg.
