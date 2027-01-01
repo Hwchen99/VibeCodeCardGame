@@ -88,3 +88,7 @@ For every accepted UI or presentation change, update the affected static referen
 ![Landscape header and action sizing proposal](landscape-header-v034.svg)
 Equal action dimensions, equipment left of HP, freed arena, same card detail renderer from raid drawer and Encyclopaedia. Arrh9 stronger electrical feedback storyboard below is a proposal pending Q343; existing exact mechanics unchanged.
 ![Arrh9 electrical attribution proposal](arrh9-feedback-v034.svg)
+
+## Revised Q341 / accepted Q343
+![Right-side equipment header proposal](landscape-header-right-v034.svg)
+Earlier left-of-HP header is superseded as a proposal. Right-side placement preferred for equipment arrangement; Q344 overflow/sorting details pending. Q343 D hybrid accepted, B sequential for actual chains, applies to all equipment; Arrh9 storyboard is one example, not the entire scope. Individual effect styles remain tuning proposals.
