@@ -145,3 +145,5 @@ FR-085/T67 status and reaction identities, clean capped layers, icon transformat
 FR-086/T68 audio rate budgets, chain pitch, HP attenuation/breathing and optional haptics.
 FR-087/T69 adaptive quality and responsiveness, silent/reduced-motion/instant correctness.
 FR-088/T70 victory-only aggregates and first-time actual acquisition reveal; no invented loot. Device feel and performance require owner playtest.
+
+PR20 corrective audit: [Q340–373 implementation and verification gaps](32-feedback-acceptance-audit.md). No requirement downgraded; owner requests refactor and regression tests. Acceptance remains open.
