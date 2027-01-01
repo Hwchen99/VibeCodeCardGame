@@ -109,3 +109,7 @@ Q347 approved hybrid acceleration and reset on chain break/target change; instan
 [Damage typography](damage-typography-v034.svg) approved, with stronger dynamic Bonk-style critical impact and individual reaction identities.
 ![Reaction identities](reaction-identities-v034.svg)
 Thermal Shock revised to warm glow then icy fracture; static symbolic reference, not motion/audio proof. Non-damaging reactions show status changes, not damage.
+
+## Q351 defeat feedback
+![Defeat typography and slash](defeat-v034.svg)
+Ordinary collapse, overkill exclamation prefix and heavier recoil, fast actual execution slash. Illustrative values; no new overkill or reward rules. Burn/reaction kills retain source identity.
