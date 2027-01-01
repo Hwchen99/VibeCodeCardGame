@@ -345,3 +345,5 @@ Q340 unequal action sizing defect; equal dimensions/no lone stretching. Q341 lan
 Q343 D accepted with B for actual chained effects; equipment-wide feedback, not R9-only. Q341 revised owner preference equipment right of HP in landscape, compact arrangement pending Q344. Docs 10/17 and gallery; no runtime authorization.
 
 Q343 revised by owner: common gear feedback now; bespoke gear profiles are future ideas only. Q344 A: landscape gear right of HP, horizontal scrolling/contextual arrows. Q345 owner requests text-only wave indicator replacing segmented bar for space savings, optional gentle breathing light; both orientations proposed default, reduced motion static. No runtime authorization; Q346 next unused.
+
+Q346 C accepted: anticipation/hitstop/recoil/impact release scaled to attack strength. Owner prioritizes combat feedback and commonly plays demo muted; visuals must stand alone. Q347 combat rhythm next. No runtime authorization.
