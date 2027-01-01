@@ -30,9 +30,9 @@ Named attacks, rank, element(s), exact base damage, effect text; rarity hidden, 
 ## Dedicated deck management page (owner accepted 2026-12-30)
 Replace the small popup and earlier separate-tab proposal with a dedicated full-screen editor showing both Combat Deck and Card Inventory in the same page. Portrait stacks sections vertically; landscape places them side by side with independently scrollable grids. Sticky back/navigation and deck count. Each card instance belongs to exactly one displayed section: in deck or owned but outside deck. Ownership remains unchanged by transfer.
 
-![Portrait deck editor](ui-concepts/deck.svg)
+![Portrait deck editor](ui-concepts/combat/cards/deck.svg)
 
-![Landscape deck editor](ui-concepts/deck-landscape.svg)
+![Landscape deck editor](ui-concepts/combat/cards/deck-landscape.svg)
 
 | Gesture | Result |
 |---|---|
@@ -48,3 +48,7 @@ Raid hand scroll continuity is a presentation requirement in RAID-UI-13; preserv
 
 ## Q327 A discard selection
 Before ending round, select unplayed cards to discard rather than retain. Unselected cards are retained, maximum five (existing limit). Selected cards return to bottom of draw pile in existing order, not spent pile. No minimum discard; reject confirmation if more than five would be retained. Preserve existing enemy-action/refill order, finite deck, frozen-card rules and fallback eligibility. RAID-UI-25 owns interaction.
+
+
+## Implementation navigation (PR20)
+Cards ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
