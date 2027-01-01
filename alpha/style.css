@@ -130,3 +130,29 @@ body.inraid #combat .hand .card.departed{visibility:hidden;pointer-events:none}
 .collectible-shine{position:absolute;inset:0;border-radius:10px;pointer-events:none;background:radial-gradient(circle at var(--shine-x,35%) var(--shine-y,25%),#fff4,transparent 65%)}
 @media(max-height:420px){body.inraid #combat .sortbar{height:20px;min-height:20px}body.inraid #combat .controls{min-height:27px}.collectible-stage{min-height:175px}.collectible-card .card{height:160px}}
 @media(prefers-reduced-motion:reduce){.collectible-card,.collectible-card .card svg{transform:none!important;transition:none!important}.medium-shake{animation:none!important}}
+
+/* v0.3.4 compact HUD and resolved impact feedback */
+.wave-breathe{color:var(--gold);animation:wave-breath 2.6s ease-in-out infinite}@keyframes wave-breath{50%{text-shadow:0 0 7px #eac16f}}
+#raidheader .combatgear{flex:0 1 36%;min-width:0;max-width:280px;margin-left:auto}#raidheader .combatgear .eyebrow{display:none}#raidheader .combatgear .slots{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:4px;padding:2px 0;scrollbar-width:thin}#raidheader .combatgear .slotwrap{flex:0 0 40px;min-width:40px;position:relative}#raidheader .combatgear .slot{width:36px;height:34px;min-height:0;padding:2px}#raidheader .combatgear .slot svg{height:24px;width:24px}#raidheader .combatgear .countertext{font-size:8px}#raidheader .sortbar{height:20px;display:flex;justify-content:center;gap:4px}#raidheader .sortbar button{height:19px;min-height:0;padding:0 10px}#raidheader .combatgear .counter{max-width:36px}#raidheader .playerhp{min-width:90px;flex:1 1 24%}
+body.inraid #combat .controls button,body.inraid #combat .controls .primary{flex:1 1 0;min-width:0;height:36px;min-height:36px;max-height:36px}
+@media(orientation:landscape){body.inraid:not([data-layout=portrait]) #combat .controls button{width:100%;flex:0 0 30px;height:30px;min-height:30px;max-height:30px}body.inraid:not([data-layout=portrait]) #combat .enemy-art svg{height:clamp(30px,18dvh,120px)}}
+body.inraid[data-layout=landscape] #combat .controls button{width:100%;flex:0 0 30px;height:30px;min-height:30px;max-height:30px}
+body.inraid[data-layout=landscape] #combat .enemy-art svg{height:clamp(30px,18dvh,120px)}
+.enemy-impact,.player-impact{position:relative;z-index:3;font-variant-numeric:tabular-nums;text-shadow:0 2px 3px #000;white-space:nowrap}
+.impact-heavy{font-size:clamp(20px,5vw,38px)!important;font-weight:800!important;line-height:1}
+.impact-critical{font-weight:1000!important;letter-spacing:-.06em;color:#ff8276!important;text-shadow:2px 2px #591d18,-1px -1px #591d18,0 3px 4px #000}
+.impact-burn{font-size:14px!important;color:#ff9254!important;font-weight:500!important}
+.impact-execute{color:#eee!important;font-weight:800!important}.impact-execute:after{content:"";position:absolute;left:20%;right:20%;top:50%;height:2px;background:#ffcab9;transform:rotate(-24deg);box-shadow:0 0 5px #f98}
+.wave-arrival{position:absolute;left:50%;top:8%;transform:translateX(-50%);color:#eac16f;font-size:clamp(16px,4vw,29px);font-weight:900;text-shadow:0 2px 5px #000;pointer-events:none;z-index:5;white-space:nowrap}
+.enemy-wrap[data-electric="1"] .enemy-art{--shock:2px}.enemy-wrap[data-electric="2"] .enemy-art{--shock:4px}.enemy-wrap[data-electric="3"] .enemy-art{--shock:6px}
+.enemy-wrap[data-ice="1"] .enemy-art{--frost:2px}.enemy-wrap[data-ice="2"] .enemy-art{--frost:4px}.enemy-wrap[data-ice="3"] .enemy-art{--frost:6px}
+.enemy-wrap[data-water="1"] .enemy-art{--wet:2px}.enemy-wrap[data-water="2"] .enemy-art{--wet:4px}.enemy-wrap[data-water="3"] .enemy-art{--wet:6px}
+.enemy-wrap[data-fire="1"] .enemy-art{--heat:2px}.enemy-wrap[data-fire="2"] .enemy-art{--heat:4px}.enemy-wrap[data-fire="3"] .enemy-art{--heat:6px}
+body.inraid #combat .enemy-wrap .enemy-art svg{filter:drop-shadow(-2px 0 var(--heat,0px) #f58a4366) drop-shadow(2px -1px var(--shock,0px) #eac16f66) drop-shadow(0 2px var(--frost,0px) #a3ddff66) drop-shadow(0 -1px var(--wet,0px) #6faaf044)}
+body.inraid #combat .enemy-frozen .enemy-art svg{filter:grayscale(.65) drop-shadow(0 0 5px #9ce3ff)}
+body[data-quality=low] #combat .enemy-art svg{filter:none!important}
+.combo-pop{position:absolute;top:0;left:50%;transform:translateX(-50%);font-size:25px;color:#eac16f;z-index:4;pointer-events:none;text-shadow:0 1px 4px #000}
+.reaction-fx{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);color:var(--reaction);font-size:12px;font-weight:800;white-space:nowrap;pointer-events:none;z-index:4;text-shadow:0 1px 4px #000}
+.enemy-wrap{position:relative}.handarea{position:relative}
+@media(prefers-reduced-motion:reduce){.wave-breathe{animation:none!important}}
+body.instant .wave-breathe{animation:none!important}

@@ -338,3 +338,44 @@ Q326 D: Faulty Zombie glitch ordinary attack and electrical discharge for Electr
 Q328 D Drawer heavy slam normal / drawer thrust theft. Q329 E+B hidden Painter Set component, periodic cleansing. Q330 B universal gear. Q331–332 11 cards/one type vs 10% full cleanse proposed; final trigger pending confirmation, do not implement. Q333 A guaranteed Drawer Pen loot, existing victory credit. Q334 B highest stack count; Q335 A waste activation if no eligible status; Q336 A random tie; Q337 A independent copies. Q338–339 owner endorses Status umbrella, elemental debuffs / reaction statuses / special statuses; Drawer Pen only elemental debuffs. Other categories may have separate future cleansing gear. Docs 28–31 own taxonomy; no new combat mechanics. Q340 next unused.
 
 Owner authorizes cooking approved PR18 changes; environmental weather/location status modifiers are ideas only (28), no new mechanic approval. Q340 remains unused. Drawer Pen trigger pending final confirmation.
+
+## Q340–343 post-v0.3.3 feedback
+Q340 unequal action sizing defect; equal dimensions/no lone stretching. Q341 landscape equipment left of HP preferred by owner; compact header layout proposal. Q342 shared raid drawer and Encyclopaedia card inspection renderer requested. Q343 R9 feedback too weak; stronger electrical attribution options pending. Docs 17/10 and concept gallery; documentation only, no new runtime authorization.
+
+Q343 D accepted with B for actual chained effects; equipment-wide feedback, not R9-only. Q341 revised owner preference equipment right of HP in landscape, compact arrangement pending Q344. Docs 10/17 and gallery; no runtime authorization.
+
+Q343 revised by owner: common gear feedback now; bespoke gear profiles are future ideas only. Q344 A: landscape gear right of HP, horizontal scrolling/contextual arrows. Q345 owner requests text-only wave indicator replacing segmented bar for space savings, optional gentle breathing light; both orientations proposed default, reduced motion static. No runtime authorization; Q346 next unused.
+
+Q346 C accepted: anticipation/hitstop/recoil/impact release scaled to attack strength. Owner prioritizes combat feedback and commonly plays demo muted; visuals must stand alone. Q347 combat rhythm next. No runtime authorization.
+
+Q347 D accepted with pacing reset on chain break/new enemy and instant speed bypass. Q348 damage typography proposal: execute slash, critical heavy bold text, Burn small text. No runtime authorization.
+
+Q348 typography accepted with distinct reaction colours/effects. Q349 D dynamic critical impact, Bonk foundation. Q350 six reaction identities accepted, Thermal Shock redesign delegated (warm glow then cold fracture proposed). Q351 next; no runtime authorization.
+
+Q351 D accepted: shared defeat animation enhanced by actual source/severity; overkill ! amount, execution very fast clean bamboo-cut-like slash. Exact timing/overkill threshold pending, no runtime authorization. Q352 next.
+
+Q352 D accepted: simultaneous wave announcement and slide entrance, boss emphasis, immediate at zero speed. Q353 D hybrid sound approved; low-HP weaker volume proposed, Q354 to refine affected audio and intensity. No runtime authorization.
+
+Q354 D accepted: HP-dependent quieter/muffled ordinary combat audio with clear warnings, breathing intensity follows actual health. Proposed onset <=30% and smooth intensity curve; precise audio routing pending Q355. No runtime authorization.
+
+Q355 A breathing via SFX, music/atmosphere routing future preference. Q356 D progressive pitch with subtle variation and reset on chain/target change. Q357 B combine simultaneous gear audio with internal per-second sound trigger limit; exact limits pending Q358. No runtime authorization.
+
+Q358 accepted provisional rolling one-second limits: equipment 3, movement 5, ordinary impact 6, reaction 3, critical/execution 4; wave once per wave, breathing single continuous layer. Drop excess cues; no combat delays. Q359 damage number congestion next.
+
+Q359 D+C accepted with compact local impact cluster, adaptive collision avoidance and close distinct lanes. Q360 B readability-first visual grouping; enemy defeat and new wave arrival receive priority. Actual engine order/mechanics unchanged. Q361 next.
+
+Q361 A no attack summary, aggregate combat statistics in victory popup only; new equipment discovery exception. Q362 D+C first-time collectible reveal integrated into existing rewards; duplicates normal. Q363 next, playback budget. No runtime authorization.
+
+Q363 D accepted: adaptive playback compression preserves important outcomes; normal-speed ~3.5s soft target provisional, existing animation speed scales budget and zero bypasses delays. Q364 next. No runtime authorization.
+
+Q364 accepted revised icon-only combo announcement plus brief selected-card glow; both qualifying categories together, names/bonus information retained during selection. Q365 elemental status feedback next. No runtime authorization.
+
+Q365 A accepted icon/count only for ordinary application, consumed icons brighten and transform on reaction. Q366 C staged persistent intensity with cap, thresholds presentation-only and tunable. Q367 next. No runtime authorization.
+
+Q367 D clean layered persistent status effects with shared budget and unobscured artwork. Q368 D player icons always, edge effects significant outcomes only. Q369 D persistent baseline plus temporary priority, restore latest state. Q370 haptics next. No runtime authorization.
+
+Q370 B accepted significant-impact haptics with very faint heartbeat at extremely low HP; below 5% proposed, device capability dependent. Single toggle, bounded triggers, stop on recovery/exit/defeat. Q371 performance next. No runtime authorization.
+
+Q371 D accepted auto quality with manual override, independent of speed. Q372 B accepted empty arena tap skips playback, final state/log intact; settings/inspection available where safe. Q373 acceptance gate accepted. Owner explicitly authorizes documentation then implementation on PR19; no merge or new mechanics. Q374 next.
+
+Owner architecture direction after Q373: split experimental engine into system classes with smaller subcategory modules; SAD-001 records proposed boundaries. Keep facade/save and deterministic parity. Separate refactor from feedback changes to isolate regressions; no production stack approval. Q374 next unused.

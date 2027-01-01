@@ -36,3 +36,5 @@ Q317–319: gear sorting in select/retain, phase-sensitive controls, stronger in
 Documentation-only: Q320–325 enemy attack fallback and Kitchen/Leaky profiles, card motion, gear activation, collectible physics, status fixes; split enemy records into shared/Normal/Elite/Boss documents (24–27).
 
 Q328–339: Drawer boss motion and Drawer Pen concept; Status umbrella split into 28–31, category-specific cleansing eligibility. No new status mechanics or confirmed Drawer Pen trigger.
+
+Documentation follow-up: reconcile v0.3.3 visual concept gallery after merged PR18; add six storyboards and correct portrait/landscape layouts; no runtime changes.

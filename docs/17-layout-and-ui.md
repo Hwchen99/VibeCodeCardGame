@@ -146,3 +146,21 @@ Retain phase shows Select cards to discard; selected cards visibly marked for di
 
 ## Status terminology reconciliation (Q338–339)
 Mixed player/enemy status rows and inspection use Status as umbrella. Elemental debuff is reserved for Burn/Shock/Chill/Drench; Frozen/Steam/Electrocution are reaction statuses. RAID-UI-18/24 apply to all active statuses, with actual category-specific counts/durations, exact names and no stale indicators. No new mechanics.
+
+## Visual reference maintenance (2027-01-02)
+See [v0.3.3 visual gallery](ui-concepts/README.md) for updated portrait/landscape, discard, status, card/gear and inspection concepts. Update affected references when UI decisions change; static frames are not runtime acceptance evidence.
+
+## Post-v0.3.3 device feedback (Q340–342)
+Owner landscape screenshots show unequal Pass/Attack/Clear dimensions and a lone End round stretching excessively. Q340 correction: same width and height across visible actions in a given orientation, no lone-button stretching; preserve fixed action region and hide irrelevant controls. Q341 owner preference: landscape equipment immediately left of player HP in header, freeing arena space; portrait unchanged. Header equipment must retain sorting, instance identity, inspection and overflow access; compact layout treatment proposed, verify short landscape and many slots. Q342 owner requests raid drawer card details share Encyclopaedia inspection code. Use one reusable card detail renderer with actual inspected card identity, same tilt/shine/parallax/return and mechanics; raid access does not unlock hidden entries or alter combat, drawer state/scroll restored on close. Screenshot shows current plain icon popup. No runtime authorization inferred. See visual gallery post-v0.3.3 proposal.
+
+## Q341 revised landscape header proposal
+Owner reconsidered equipment left of HP because central placement may be difficult to arrange. Prefer equipment on right of player HP, near right edge; exact overflow and sorting placement pending Q344. Portrait unchanged. Preserve HP/status/balance readability, stable slots, accessible sorting and short landscape. Earlier left-of-HP concept superseded as current proposal, not runtime acceptance.
+
+## Q344 A and Q345 compact header
+Landscape: equipment right of player HP; horizontally scrollable slots, contextual arrows underneath, fixed primary and no gear reorder during resolution. No expanded panel or drag/drop required. Owner requests removing segmented wave bar to save space; show exact Wave current/total text, gently breathing light as proposed presentation. Keep text continuously readable; instant/reduced motion static. Preserve chapter/round/area, HP, balance and status readability. Apply compact wave text in both orientations as proposed default; exact typography and cadence tunable. No change to progression. See revised visual gallery.
+
+## Future safehouse atmosphere (owner concept, 2027-01-02)
+Use empty header area for a room/window view rather than restore title header. Potential preview of next raid location, upcoming zombies and eventual weather. Concept only: actual encounter information, visibility rules, seed generation, level progression, environmental mechanics and art pending. Prioritize attack feedback; no runtime authorization for this concept.
+
+## v0.3.4 accepted implementation scope
+Q340 equal action geometry; Q341/Q344 landscape equipment right of HP, horizontal scrolling/contextual arrows, portrait placement unchanged; Q345 wave text only and gentle glow; Q342 shared collectible inspection from drawer/deck/encyclopaedia. Q371 auto quality/manual override; Q372 empty arena tap skips animations only; Q373 acceptance gate. Future window/room view deferred, no weather/seed/level changes.
