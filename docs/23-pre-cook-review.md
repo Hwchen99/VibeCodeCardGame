@@ -32,3 +32,6 @@ Q317–319 / FR-072–075 / T54–57 replace the historical next-increment list 
 
 ## Enemy attack motion addition (Q320)
 Include AV-004/FR-076/T58 when explicitly authorized: structured attacker identity (currently incoming events lack explicit attacker ID), shared local avatar shake before impact, stable layout, fallback profile resolution. Individual archetype motion decisions pending Q321 onward. No simulation or enemy behavior change.
+
+## Q321–324 feedback scope
+Before implementation inspect resolved card/gear attribution, structured status snapshots (including freeze decrement and reaction consumption), playback hand DOM/anchor and Encyclopaedia inspection. Add T59–62 and Kitchen T58 profile. Keep exact arithmetic and state; no fake multiplier hits, hidden variant disclosure or final upgrade cap. Documentation only.
