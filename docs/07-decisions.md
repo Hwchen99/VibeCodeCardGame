@@ -359,3 +359,5 @@ Q352 D accepted: simultaneous wave announcement and slide entrance, boss emphasi
 Q354 D accepted: HP-dependent quieter/muffled ordinary combat audio with clear warnings, breathing intensity follows actual health. Proposed onset <=30% and smooth intensity curve; precise audio routing pending Q355. No runtime authorization.
 
 Q355 A breathing via SFX, music/atmosphere routing future preference. Q356 D progressive pitch with subtle variation and reset on chain/target change. Q357 B combine simultaneous gear audio with internal per-second sound trigger limit; exact limits pending Q358. No runtime authorization.
+
+Q358 accepted provisional rolling one-second limits: equipment 3, movement 5, ordinary impact 6, reaction 3, critical/execution 4; wave once per wave, breathing single continuous layer. Drop excess cues; no combat delays. Q359 damage number congestion next.
