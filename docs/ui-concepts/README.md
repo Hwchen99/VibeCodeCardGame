@@ -122,3 +122,6 @@ HP-dependent attenuation/muffling and a single smoothly intensifying breathing l
 
 ## Q355–357 audio refinements
 Breathing SFX routing, progressive chain pitch and combined simultaneous gear sound with rate limiting. Existing visual references remain applicable because visual contribution feedback is unchanged; audio-only changes cannot be validated by static SVG. Exact limits pending Q358.
+
+## Q358 audio rate budgets
+Provisional category-specific rate limits accepted; static visual references unchanged because suppressed sound never suppresses visual feedback. Actual audio testing pending implementation.
