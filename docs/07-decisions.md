@@ -365,3 +365,5 @@ Q358 accepted provisional rolling one-second limits: equipment 3, movement 5, or
 Q359 D+C accepted with compact local impact cluster, adaptive collision avoidance and close distinct lanes. Q360 B readability-first visual grouping; enemy defeat and new wave arrival receive priority. Actual engine order/mechanics unchanged. Q361 next.
 
 Q361 A no attack summary, aggregate combat statistics in victory popup only; new equipment discovery exception. Q362 D+C first-time collectible reveal integrated into existing rewards; duplicates normal. Q363 next, playback budget. No runtime authorization.
+
+Q363 D accepted: adaptive playback compression preserves important outcomes; normal-speed ~3.5s soft target provisional, existing animation speed scales budget and zero bypasses delays. Q364 next. No runtime authorization.
