@@ -137,3 +137,11 @@ FR-077: AV-005/RAID-UI-23 executed-card attack choreography and delayed reflow (
 FR-081: select unplayed cards for discard, preserve five-card retention limit and existing draw-pile return semantics; RAID-UI-25/T63.
 
 FR-082: classify statuses into elemental debuff/reaction/special; category-specific eligibility, no mechanics/save changes, mixed UI labels and semantic identifiers (T64). Drawer Pen implementation trace pending trigger confirmation.
+
+## v0.3.4 presentation trace
+FR-083/T65 compact wave text, right landscape gear, equal controls, shared inspection.
+FR-084/T66 speed-aware attack choreography, actual attribution, typography, defeat and wave arrival; adaptive playback and arena skip preserve state/log.
+FR-085/T67 status and reaction identities, clean capped layers, icon transformation, edge priority.
+FR-086/T68 audio rate budgets, chain pitch, HP attenuation/breathing and optional haptics.
+FR-087/T69 adaptive quality and responsiveness, silent/reduced-motion/instant correctness.
+FR-088/T70 victory-only aggregates and first-time actual acquisition reveal; no invented loot. Device feel and performance require owner playtest.
