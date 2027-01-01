@@ -113,3 +113,6 @@ Thermal Shock revised to warm glow then icy fracture; static symbolic reference,
 ## Q351 defeat feedback
 ![Defeat typography and slash](defeat-v034.svg)
 Ordinary collapse, overkill exclamation prefix and heavier recoil, fast actual execution slash. Illustrative values; no new overkill or reward rules. Burn/reaction kills retain source identity.
+
+## Q352–353 wave and sound direction
+Wave announcement overlaps enemy slide-in, with boss emphasis and no prolonged interruption of queued attacks. Hybrid physical/arcade/comedic original SFX approved; sound reinforces visual feedback. Low-HP attenuation pending Q354. No playable audio or runtime evidence.
