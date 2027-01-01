@@ -7,7 +7,7 @@ Read root AGENTS.md, docs/07-decisions.md, docs/13-content-catalogue.md and rele
 
 ## Workflow
 1. Identify each new concept, check for existing names/IDs, and preserve the owner's exact effect and intended flavour. Allocate the next unused stable catalogue ID. Mark concept, confirmed effect, proposed values and open questions distinctly.
-2. Record the initial idea promptly in the appropriate item register (weapons 14, gear 15) and add its ID/name/link to the master catalogue 13; for other content use catalogue 13 until a dedicated register exists, even if details are incomplete. Do not invent final stats or silently change existing rules.
+2. Record the initial idea promptly in the appropriate item register (weapons 14, gear 15) and add its ID/name/link to the master catalogue 13; enemies 25 Normal, 26 Elite, 27 Boss; unclassified enemy concepts 24; for other content use catalogue 13 until a dedicated register exists, even if details are incomplete. Do not invent final stats or silently change existing rules.
 3. Grill the owner only on consequential unresolved details. Use numbered questions continuing the existing sequence (check the decision register and pending questions first); prefer short A/B/C choices plus a recommendation and rationale. Ask in manageable batches, accept free-form answers and corrections. Do not re-ask settled choices or force every field to be answered before recording a concept. Keep balancing values TBD if the owner delegates or defers them.
 4. Select questions from the relevant checklist below, not all checklists by default. Check edge cases, interactions and possible exploits. If a concept conflicts with an approved rule, present the conflict explicitly before changing that rule.
 5. On owner answers, update the named item record for item-specific behaviour; put shared equipment rules in docs/21-equipment-mechanics.md or other general rules in the owning subsystem document; index approved Q decisions in docs/07-decisions.md. Preserve superseded decisions and rationale; cross-link instead of duplicating authoritative rules.
@@ -24,8 +24,8 @@ Effect, slot/capacity impact, equipped-only scope, duplicates, left-to-right ord
 ### Card (docs/16-cards-and-deck.md, docs/20-combat.md)
 Rank, element(s), base damage, effect, combo eligibility, targeting, spend/retention, upgrade and duplicate rules. No defense cards, energy or automatic recycling. Verify dual elements and reaction-first resolution where relevant.
 
-### Enemy or encounter (docs/18-game-flow.md, docs/20-combat.md)
-Tier/location, HP, intent category, actions, resistances, wave behaviour, boss overrides, theft/transformation targeting and duration, reward/loot, counterplay and annoyance. No permanent enemy equipment destruction.
+### Enemy or encounter (docs/24-enemy-mechanics.md, docs/25-normal-zombies.md, docs/26-elite-zombies.md, docs/27-boss-zombies.md, docs/18-game-flow.md, docs/20-combat.md)
+Stable archetype ID, tier/location, HP, intent category, actions, resistances, wave behaviour, boss overrides, theft/transformation targeting and duration, reward/loot, counterplay and annoyance, ordinary and special action motion, sound and fallback. Follow the enemy record standard in 24; do not invent tier/stats. No permanent enemy equipment destruction.
 
 ### Crate, upgrade, economy item (docs/19-economy.md)
 Category, quality/picks, eligibility, uniqueness, stacking, drawbacks, run scope, price, discount/resale, reward timing, refresh, duplicate listings and farming safeguards. No debt, real transactions, free shop gifts or paid rerolls.
