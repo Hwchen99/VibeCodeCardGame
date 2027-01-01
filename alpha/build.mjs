@@ -5,7 +5,7 @@ const dist=new URL('dist/',cwd);const read=n=>fs.readFileSync(new URL(n,dist),'u
 const strip=s=>s.replace(/^import[^;]*;\s*/gm,'').replace(/^export\s*\{[^}]*\}\s*from\s*[^;]+;\s*/gm,'').replace(/^export\s*\{\s*\};?\s*/gm,'').replace(/^export\s+(?=(?:class|function|const|let|var)\b)/gm,'');
 const strings=validateResources(JSON.parse(fs.readFileSync(new URL('resources/en.json',cwd),'utf8')),read('ui.js'),read('index.html'));
 fs.writeFileSync(new URL('strings.js',dist),'export const uiStrings='+JSON.stringify(strings)+';\n');
-const script=['strings.js','content.js','domain.js','card-system.js','shared-systems.js','engine.js','audio.js','feedback.js','ui.js'].map(n=>strip(read(n))).join('\n;\n');
+const script=['strings.js','content.js','domain.js','card-system.js','shared-systems.js','event-system.js','enemy-system.js','equipment-system.js','status-system.js','engine.js','audio.js','feedback.js','ui.js'].map(n=>strip(read(n))).join('\n;\n');
 if(/^\s*(?:import|export)\s/m.test(script))throw Error('Unexpected module syntax in offline bundle');
 const html=read('index.html').replace('<link rel="stylesheet" href="./style.css">','<style>'+read('style.css')+'</style>').replace('<script type="module" src="./ui.js"></script>',()=>'<script>(()=>{\n'+script.replace(/<\/script/gi,'<\\/script')+'\n})();</script>');
 new Function(script); // compile-only syntax validation of combined local modules
