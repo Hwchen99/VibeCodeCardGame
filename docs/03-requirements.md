@@ -130,3 +130,6 @@ FR-070: exact equipped-only hammer kill progression and deterministic Slaughter 
 
 ## FR-076 enemy attack motion
 Actual enemy attacks shall identify the attacking avatar and play its archetype/action-specific motion when defined, otherwise shared local shake; stable layout and resolved outcome ordering, motion preferences and unchanged simulation. See AV-004 / T58.
+
+## FR-077–080 feedback refinements
+FR-077: AV-005/RAID-UI-23 executed-card attack choreography and delayed reflow (T59). FR-078: AV-006 actual per-instance equipment activation attribution (T60). FR-079: HOME-UI-10 collectible inspection physics and upgrade cosmetics (T61). FR-080: RAID-UI-24 synchronized enemy status indicators including Frozen/Burn (T62). Kitchen profile Q321 extends FR-076/T58.
