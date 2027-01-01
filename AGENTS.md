@@ -59,3 +59,6 @@ PR17 merged, final CI Combat Alpha 52868345781 and Mobile WASM 52868345725 passe
 
 ## Q320 enemy motion refinement
 Documentation-only addition to open PR18: AV-004 / FR-076 / T58. Shared local avatar shake first, individual profiles pending Q321 onward. Do not implement new motions or mechanics until authorized; preserve post-PR17 Q317–319 scope.
+
+## Q321–324 refinement
+PR18 documentation-only: Kitchen swing, card attack hybrid and delayed hand reflow, per-instance gear activation, Encyclopaedia card physics with high-level Ice snowfall, enemy status correction. AV-004–006/RAID-UI-23–24/HOME-UI-10, FR-077–080/T59–62. Q325 next unused; no implementation authorization. Other elemental cosmetics and thresholds remain proposals.
