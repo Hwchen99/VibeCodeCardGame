@@ -330,3 +330,6 @@ Q321 C: Kitchen Zombie sideways wind-up and swing. Other archetypes retain Q320 
 
 ## Q325 and enemy register split (owner, 2027-01-01)
 Q325 B accepted: Leaky Zombie uses splash motion for ordinary attacks, no new Water damage/debuff. Owner requests 3–4 enemy documents split by Normal/Elite/Boss. Adopt four documents 24 shared enemy mechanics, 25 Normal, 26 Elite, 27 Boss; catalogue 13 indexes only. Normal placement of existing non-boss Alpha fixtures is provisional; Plumber tier remains unclassified. Stable ENM IDs are documentation archetype identifiers, not runtime/save migration. Q321 Kitchen and Q325 Leaky profiles owned by 25; AV-004 shared contract unchanged. Q326 next unused. Documentation only.
+
+## Q326–327 accepted
+Q326 D: Faulty Zombie glitch ordinary attack and electrical discharge for Electric debuff action; record 25, AV-004/T58. Q327 A: select cards to discard rather than retain; retain maximum five, selected unplayed cards return to bottom of draw pile, not spent pile. Zero discard allowed if retention limit met. UI selection inversion only; existing combat and draw semantics preserved. RAID-UI-25, FR-081/T63. Q328 next unused. Documentation only.
