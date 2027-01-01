@@ -355,3 +355,5 @@ Q348 typography accepted with distinct reaction colours/effects. Q349 D dynamic 
 Q351 D accepted: shared defeat animation enhanced by actual source/severity; overkill ! amount, execution very fast clean bamboo-cut-like slash. Exact timing/overkill threshold pending, no runtime authorization. Q352 next.
 
 Q352 D accepted: simultaneous wave announcement and slide entrance, boss emphasis, immediate at zero speed. Q353 D hybrid sound approved; low-HP weaker volume proposed, Q354 to refine affected audio and intensity. No runtime authorization.
+
+Q354 D accepted: HP-dependent quieter/muffled ordinary combat audio with clear warnings, breathing intensity follows actual health. Proposed onset <=30% and smooth intensity curve; precise audio routing pending Q355. No runtime authorization.
