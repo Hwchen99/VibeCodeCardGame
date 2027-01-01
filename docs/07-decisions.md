@@ -343,3 +343,5 @@ Owner authorizes cooking approved PR18 changes; environmental weather/location s
 Q340 unequal action sizing defect; equal dimensions/no lone stretching. Q341 landscape equipment left of HP preferred by owner; compact header layout proposal. Q342 shared raid drawer and Encyclopaedia card inspection renderer requested. Q343 R9 feedback too weak; stronger electrical attribution options pending. Docs 17/10 and concept gallery; documentation only, no new runtime authorization.
 
 Q343 D accepted with B for actual chained effects; equipment-wide feedback, not R9-only. Q341 revised owner preference equipment right of HP in landscape, compact arrangement pending Q344. Docs 10/17 and gallery; no runtime authorization.
+
+Q343 revised by owner: common gear feedback now; bespoke gear profiles are future ideas only. Q344 A: landscape gear right of HP, horizontal scrolling/contextual arrows. Q345 owner requests text-only wave indicator replacing segmented bar for space savings, optional gentle breathing light; both orientations proposed default, reduced motion static. No runtime authorization; Q346 next unused.
