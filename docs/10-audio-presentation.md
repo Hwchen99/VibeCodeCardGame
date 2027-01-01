@@ -111,3 +111,6 @@ Use one shared gear activation feedback profile for all equipment initially: vis
 
 ## Q346 C approved: attack choreography
 Scale anticipation, brief visual-only hitstop, recoil and impact release by actual attack strength. Preserve exact event order (including reactions before direct hits), speed/instant/reduced motion, actual damage and HP. Ordinary attacks quick; exceptional attacks receive emphasis; no simulation pause or extra damage. Exact pacing, severity thresholds, SFX and chain budget pending interview. Visual feedback must be understandable with audio muted; sound reinforces synchronized activation and impact. See attack-impact-v034.svg.
+
+## Q347 D approved: attack rhythm
+Ordinary consecutive attacks accelerate; significant actual outcomes receive emphasis. Reset pacing when chain breaks or actual target changes (including new wave). Exact chain-break detection and timing tuning pending. Animation speed zero bypasses all visual delays/hitstop; no simulation changes. Q348 owner proposes outcome typography: execute slash, critical heavy bold text, Burn small text; precise treatment pending. Distinguish actual execute from ordinary lethal damage.
