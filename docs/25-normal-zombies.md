@@ -17,3 +17,7 @@ Use shared record conventions in 24; see 18/20 for mechanics. These three existi
 Leaky splash is presentation of an existing attack, not an additional Water hit or debuff. Kitchen swing does not grant a weapon or change damage. T58 verifies each approved profile and actual impact synchronization. Separate debuff motions remain unapproved.
 
 Q326 D: Faulty Zombie ordinary attack glitches; Electric debuff action uses discharge. No extra hit or debuff; T58 extends to both actual action types.
+
+
+## Implementation navigation (PR20)
+Enemies ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
