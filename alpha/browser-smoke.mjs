@@ -24,6 +24,22 @@ try{
  await page.setViewportSize({width:360,height:780});await page.locator('#drawer').click();await page.locator('[data-drawer="settings"]').click();await page.locator('#layout').selectOption('auto');await page.locator('[data-close]').click();await within('#pass');await noOverflow();assert(await page.locator('.combatgear').evaluate(el=>el.getBoundingClientRect().top>=document.querySelector('.enemies').getBoundingClientRect().bottom-1),'portrait gear below enemies');
  await page.locator('.hand').evaluate(el=>el.scrollLeft=el.scrollWidth);const offset=await page.locator('.hand').evaluate(el=>el.scrollLeft);assert(offset>0);await page.locator('.hand .card:not(:disabled)').last().click();assert.equal(await page.locator('.hand').evaluate(el=>el.scrollLeft),offset);await page.locator('#cancel').click();assert.equal(await page.locator('.hand').evaluate(el=>el.scrollLeft),offset);
  await page.reload();await page.locator('#pass').waitFor();assert((await page.locator('.raid-title').textContent()).includes('Round 2'));
+ // Corrective feedback regression: real engine reaction plus direct damage must coexist.
+ let fx=start({...defaultSetup(),scenario:'solo',gear:['GEAR-003'],weapon:'WPN-002'});
+ const {cardById}=await import('./dist/content.js');
+ const fire=fx.hand.find(id=>cardById(id).elements.includes('Fire'));
+ assert(fire!==undefined);fx.enemies[0].hp=1000n;fx.enemies[0].max=1000n;fx.enemies[0].status.stacks.Electric=3;fx.enemies[0].status.order=['Electric'];
+ const expected=attack(fx,[{card:fire,target:'a'}]);
+ await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='1';p.quality='high';p.haptics=true;localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(fx));
+ await page.reload();await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
+ await page.locator('.reaction-fx[data-reaction="Overload"] svg path').waitFor({state:'attached'});
+ await page.locator('.impact-cluster [data-lane="reaction-damage"]').waitFor();
+ await page.locator('.impact-cluster [data-lane="direct"]').waitFor();
+ assert.equal(await page.locator('.impact-cluster [data-lane="reaction-damage"]').count(),1);
+ assert.equal(await page.locator('.impact-cluster [data-lane="gear"]').count(),1);
+ await page.locator('.arena').evaluate(el=>el.click());await page.locator('.queue').filter({hasText:'Select cards to discard'}).waitFor();
+ const resolved=load(await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1')));
+ assert.equal(resolved.enemies[0].hp,expected.enemies[0].hp);assert.equal(resolved.rng,expected.rng);
  // A deterministic victory fixture is created by the real engine, not by the UI.
  let s=start({...defaultSetup(),scenario:'solo'});s.enemies[0].hp=1n;s=attack(s,[{card:s.hand[0],target:'a'}]);assert.equal(s.phase,'victory');
  await page.evaluate(raw=>localStorage.setItem('zombie-heist-alpha-v1',raw),save(s));await page.reload();
