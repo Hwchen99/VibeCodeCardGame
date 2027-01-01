@@ -313,3 +313,11 @@ Q305 (owner correction, 2026-12-31): retain whole integer combat and display; no
 
 ## Q306–316: hammer and radio equipment
 Q306 superseded by Q313: both hammer instances count kills only while equipped and active. Q307: owner prefers 11 or 12 cards; experimental choice 11, provisional damage 15 (not final balance). Q308 B: area damage first, then execute surviving targets strictly below 2%. Q309 C: selected bosses resist execution. Q310/Q312: Meatball Hammer independent, Slaughter Hammer evolves into Legendary Hammer; no intermediate Meatball evolution. Q311 A: Physical damage. Q313 B: equipped-only kills, pause unequipped, instance progression retained. Q314 D/Q315 B: Slaughter ×0.8, transforms at 100 kills into Legendary ×2. Q316 C: +0.1 additive multiplier per additional 100 eligible kills, no cap. Owner authorizes implementation; Q317 next unused. Provisional source eligibility and counter scope documented in item registers.
+
+## Q317–319: post-PR17 device feedback (2027-01-01)
+| Q | Decision / status | Authority |
+|---|---|---|
+| Q317 A | Accepted: reorder equipped gear in attack-selection and retain phases, not while resolving or terminal. Primary weapon stays fixed. | 17/21 |
+| Q318 | Accepted owner direction: hide phase-irrelevant actions; contextual control matrix and reserved layout space are implementation interpretation. | 17 |
+| Q319 | Accepted stronger incoming impact and visual demonstrations of Blocked, Intangible and Dodge; exact duration/strength and sound timbre remain tuning proposals, audio was not demonstrated. | 10 |
+Device screenshot shows portrait gear selected in retain without sorting arrows, enemy HP bars at differing heights and duplicated target outline. Record latter as visual defects, not new combat rules. PR #17 merged; documentation only requested. Q320 next unused. No coding authorization for this increment.
