@@ -45,3 +45,6 @@ Apply docs/22-localization.md to every new or revised content entry. Mechanical 
 
 ## Status-related content
 Use docs 28–31 for category and eligibility; specify exactly which status categories or named conditions an effect targets. Do not assume a debuff cleanser removes reaction or special statuses. Instant reactions are events.
+
+## Modular ownership navigation
+Use docs/33-source-ownership.md for current code and subsystem gallery paths. Update relevant visual references, requirements, tests and ownership with any changed approved design.
