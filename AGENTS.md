@@ -67,3 +67,6 @@ PR18 documentation-only: Kitchen swing, card attack hybrid and delayed hand refl
 Use docs/24-enemy-mechanics.md for shared conventions/unclassified concepts; 25 Normal, 26 Elite, 27 Boss for named enemy records including unique animations. Catalogue 13 indexes only. Leaky splash approved Q325 B; Kitchen swing Q321 C. Other archetypes fallback shake. Q326 next unused. No runtime changes or ID migration authorized.
 
 Q326–327 accepted: Faulty hybrid motion in 25; discard selection with max five retained in 16/RAID-UI-25, FR-081/T63. Q328 next unused. Documentation only; no runtime authorization.
+
+## Q328–339 status taxonomy
+Use Status umbrella, elemental debuff only for four stackable types. Docs 28–31 authoritative; combat 20 owns resolution. Drawer Pen GEAR-012 limited to elemental debuffs; trigger pending final confirmation. Q340 next unused. Preserve v1 saves and mechanics; classification migration must review code/UI/resources/tests; no blanket renaming of actual elemental debuff semantics.
