@@ -148,3 +148,6 @@ Ordinary application icon/count only; reactions brighten consumed icons and tran
 ## Q367–369 clean layers and edge priority
 ![Clean status layers and edge priority](clean-status-layers-v034.svg)
 Bounded local enemy effects must not obscure artwork or indicators. Player icons remain readable; significant temporary edge effects override persistent baseline and restore latest state. Static concept only.
+
+## Q370 optional haptics
+Significant combat impacts plus very faint heartbeat at extremely low HP. Existing visual references unchanged; haptics cannot be validated by static SVG and require real device testing.
