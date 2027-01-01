@@ -341,3 +341,5 @@ Owner authorizes cooking approved PR18 changes; environmental weather/location s
 
 ## Q340–343 post-v0.3.3 feedback
 Q340 unequal action sizing defect; equal dimensions/no lone stretching. Q341 landscape equipment left of HP preferred by owner; compact header layout proposal. Q342 shared raid drawer and Encyclopaedia card inspection renderer requested. Q343 R9 feedback too weak; stronger electrical attribution options pending. Docs 17/10 and concept gallery; documentation only, no new runtime authorization.
+
+Q343 D accepted with B for actual chained effects; equipment-wide feedback, not R9-only. Q341 revised owner preference equipment right of HP in landscape, compact arrangement pending Q344. Docs 10/17 and gallery; no runtime authorization.
