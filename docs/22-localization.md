@@ -58,3 +58,6 @@ Use existing exact whole-number formatter for HP, damage and currency; Q305 supe
 
 ## Q318–319 language gate
 Use stable semantic JSON keys for phase-specific actions, sorting accessibility, BLOCKED/INTANGIBLE/DODGE outcome labels and exact loss. Distinguish blocked minimum damage from zero-loss avoidance; do not infer events from translated strings. Test expanded labels and hidden control focus. No new language approval.
+
+## Status terminology Q338–339
+Status is umbrella label for mixed conditions; elemental debuff means Burn/Shock/Chill/Drench only. Reaction status means Frozen/Steam/Electrocution; instant reactions are events. Special status future category. Use exact category in gear descriptions and generic Status for mixed UI lists. Preserve stable resource keys where compatible; review actual meanings, no indiscriminate Debuff-to-Status substitution.
