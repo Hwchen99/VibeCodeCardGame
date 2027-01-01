@@ -42,3 +42,6 @@ Use one heading per stable ID and name with a field/value table: ID; Name; Statu
 
 ## Language review
 Apply docs/22-localization.md to every new or revised content entry. Mechanical text states actual trigger, source/target, effect, conditions and relevant duration/reset; flavour is separate. Preserve owner-approved flavour verbatim. Use glossary terms and parameters from authoritative content; do not invent balance or omit restrictions to fit. Mark provisional wording and test description against mechanics before shipping.
+
+## Status-related content
+Use docs 28–31 for category and eligibility; specify exactly which status categories or named conditions an effect targets. Do not assume a debuff cleanser removes reaction or special statuses. Instant reactions are events.
