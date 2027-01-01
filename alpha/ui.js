@@ -1,8 +1,8 @@
 import {uiStrings} from './strings.js';
 import {cards,cardById,items,itemById} from './content.js';
-import {start,defaultSetup,capacity,attack,endRound,retry,abandon,reorder,save,load,combo,discountedPrice,necklaceVisible,combatText} from './engine.js';
+import {start,defaultSetup,capacity,attack,endRound,retry,abandon,reorder,save,load,combo,discountedPrice,necklaceVisible,combatText} from './combat/combat-engine.js';
 import {Sound} from './audio.js';
-import {FeedbackSystem,HapticSystem} from './feedback.js';
+import {FeedbackSystem,HapticSystem} from './presentation/feedback/feedback.js';
 const tr=(k,...args)=>{if(!Object.hasOwn(uiStrings,k))throw Error('Missing UI resource '+k);return uiStrings[k].replace(/\{(\d+)\}/g,(_,i)=>{if(args[+i]===undefined)throw Error('Missing placeholder '+k);return String(args[+i])})};
 const $=id=>document.getElementById(id),sound=new Sound(),key='zombie-heist-alpha-v1';
 let setup=defaultSetup(),state=null,selected=[],target='',busy=false,history=[],epoch=0,passing=false;const departedCards=new Set();
