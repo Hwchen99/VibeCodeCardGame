@@ -158,3 +158,6 @@ Owner reconsidered equipment left of HP because central placement may be difficu
 
 ## Q344 A and Q345 compact header
 Landscape: equipment right of player HP; horizontally scrollable slots, contextual arrows underneath, fixed primary and no gear reorder during resolution. No expanded panel or drag/drop required. Owner requests removing segmented wave bar to save space; show exact Wave current/total text, gently breathing light as proposed presentation. Keep text continuously readable; instant/reduced motion static. Preserve chapter/round/area, HP, balance and status readability. Apply compact wave text in both orientations as proposed default; exact typography and cadence tunable. No change to progression. See revised visual gallery.
+
+## Future safehouse atmosphere (owner concept, 2027-01-02)
+Use empty header area for a room/window view rather than restore title header. Potential preview of next raid location, upcoming zombies and eventual weather. Concept only: actual encounter information, visibility rules, seed generation, level progression, environmental mechanics and art pending. Prioritize attack feedback; no runtime authorization for this concept.
