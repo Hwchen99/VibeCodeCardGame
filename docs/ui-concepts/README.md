@@ -154,3 +154,6 @@ Significant combat impacts plus very faint heartbeat at extremely low HP. Existi
 
 ## Q371–373 implementation authorization
 Existing attack, status, header, combo and reward storyboards cover visual intent; adaptive quality and skip are interaction/timing changes not demonstrated by static art. Owner authorizes implementation; screenshots and device acceptance remain separate.
+
+## PR20 fidelity correction
+Existing approved reaction-identities, damage-typography, impact-cluster and attack-impact SVGs remain the target, not revised to match deficient runtime. See [acceptance audit](../32-feedback-acceptance-audit.md). Actual screenshots and device comparison outstanding.
