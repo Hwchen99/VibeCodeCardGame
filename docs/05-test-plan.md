@@ -129,3 +129,5 @@ T61: individual discovered card pointer/touch tilt, reflection/parallax, spring 
 T62: enemy Burn application/tick/reaction consumption, Chill threshold/Frozen icon and skip/expiration, multiple statuses, target switching, wave transition and reload; exact resolved stack counts and no stale icons, no overlap. T58 additionally verifies Kitchen swing versus fallback shake.
 
 T58 extension Q325: Leaky compress/expand/splash ordinary attack, Kitchen swing, remaining archetypes fallback shake; no additional Water hit/debuff or weapon effect. Tier register documentation review: stable unique archetype IDs, valid index links, distinguish provisional Alpha stats and unclassified concepts. Runtime tests pending.
+
+T58 extension Q326: Faulty ordinary glitch vs Electric debuff discharge; no extra damage/status, motion safeguards. T63: discard selection inversion, zero discard with <=5 cards, reject >5 retained, clear/toggle selection, discard all, frozen cards under existing rules, return selected cards to draw bottom not spent, preserve order/conservation, simultaneous departure then reflow/refill, both orientations and reduced motion. Planned, not executed.
