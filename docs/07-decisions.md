@@ -349,3 +349,5 @@ Q343 revised by owner: common gear feedback now; bespoke gear profiles are futur
 Q346 C accepted: anticipation/hitstop/recoil/impact release scaled to attack strength. Owner prioritizes combat feedback and commonly plays demo muted; visuals must stand alone. Q347 combat rhythm next. No runtime authorization.
 
 Q347 D accepted with pacing reset on chain break/new enemy and instant speed bypass. Q348 damage typography proposal: execute slash, critical heavy bold text, Burn small text. No runtime authorization.
+
+Q348 typography accepted with distinct reaction colours/effects. Q349 D dynamic critical impact, Bonk foundation. Q350 six reaction identities accepted, Thermal Shock redesign delegated (warm glow then cold fracture proposed). Q351 next; no runtime authorization.
