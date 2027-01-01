@@ -1,83 +1,138 @@
 # UI concept references
 Design reference revision 2027-01-02. Original SVG wireframes reconstructed from chat layout concepts; not exact exports of ChatGPT interactive widgets. Values and exact dimensions illustrative. Authoritative requirements: [UI specification](../17-layout-and-ui.md), [cards](../16-cards-and-deck.md), [audio/feedback](../10-audio-presentation.md). Static design references only; PR18 v0.3.3 merged. Illustrations show approved design intent, not screenshots or verification of the runtime.
 
-## Raid portrait (v0.3.3 select phase)
-Compact Chapter / Round / area line, wave bar beneath; HP upper right, Settings in drawer; equipment bottom-middle above hand; exact HP in enemy bar.
-![Raid portrait](raid-portrait.svg)
 
-## Raid landscape (v0.3.3 select phase)
+## Browse by subsystem
+
+### presentation/raid
+- [raid-portrait](presentation/raid/raid-portrait.svg)
+- [raid-landscape](presentation/raid/raid-landscape.svg)
+- [raid-drawer](presentation/raid/raid-drawer.svg)
+- [landscape-header-v034](presentation/raid/landscape-header-v034.svg)
+- [landscape-header-right-v034](presentation/raid/landscape-header-right-v034.svg)
+
+### presentation/safehouse
+- [home-portrait](presentation/safehouse/home-portrait.svg)
+- [home-landscape](presentation/safehouse/home-landscape.svg)
+
+### combat/cards
+- [deck](combat/cards/deck.svg)
+- [deck-landscape](combat/cards/deck-landscape.svg)
+- [raid-discard](combat/cards/raid-discard.svg)
+- [collectible-inspection](combat/cards/collectible-inspection.svg)
+- [combo-icons-v034](combat/cards/combo-icons-v034.svg)
+
+### inventory
+- [encyclopaedia](inventory/encyclopaedia.svg)
+
+### combat
+- [feedback](combat/feedback.svg)
+- [hit-sequence](combat/hit-sequence.svg)
+- [attack-impact-v034](combat/attack-impact-v034.svg)
+- [damage-typography-v034](combat/damage-typography-v034.svg)
+- [impact-cluster-v034](combat/impact-cluster-v034.svg)
+
+### combat/equipment
+- [card-gear-choreography](combat/equipment/card-gear-choreography.svg)
+- [arrh9-feedback-v034](combat/equipment/arrh9-feedback-v034.svg)
+
+### combat/statuses
+- [status-icons](combat/statuses/status-icons.svg)
+- [status-categories](combat/statuses/status-categories.svg)
+- [reaction-identities-v034](combat/statuses/reaction-identities-v034.svg)
+- [status-intensity-v034](combat/statuses/status-intensity-v034.svg)
+
+### combat/enemies
+- [enemy-actions](combat/enemies/enemy-actions.svg)
+- [defeat-v034](combat/enemies/defeat-v034.svg)
+
+### presentation/feedback
+- [player-feedback](presentation/feedback/player-feedback.svg)
+- [defensive-feedback](presentation/feedback/defensive-feedback.svg)
+- [clean-status-layers-v034](presentation/feedback/clean-status-layers-v034.svg)
+
+### progression
+- [victory-discovery-v034](progression/victory-discovery-v034.svg)
+
+The historical decision notes below retain their chronology; earlier concepts remain explicitly superseded where applicable. See [source ownership map](../33-source-ownership.md) for code, specifications and tests.
+
+## Historical raid portrait (v0.3.3 select phase; wave bar superseded by Q345)
+Compact Chapter / Round / area line, wave bar beneath; HP upper right, Settings in drawer; equipment bottom-middle above hand; exact HP in enemy bar.
+![Raid portrait](presentation/raid/raid-portrait.svg)
+
+## Historical raid landscape (v0.3.3 select phase; header superseded by Q344–345)
 Compact Chapter / Round / area line, wave bar beneath; HP upper right, Settings in drawer; equipment upper right; clear arena space for non-overlapping damage numerals.
-![Raid landscape](raid-landscape.svg)
+![Raid landscape](presentation/raid/raid-landscape.svg)
 
 ## Safehouse portrait (Q290)
 No standalone title header; Settings in main navigation with icon and visible label (Q291 orientation-specific layout).
-![Safehouse portrait](home-portrait.svg)
+![Safehouse portrait](presentation/safehouse/home-portrait.svg)
 
 ## Safehouse landscape (Q290)
 No standalone title header; Settings in main navigation with icon and visible label (Q291 orientation-specific layout).
-![Safehouse landscape](home-landscape.svg)
+![Safehouse landscape](presentation/safehouse/home-landscape.svg)
 
 ## Deck editor portrait
-![Deck editor portrait](deck.svg)
+![Deck editor portrait](combat/cards/deck.svg)
 
 ## Deck editor landscape
-![Deck editor landscape](deck-landscape.svg)
+![Deck editor landscape](combat/cards/deck-landscape.svg)
 
 ## Encyclopaedia
-![Encyclopaedia](encyclopaedia.svg)
+![Encyclopaedia](inventory/encyclopaedia.svg)
 
 ## Combat impact feedback
-![Combat feedback](feedback.svg)
+![Combat feedback](combat/feedback.svg)
 
 SVGs render as static images in Markdown. The earlier tab-based deck concept is superseded by the two-section editor. Standalone interactive HTML prototypes remain pending; this gallery correction changes no game code.
 
 ## Revised resolved-hit sequence
-![Hit sequence](hit-sequence.svg)
+![Hit sequence](combat/hit-sequence.svg)
 
 The growing numeral and contrasting lost-HP trail are illustrated as static frames, not running animations. Trail, timing and exact scale are proposals. Hand scroll position must be retained during selection; see RAID-UI-13.
 
 ## Incoming player feedback (Q286–289)
-![Player feedback](player-feedback.svg)
+![Player feedback](presentation/feedback/player-feedback.svg)
 
 Static frames illustrate the intended state cues, not actual motion or audio.
 
 ## Raid drawer (Q290)
-![Raid drawer](raid-drawer.svg)
+![Raid drawer](presentation/raid/raid-drawer.svg)
 
 Single-step drawer: top tabs, selected cards/log/options below. Two alternative tab states illustrated, not simultaneous panels. No nested menu or additional Back step.
 
 ## Status icon inspection (RAID-UI-18)
-![Status icons](status-icons.svg)
+![Status icons](combat/statuses/status-icons.svg)
 
 Icon mappings are proposals. Stack counts are actual values; long press, hover or accessible equivalent reveals exact localized name.
 
 ## Contextual controls and discard (Q317–318, Q327; RAID-UI-20/21/25)
-![Discard phase](raid-discard.svg)
+![Discard phase](combat/cards/raid-discard.svg)
 
 Select discards, keep at most five; End round only when valid. Sort equipped gear during idle select/discard; primary fixed; hide impossible directions and irrelevant actions. Resolution leaves stable empty action space. Portrait bottom actions; landscape side stack.
 
 ## Enemy action motion (Q320–321, Q325–326, Q328; AV-004)
-![Enemy motions](enemy-actions.svg)
+![Enemy motions](combat/enemies/enemy-actions.svg)
 
 Static rest/anticipation/impact frames; return to rest afterwards. Kitchen swing, Leaky splash, Faulty glitch/discharge, Drawer slam/thrust. Missing profiles use local shake; frozen/skipped/dead enemies do not attack. Names, bars and target outline remain still. See registers 24–27.
 
 ## Card launch and gear feedback (Q322–323; AV-005/006, RAID-UI-23)
-![Card and gear choreography](card-gear-choreography.svg)
+![Card and gear choreography](combat/equipment/card-gear-choreography.svg)
 
 Ordinary shrink/launch; exceptional showcase before launch. Reserve slots until all actual card and gear events finish, then close gaps once. Each eligible active Arrh9 instance shows its actual multiplier; final whole-number damage is a single hit. Exact timing and other gear personalities remain tuning proposals.
 
 ## Incoming and defensive feedback (Q319; AV-003)
-![Defensive feedback](defensive-feedback.svg)
+![Defensive feedback](presentation/feedback/defensive-feedback.svg)
 
 Severity-specific edge pulse, impact, count-up and actual mitigation label. Intangible and Dodge frames are future visual references only, not new implemented mechanics. Audio is not represented in SVG.
 
 ## Collectible inspection (Q324; HOME-UI-10)
-![Collectible inspection](collectible-inspection.svg)
+![Collectible inspection](combat/cards/collectible-inspection.svg)
 
 Individual discovered card tilt, shine, parallax and elastic return. Grid stays static. High-upgrade Ice snowfall is approved cosmetic direction but milestone threshold and upgrade runtime pending. No maximum upgrade level implied.
 
 ## Status categories and enemy indicators (Q324, Q338–339; RAID-UI-24)
-![Status categories](status-categories.svg)
+![Status categories](combat/statuses/status-categories.svg)
 
 Status is the umbrella; elemental debuffs, reaction statuses and special statuses distinct. Burn and Frozen use actual resolved state and local avatar treatment. Future special statuses and environmental ideas not implemented. See 28–31.
 
@@ -85,33 +140,33 @@ Status is the umbrella; elemental debuffs, reaction statuses and special statuse
 For every accepted UI or presentation change, update the affected static reference and this index (or explicitly record why no new reference is required). Review against owning specifications before implementation/merge. Static concepts are not device screenshots or motion/audio acceptance evidence.
 
 ## Post-v0.3.3 device feedback (Q340–343)
-![Landscape header and action sizing proposal](landscape-header-v034.svg)
+![Landscape header and action sizing proposal](presentation/raid/landscape-header-v034.svg)
 Equal action dimensions, equipment left of HP, freed arena, same card detail renderer from raid drawer and Encyclopaedia. Arrh9 stronger electrical feedback storyboard below is a proposal pending Q343; existing exact mechanics unchanged.
-![Arrh9 electrical attribution proposal](arrh9-feedback-v034.svg)
+![Arrh9 electrical attribution proposal](combat/equipment/arrh9-feedback-v034.svg)
 
 ## Revised Q341 / accepted Q343
-![Right-side equipment header proposal](landscape-header-right-v034.svg)
+![Right-side equipment header proposal](presentation/raid/landscape-header-right-v034.svg)
 Earlier left-of-HP header is superseded as a proposal. Right-side placement preferred for equipment arrangement; Q344 overflow/sorting details pending. Q343 D hybrid accepted, B sequential for actual chains, applies to all equipment; Arrh9 storyboard is one example, not the entire scope. Individual effect styles remain tuning proposals.
 
 ## Q343–345 simplified feedback and compact HUD
-![Compact landscape header](landscape-header-right-v034.svg)
+![Compact landscape header](presentation/raid/landscape-header-right-v034.svg)
 Supersedes earlier segmented-wave and bespoke gear effect proposals: exact wave text only, subtle breathing light (static illustration; no dimming to unreadability), gear right of HP with horizontal scroll/contextual arrows. Shared gear glow/pop and actual contribution label; sequential only for actual chains. Item-specific effects remain future ideas. Portrait wave bar also proposed to be replaced with text; portrait equipment placement unchanged.
 
 ## Q346 approved attack choreography
-![Attack impact storyboard](attack-impact-v034.svg)
+![Attack impact storyboard](combat/attack-impact-v034.svg)
 Anticipation, amplification, hitstop/recoil, resolved aftermath; illustration only, actual event order authoritative. Severity-dependent timing and sound pending. Visuals must stand alone when muted.
 
 ## Q347 rhythm / Q348 damage typography
-![Damage typography proposal](damage-typography-v034.svg)
+![Damage typography proposal](combat/damage-typography-v034.svg)
 Q347 approved hybrid acceleration and reset on chain break/target change; instant bypass. Q348 illustrative styles pending approval; execute distinct from ordinary lethal hit, critical bold, Burn compact.
 
 ## Q348–350 approved feedback identities
-[Damage typography](damage-typography-v034.svg) approved, with stronger dynamic Bonk-style critical impact and individual reaction identities.
-![Reaction identities](reaction-identities-v034.svg)
+[Damage typography](combat/damage-typography-v034.svg) approved, with stronger dynamic Bonk-style critical impact and individual reaction identities.
+![Reaction identities](combat/statuses/reaction-identities-v034.svg)
 Thermal Shock revised to warm glow then icy fracture; static symbolic reference, not motion/audio proof. Non-damaging reactions show status changes, not damage.
 
 ## Q351 defeat feedback
-![Defeat typography and slash](defeat-v034.svg)
+![Defeat typography and slash](combat/enemies/defeat-v034.svg)
 Ordinary collapse, overkill exclamation prefix and heavier recoil, fast actual execution slash. Illustrative values; no new overkill or reward rules. Burn/reaction kills retain source identity.
 
 ## Q352–353 wave and sound direction
@@ -127,26 +182,26 @@ Breathing SFX routing, progressive chain pitch and combined simultaneous gear so
 Provisional category-specific rate limits accepted; static visual references unchanged because suppressed sound never suppresses visual feedback. Actual audio testing pending implementation.
 
 ## Q359–360 clustered feedback and outcome priority
-![Compact impact cluster and wave arrival](impact-cluster-v034.svg)
+![Compact impact cluster and wave arrival](combat/impact-cluster-v034.svg)
 Close local lanes preserve same-card identity; adaptive positioning and faster older fade prevent congestion. Defeat and wave arrival get visual priority, with actual event causality preserved. Static example, not runtime validation.
 
 ## Q361–362 victory and discovery
-![Victory summary and new equipment reveal](victory-discovery-v034.svg)
+![Victory summary and new equipment reveal](progression/victory-discovery-v034.svg)
 Aggregate stats in victory only; first-time actually acquired gear special reveal within existing reward presentation, duplicates normal. Static values/layout illustrative. No new reward mechanics.
 
 ## Q363 adaptive playback budget
 Existing attack/impact and cluster storyboards remain applicable; this timing-only change adds adaptive compression scaled by existing animation speed, with instant bypass. No new static SVG needed; actual timing requires runtime playtest.
 
 ## Q364 icon-only combo activation
-![Combo activation icons](combo-icons-v034.svg)
+![Combo activation icons](combat/cards/combo-icons-v034.svg)
 Brief icon pop and card glow, no execution text banner. Both actual qualifying categories shown independently; proposed glyphs subject to consistent iconography. Selection retains full combo information. Static concept only.
 
 ## Q365–366 status transformation and persistent intensity
-![Status icon transformation and capped intensity](status-intensity-v034.svg)
+![Status icon transformation and capped intensity](combat/statuses/status-intensity-v034.svg)
 Ordinary application icon/count only; reactions brighten consumed icons and transform into actual status or instant reaction effect. Persistent intensity uses bounded stages; illustrative visuals, not balance thresholds.
 
 ## Q367–369 clean layers and edge priority
-![Clean status layers and edge priority](clean-status-layers-v034.svg)
+![Clean status layers and edge priority](presentation/feedback/clean-status-layers-v034.svg)
 Bounded local enemy effects must not obscure artwork or indicators. Player icons remain readable; significant temporary edge effects override persistent baseline and restore latest state. Static concept only.
 
 ## Q370 optional haptics
