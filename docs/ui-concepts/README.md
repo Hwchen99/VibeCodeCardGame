@@ -1,11 +1,11 @@
 # UI concept references
-Design-only, 2026-12-30. Original SVG wireframes reconstructed from chat layout concepts; not exact exports of ChatGPT interactive widgets. Values and exact dimensions illustrative. Authoritative requirements: [UI specification](../17-layout-and-ui.md), [cards](../16-cards-and-deck.md), [audio/feedback](../10-audio-presentation.md). Static design references only; v0.3 shipped, next raid refinement pending authorization.
+Design reference revision 2027-01-02. Original SVG wireframes reconstructed from chat layout concepts; not exact exports of ChatGPT interactive widgets. Values and exact dimensions illustrative. Authoritative requirements: [UI specification](../17-layout-and-ui.md), [cards](../16-cards-and-deck.md), [audio/feedback](../10-audio-presentation.md). Static design references only; PR18 v0.3.3 merged. Illustrations show approved design intent, not screenshots or verification of the runtime.
 
-## Raid portrait (post-v0.3)
+## Raid portrait (v0.3.3 select phase)
 Compact Chapter / Round / area line, wave bar beneath; HP upper right, Settings in drawer; equipment bottom-middle above hand; exact HP in enemy bar.
 ![Raid portrait](raid-portrait.svg)
 
-## Raid landscape (post-v0.3)
+## Raid landscape (v0.3.3 select phase)
 Compact Chapter / Round / area line, wave bar beneath; HP upper right, Settings in drawer; equipment upper right; clear arena space for non-overlapping damage numerals.
 ![Raid landscape](raid-landscape.svg)
 
@@ -29,7 +29,7 @@ No standalone title header; Settings in main navigation with icon and visible la
 ## Combat impact feedback
 ![Combat feedback](feedback.svg)
 
-SVGs render as static images in Markdown. The earlier tab-based deck concept is superseded by the two-section editor. Standalone interactive HTML prototypes remain pending; no game code changes.
+SVGs render as static images in Markdown. The earlier tab-based deck concept is superseded by the two-section editor. Standalone interactive HTML prototypes remain pending; this gallery correction changes no game code.
 
 ## Revised resolved-hit sequence
 ![Hit sequence](hit-sequence.svg)
@@ -50,3 +50,36 @@ Single-step drawer: top tabs, selected cards/log/options below. Two alternative 
 ![Status icons](status-icons.svg)
 
 Icon mappings are proposals. Stack counts are actual values; long press, hover or accessible equivalent reveals exact localized name.
+
+## Contextual controls and discard (Q317–318, Q327; RAID-UI-20/21/25)
+![Discard phase](raid-discard.svg)
+
+Select discards, keep at most five; End round only when valid. Sort equipped gear during idle select/discard; primary fixed; hide impossible directions and irrelevant actions. Resolution leaves stable empty action space. Portrait bottom actions; landscape side stack.
+
+## Enemy action motion (Q320–321, Q325–326, Q328; AV-004)
+![Enemy motions](enemy-actions.svg)
+
+Static rest/anticipation/impact frames; return to rest afterwards. Kitchen swing, Leaky splash, Faulty glitch/discharge, Drawer slam/thrust. Missing profiles use local shake; frozen/skipped/dead enemies do not attack. Names, bars and target outline remain still. See registers 24–27.
+
+## Card launch and gear feedback (Q322–323; AV-005/006, RAID-UI-23)
+![Card and gear choreography](card-gear-choreography.svg)
+
+Ordinary shrink/launch; exceptional showcase before launch. Reserve slots until all actual card and gear events finish, then close gaps once. Each eligible active Arrh9 instance shows its actual multiplier; final whole-number damage is a single hit. Exact timing and other gear personalities remain tuning proposals.
+
+## Incoming and defensive feedback (Q319; AV-003)
+![Defensive feedback](defensive-feedback.svg)
+
+Severity-specific edge pulse, impact, count-up and actual mitigation label. Intangible and Dodge frames are future visual references only, not new implemented mechanics. Audio is not represented in SVG.
+
+## Collectible inspection (Q324; HOME-UI-10)
+![Collectible inspection](collectible-inspection.svg)
+
+Individual discovered card tilt, shine, parallax and elastic return. Grid stays static. High-upgrade Ice snowfall is approved cosmetic direction but milestone threshold and upgrade runtime pending. No maximum upgrade level implied.
+
+## Status categories and enemy indicators (Q324, Q338–339; RAID-UI-24)
+![Status categories](status-categories.svg)
+
+Status is the umbrella; elemental debuffs, reaction statuses and special statuses distinct. Burn and Frozen use actual resolved state and local avatar treatment. Future special statuses and environmental ideas not implemented. See 28–31.
+
+## Maintenance gate
+For every accepted UI or presentation change, update the affected static reference and this index (or explicitly record why no new reference is required). Review against owning specifications before implementation/merge. Static concepts are not device screenshots or motion/audio acceptance evidence.
