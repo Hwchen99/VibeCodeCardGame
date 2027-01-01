@@ -119,3 +119,11 @@ See UI-SPEC-001 RAID-UI-01–11 and AV-001 raid feedback. PR #14 implemented an 
 
 ## FR-070–071 equipment progression
 FR-070: exact equipped-only hammer kill progression and deterministic Slaughter evolution (T52). FR-071: independent Walkie Talkie card counters, Physical area damage then strict below-2% execution with resistant boss exclusions (T53).
+
+## v0.3.3 refinement trace
+| ID | Requirement | Verification |
+|---|---|---|
+| FR-072 | Contextual equipped-gear reorder in select and retain; blocked during resolving/terminal; instance/state preservation | T54 |
+| FR-073 | Phase-relevant actions only; stable layout and accessible controls; unchanged command/payout semantics | T55 |
+| FR-074 | AV-003 stronger incoming impact and distinct block/intangible/dodge feedback from resolved events, with motion/audio protections | T56 |
+| FR-075 | Common enemy HP baseline and single target outline; no clipping/overlap | T57 |
