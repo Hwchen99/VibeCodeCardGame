@@ -48,7 +48,7 @@ Proposed playback choreography (timing and scale subject to visual review):
 4. Complete the transition or intentionally aggregate long chains before next impact, then clear transient number. Wave transitions must not animate damage against the wrong enemy; final HP matches simulation exactly. Use exact integer event data for number/HP, clamp display fraction, no gameplay rounding changes.
 5. Respect 0.5x/1x/2x; instant/reduced-motion shows static resolved values and final bar without shaking, scaling or tweening. Prevent overlap at large-number formats and narrow landscape heights. Retain original audio and reward popup unchanged.
 
-![Hit sequence reference](ui-concepts/hit-sequence.svg)
+![Hit sequence reference](ui-concepts/combat/hit-sequence.svg)
 
 Documentation only; no animation implementation or acceptance claim.
 
@@ -66,7 +66,7 @@ These are presentation classifications only, never new attack mechanics, critica
 
 Use exact integer comparisons (loss*100 >= maxHP*25 OR loss*100 >= preHP*40; HP*100 <= maxHP*30; HP*100 < maxHP*15), never floating conversion of astronomical HP. Apply only to valid living pre-hit state. For HP playback consume structured resolved pre/post/max HP, source/target, damage, actual loss, status deltas and critical metadata in sequence. Existing event schema may require extension; do not parse localized logs to infer outcomes. Periodic/reaction damage also animates actual HP loss; applying heavy threshold to a damaging tick/reaction is a proposed consistent default, not a new mechanic. Healing updates HP and warnings immediately in event order. Multi-hit thresholds are per hit, not accumulated round damage. Zero loss must not create false damage. Keep status icons, stack counts and HP visible; exact localized status names available on inspection. Use independent bounded overlay layers, non-intercepting controls and no rapid strobe; transient heavy flash must not permanently replace persistent conditions. Instant/reduced-motion uses static gradients and exact values/status labels, without shake, breathing, scaling or drain animation. Existing outgoing critical behavior and victory popup remain unchanged. Exact timing, intensity, audio timbre and transition handling are playtest parameters; see T43. 
 
-![Incoming player feedback storyboard](ui-concepts/player-feedback.svg)
+![Incoming player feedback storyboard](ui-concepts/presentation/feedback/player-feedback.svg)
 
 ## Critical-HP music layer (owner addition)
 When music is implemented, add original slow breathing audio as a background music layer during the intensified critical-HP state (below 15% maximum HP, Q288). Respect independent music mute/volume; fade in/out on state transitions, no repeated restart or overlapping breathing voices on each hit. Stop on recovery out of critical HP, raid exit, defeat or background suspension. Breathing remains distinct from incoming-hit SFX and Burn cues. Exact timbre, cadence and fades are proposals for audio playtest. This is future music scope, not required to synthesize in the next raid presentation increment. No gameplay effect.
@@ -156,3 +156,6 @@ Significant combat impacts only, with owner exception for extremely low HP: very
 
 ## Q371–373 accepted implementation gate
 Auto quality default with Low/Medium/High override; drop decoration first, keep readable actual outcomes. Empty arena tap skips remaining playback, cancel transient effects, preserve complete log and persisted final state, restore input. Existing speed option respected, zero immediate. Acceptance: silent readability, strong heavy/critical impact, real gear attribution, uncluttered art/numbers, responsive input, parity portrait/landscape, bounded effects, cleanup on all exits, identical simulation across settings. Owner authorizes v0.3.4 implementation; exact thresholds provisional. Device playtest required.
+
+## Current modular ownership and visual trace
+Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
