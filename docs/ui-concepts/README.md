@@ -96,3 +96,7 @@ Earlier left-of-HP header is superseded as a proposal. Right-side placement pref
 ## Q343–345 simplified feedback and compact HUD
 ![Compact landscape header](landscape-header-right-v034.svg)
 Supersedes earlier segmented-wave and bespoke gear effect proposals: exact wave text only, subtle breathing light (static illustration; no dimming to unreadability), gear right of HP with horizontal scroll/contextual arrows. Shared gear glow/pop and actual contribution label; sequential only for actual chains. Item-specific effects remain future ideas. Portrait wave bar also proposed to be replaced with text; portrait equipment placement unchanged.
+
+## Q346 approved attack choreography
+![Attack impact storyboard](attack-impact-v034.svg)
+Anticipation, amplification, hitstop/recoil, resolved aftermath; illustration only, actual event order authoritative. Severity-dependent timing and sound pending. Visuals must stand alone when muted.
