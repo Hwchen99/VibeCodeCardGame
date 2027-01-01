@@ -100,3 +100,7 @@ Supersedes earlier segmented-wave and bespoke gear effect proposals: exact wave 
 ## Q346 approved attack choreography
 ![Attack impact storyboard](attack-impact-v034.svg)
 Anticipation, amplification, hitstop/recoil, resolved aftermath; illustration only, actual event order authoritative. Severity-dependent timing and sound pending. Visuals must stand alone when muted.
+
+## Q347 rhythm / Q348 damage typography
+![Damage typography proposal](damage-typography-v034.svg)
+Q347 approved hybrid acceleration and reset on chain break/target change; instant bypass. Q348 illustrative styles pending approval; execute distinct from ordinary lethal hit, critical bold, Burn compact.
