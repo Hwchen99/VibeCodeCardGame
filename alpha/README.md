@@ -47,3 +47,6 @@ Combat and currency units remain whole BigInt; v1 saves unchanged. Q305 supersed
 
 ## Current module organization (PR #20)
 `combat/combat-engine.ts` is the combat facade; see `../docs/33-source-ownership.md` for the subsystem paths. Run the full build and all three `.test.mjs` suites plus browser smoke. PR20 previous head 68257aa: build, engine/localization/feedback tests and syntax checks passed; browser smoke failed awaiting discard selection after skip. Migration head requires new verification. No device or final presentation acceptance.
+
+## Offline module regression correction
+Combat Alpha run 53215965544 proved `ReferenceError: applyStatus is not defined` in the offline HTML: manual import stripping removed an alias and collapsed module scopes. Replace concatenation with pinned esbuild 0.25.12 IIFE bundling; retain original TypeScript module exports and v1 saves. Add `alpha/offline-bundle.test.mjs` for executable six-reaction and round parity, keep browser smoke for actual HTML. Fresh CI and device acceptance pending.
