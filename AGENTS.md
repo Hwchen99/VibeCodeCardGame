@@ -82,3 +82,6 @@ Owner approves Q371–373 and explicitly requests documentation then implementat
 
 ## PR20 corrective acceptance gate
 Owner reports PR19 visual mismatch; audit all Q340–373 against actual code, existing concepts and executable tests. Use docs/32-feedback-acceptance-audit.md as open trace. Separate code-present, automated pass and actual device acceptance. No merge based on compilation alone; no new mechanics.
+
+## PR20 naming and documentation reconciliation
+Owner approves scoped combat engine name, subsystem folders, repo-wide document alignment and CODEOWNERS. Read docs/33-source-ownership.md before editing; `alpha/combat/combat-engine.ts` is combat-only. Do not create a catch-all engine or empty future systems. Maintain all affected docs/tests/imports and distinguish historical paths. CODEOWNERS is not authorization to bypass owner review. Q374 remains unused.
