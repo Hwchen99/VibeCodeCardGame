@@ -125,3 +125,7 @@ Breathing SFX routing, progressive chain pitch and combined simultaneous gear so
 
 ## Q358 audio rate budgets
 Provisional category-specific rate limits accepted; static visual references unchanged because suppressed sound never suppresses visual feedback. Actual audio testing pending implementation.
+
+## Q359–360 clustered feedback and outcome priority
+![Compact impact cluster and wave arrival](impact-cluster-v034.svg)
+Close local lanes preserve same-card identity; adaptive positioning and faster older fade prevent congestion. Defeat and wave arrival get visual priority, with actual event causality preserved. Static example, not runtime validation.
