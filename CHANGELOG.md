@@ -29,3 +29,6 @@ Q292–304: orientation corrections, card animations, healing/electric/stepped d
 
 ## Unreleased equipment addition
 Q306–316: independent Meatball Hammer, Slaughter Hammer → Legendary Hammer, Walkie Talkie Physical area damage/execution. Experimental numbers 11 cards/15 base damage.
+
+## Planned experimental v0.3.3 (documentation only)
+Q317–319: gear sorting in select/retain, phase-sensitive controls, stronger incoming and distinct defensive feedback; enemy HP alignment and duplicate target outline defects. FR-072–075/T54–57. No runtime changes or release claim.
