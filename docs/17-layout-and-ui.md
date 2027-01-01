@@ -146,3 +146,6 @@ Retain phase shows Select cards to discard; selected cards visibly marked for di
 
 ## Status terminology reconciliation (Q338–339)
 Mixed player/enemy status rows and inspection use Status as umbrella. Elemental debuff is reserved for Burn/Shock/Chill/Drench; Frozen/Steam/Electrocution are reaction statuses. RAID-UI-18/24 apply to all active statuses, with actual category-specific counts/durations, exact names and no stale indicators. No new mechanics.
+
+## Visual reference maintenance (2027-01-02)
+See [v0.3.3 visual gallery](ui-concepts/README.md) for updated portrait/landscape, discard, status, card/gear and inspection concepts. Update affected references when UI decisions change; static frames are not runtime acceptance evidence.
