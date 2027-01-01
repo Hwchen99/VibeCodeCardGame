@@ -119,3 +119,6 @@ Wave announcement overlaps enemy slide-in, with boss emphasis and no prolonged i
 
 ## Q354 low-health audio direction
 HP-dependent attenuation/muffling and a single smoothly intensifying breathing layer; existing low-HP visual reference remains applicable. Audio routing and exact mix pending; static gallery cannot demonstrate sound. No runtime or audio acceptance claimed.
+
+## Q355–357 audio refinements
+Breathing SFX routing, progressive chain pitch and combined simultaneous gear sound with rate limiting. Existing visual references remain applicable because visual contribution feedback is unchanged; audio-only changes cannot be validated by static SVG. Exact limits pending Q358.
