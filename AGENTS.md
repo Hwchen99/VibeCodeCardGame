@@ -62,3 +62,6 @@ Documentation-only addition to open PR18: AV-004 / FR-076 / T58. Shared local av
 
 ## Q321–324 refinement
 PR18 documentation-only: Kitchen swing, card attack hybrid and delayed hand reflow, per-instance gear activation, Encyclopaedia card physics with high-level Ice snowfall, enemy status correction. AV-004–006/RAID-UI-23–24/HOME-UI-10, FR-077–080/T59–62. Q325 next unused; no implementation authorization. Other elemental cosmetics and thresholds remain proposals.
+
+## Enemy register ownership (Q325)
+Use docs/24-enemy-mechanics.md for shared conventions/unclassified concepts; 25 Normal, 26 Elite, 27 Boss for named enemy records including unique animations. Catalogue 13 indexes only. Leaky splash approved Q325 B; Kitchen swing Q321 C. Other archetypes fallback shake. Q326 next unused. No runtime changes or ID migration authorized.
