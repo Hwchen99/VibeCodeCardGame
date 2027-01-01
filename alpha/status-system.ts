@@ -1,5 +1,5 @@
 import {balance,type Element} from './content.js';
-import {min,ratio,type State,type Status,type Enemy,type ElementalDebuff} from './domain.js';
+import {max,min,ratio,type State,type Status,type Enemy,type ElementalDebuff} from './domain.js';
 import {emit} from './event-system.js';
 type ReactionCallbacks={hit:(s:State,e:Enemy,amount:bigint,tags:Element[],source:'reaction',label:string)=>void;hurt:(s:State,amount:bigint,label:string,attacker:Enemy|undefined,tags:Element[])=>void};
 export function amplify(amount:bigint,st:Status,player=false){const pct=100n+5n*BigInt(st.stacks.Electric);return ratio(amount,player?min(300n,pct):pct,100n)}
