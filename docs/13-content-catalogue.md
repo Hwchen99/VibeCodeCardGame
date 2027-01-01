@@ -52,3 +52,5 @@ WPN-006 Meatball Hammer, WPN-007 Slaughter Hammer, WPN-008 Legendary Hammer (evo
 
 ## Enemy presentation profile index (Q320–325)
 Individual enemy attack profiles now belong to their tier registers (25–27), with unclassified concepts in 24; shared presentation contract in AV-004 (10). See Q321 and Q325 in the decision register.
+
+GEAR-012 Drawer Pen: [gear register](15-gear.md), [Drawer Zombie](27-boss-zombies.md). Status definitions indexed separately in [28–31](28-status-system.md); no duplicated rules.
