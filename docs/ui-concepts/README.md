@@ -46,7 +46,7 @@ Static frames illustrate the intended state cues, not actual motion or audio.
 
 Single-step drawer: top tabs, selected cards/log/options below. Two alternative tab states illustrated, not simultaneous panels. No nested menu or additional Back step.
 
-## Debuff icon inspection (RAID-UI-18)
+## Status icon inspection (RAID-UI-18)
 ![Status icons](status-icons.svg)
 
 Icon mappings are proposals. Stack counts are actual values; long press, hover or accessible equivalent reveals exact localized name.
