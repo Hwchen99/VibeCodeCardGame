@@ -29,3 +29,6 @@ Implement from the relevant subsystem documents [weapons](14-weapons.md), [gear]
 
 ## Post-v0.3 increment gate
 See [pre-cook review](23-pre-cook-review.md), UI-SPEC-001, AV-001 and LOC-SPEC-001 for Q286–290 and FR-059–064/T40–45. Documentation review first; no implementation until owner authorization. No production engine or balance change. Critical-HP breathing music is future music scope.
+
+## Current modular ownership and visual trace
+Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
