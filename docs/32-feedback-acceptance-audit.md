@@ -16,3 +16,6 @@ Automated evidence: engine.test.mjs covers deterministic simulation, existing me
 
 ## Current modular ownership and visual trace
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
+
+## PR20 browser regression follow-up
+Run 53179484644 at head 1368859f2381962818b1b42828b6ad81d77589cca950bf43fc09e7a51ed6a2d6 passed build, engine/localization/feedback/documentation suites and syntax, but timed out waiting for discard queue after arena skip. Mobile WASM 53179484523 and Android APK 53179484514 passed. Corrective staging moves skip handling to a stable capture listener, exposes phase and busy state, persists final state, and strengthens the browser test to assert active playback, exact engine/save parity and final discard UI. Root cause of the old timeout is not yet proven; new CI evidence required. All visual/device gates remain open.
