@@ -20,3 +20,5 @@ Language and content writing standards are owned by LOC-SPEC-001 (22). Review te
 
 ## Enemy ownership (Q325)
 24 owns shared enemy record conventions and unclassified concepts; 25 Normal, 26 Elite, 27 Boss own named archetypes and unique action motions. 13 indexes them; 18 encounter/progression, 20 combat, 10 shared presentation. Do not duplicate authoritative item stats or infer production tiers from Alpha fixtures.
+
+Status taxonomy ownership: 28 shared status system, 29 elemental debuffs, 30 reaction statuses and instantaneous reactions, 31 special statuses. Combat 20 owns resolution; UI 17 and audio 10 presentation. Preserve historical decision language and distinguish category-specific effects from all statuses.
