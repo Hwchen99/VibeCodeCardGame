@@ -60,3 +60,7 @@ Ugly Necklace flat outgoing/incoming adjustments after multipliers before mitiga
 
 ## Q317 sorting availability
 RAID-UI-20 owns contextual controls. Valid reorder of equipped gear allowed during select and retain only when not resolving; primary weapon fixed. Effects remain ordered left-to-right for subsequent unresolved events. Preserve gear instance identity, counters, theft/disabled status and capacity; no retroactive recalculation, no RNG consumption. Reject out-of-range/terminal commands. Safehouse rules unchanged.
+
+
+## Implementation navigation (PR20)
+Equipment ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
