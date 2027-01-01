@@ -16,7 +16,7 @@
   },
   {
     "key": "Progress.Wave",
-    "text": "Wave {0} of {1}",
+    "text": "Wave {0}/{1}",
     "maxChars": 32
   },
   {
