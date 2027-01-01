@@ -548,5 +548,35 @@
     "key": "Combat.Avoided",
     "text": "Avoided",
     "maxChars": 24
+  },
+  {
+    "key": "Settings.Quality",
+    "text": "Graphics quality",
+    "maxChars": 30
+  },
+  {
+    "key": "Settings.Low",
+    "text": "Low",
+    "maxChars": 12
+  },
+  {
+    "key": "Settings.Medium",
+    "text": "Medium",
+    "maxChars": 12
+  },
+  {
+    "key": "Settings.High",
+    "text": "High",
+    "maxChars": 12
+  },
+  {
+    "key": "Settings.Haptics",
+    "text": "Combat vibration",
+    "maxChars": 30
+  },
+  {
+    "key": "Combat.RecordedStats",
+    "text": "Recorded: {0} damage · {1} defeated · {2} reactions",
+    "maxChars": 100
   }
 ]
