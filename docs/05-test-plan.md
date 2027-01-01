@@ -121,3 +121,9 @@ T57: portrait 360x780, landscape 780x360 and shorter 780x280, actual Android bro
 
 ## T58 enemy action motion (planned, not executed)
 Test each current Alpha zombie attacking alone and in multi-enemy waves; only actual attacker shakes before its resolved player impact, including block/avoidance fixture; no shake on dead/frozen/skipped or independent periodic damage. Multiple attacks preserve order and correct wave/instance identity. Verify default fallback with absent profile, stable HP/name/status/outline positions, 0.5x/1x/2x/instant and reduced motion, no RNG/save/reward changes. Unique motion acceptance added when individually approved.
+
+## T59–62 planned, not executed
+T59: normal/exceptional/critical card motion, reaction-only kill, queued retarget/wave, unexecuted card preservation, no hand reflow until all attack/gear animations finish, one smooth final compaction, scroll anchor, instant/reduced motion, exact card conservation.
+T60: 1/2/3 duplicate Arrh9 with electrical direct/dual/reaction and ineligible non-electric/Shock-only, disabled gear, counter/heal/mitigation/execute attribution; actual per-instance contribution and exact final damage, no extra hits or RNG, bounded duplicate playback, shared flash cooldown.
+T61: individual discovered card pointer/touch tilt, reflection/parallax, spring return, high-level Ice snowfall fixture without inventing final threshold; static grid, scrolling, hidden variants, upgrade colours, motion preference, keyboard and mobile performance.
+T62: enemy Burn application/tick/reaction consumption, Chill threshold/Frozen icon and skip/expiration, multiple statuses, target switching, wave transition and reload; exact resolved stack counts and no stale icons, no overlap. T58 additionally verifies Kitchen swing versus fallback shake.
