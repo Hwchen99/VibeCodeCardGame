@@ -156,3 +156,24 @@ body[data-quality=low] #combat .enemy-art svg{filter:none!important}
 .enemy-wrap{position:relative}.handarea{position:relative}
 @media(prefers-reduced-motion:reduce){.wave-breathe{animation:none!important}}
 body.instant .wave-breathe{animation:none!important}
+
+/* Corrective local impact cluster: actual lanes, not a single overwritten label. */
+.impact-cluster{position:absolute;z-index:8;left:50%;top:48%;transform:translate(-50%,-50%);display:grid;grid-template-columns:auto auto;align-items:center;justify-content:center;gap:2px 8px;pointer-events:none;width:max-content;max-width:95%;text-align:center;filter:drop-shadow(0 2px 2px #000)}
+.impact-entry{color:var(--impact-color);font-size:clamp(16px,4vw,30px);font-weight:800;line-height:1.05;white-space:nowrap;text-shadow:0 2px 2px #000,1px 0 #000,-1px 0 #000;position:relative}
+.impact-entry[data-lane=direct],.impact-entry[data-lane=execute]{grid-column:2;grid-row:2;font-size:clamp(24px,6vw,46px)}
+.impact-entry[data-lane=reaction]{grid-column:1;grid-row:1;font-size:clamp(9px,2vw,14px)}
+.impact-entry[data-lane=reaction-damage]{grid-column:1;grid-row:2;font-size:clamp(17px,3.6vw,29px)}
+.impact-entry[data-lane=gear]{grid-column:2;grid-row:1;font-size:clamp(10px,2.1vw,15px);white-space:normal}
+.impact-entry[data-lane=burn],.impact-entry[data-lane=heal]{grid-column:1/-1;font-size:15px}
+.impact-entry.impact-critical{font-weight:1000!important;letter-spacing:-.04em}
+.impact-entry.impact-heavy{font-size:clamp(28px,7vw,55px)!important}
+.impact-entry.impact-execute:after{left:-10%;right:-10%;height:3px}
+.reaction-fx{width:clamp(70px,20dvh,160px);height:auto;aspect-ratio:1;top:42%;z-index:2;filter:drop-shadow(0 0 4px var(--reaction));pointer-events:none}
+.reaction-fx svg{width:100%;height:100%;fill:none;stroke:var(--reaction);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.reaction-fx[data-reaction=Overload] svg{fill:#ff852f33;stroke:#ffc36f}
+.reaction-fx[data-reaction="Thermal Shock"] svg{stroke:#b5e7ff;filter:drop-shadow(0 0 5px #ff8c55)}
+.reaction-fx[data-reaction=Shatter] svg,.reaction-fx[data-reaction="Deep Freeze"] svg{fill:#9edcff44}
+.reaction-fx[data-reaction=Steam] svg{fill:#ddd6;stroke:none}
+body[data-quality=low] .reaction-fx,body[data-quality=low] .impact-cluster{filter:none}
+.playerhp{position:relative}.playerhp .impact-cluster{top:100%;transform:translate(-50%,0)}
+@media(max-height:420px){.impact-entry[data-lane=direct],.impact-entry[data-lane=execute]{font-size:29px}.impact-entry.impact-heavy{font-size:36px!important}.impact-entry[data-lane=reaction-damage]{font-size:19px}.impact-entry[data-lane=reaction]{font-size:10px}}
