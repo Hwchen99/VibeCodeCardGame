@@ -41,3 +41,6 @@ Documentation follow-up: reconcile v0.3.3 visual concept gallery after merged PR
 
 ## Unreleased PR #20 corrective architecture
 Rename experimental engine to combat-engine and group combat, shared, and feedback modules under alpha; migrate build/test imports, npm commands, document ownership map and CODEOWNERS. Corrective visual acceptance still open; no production engine decision, game balance or save schema change. Latest migration CI pending.
+
+## Unreleased v0.3.5 corrective branch
+Owner device feedback after merged PR20: restore shake, Katana execution, reaction icons, stronger connected gear activation, no redundant yellow selected-card outline, vibration diagnostic (Firefox/Chrome no physical vibration reported), terminal defeat presentation. Q374–376: raised-only selection and two-tap Pass with selected cards carried into discard. Documentation and visual trace 34; implementation partial, tests/device acceptance outstanding. No new balance or save rules.
