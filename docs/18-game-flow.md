@@ -35,5 +35,8 @@ Raid and future progression ownership, current code paths, related visual refere
 See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## v037 laboratory isolation
+Safehouse Settings → Developer Tools → Combat Laboratory and standalone page share the same isolated controller; returning preserves the safehouse/live raid state. Fixtures, restart/replay, controlled RNG, tuning profiles and diagnostic exports cannot grant discoveries, loot, rewards or progression, or mutate live saves. Q391–400 are diagnostic features, not new gameplay modes or campaign rules. See [36](36-art-collectibles-laboratory.md).

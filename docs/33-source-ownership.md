@@ -25,3 +25,12 @@ See [correction register](34-playtest-corrections.md) for current requirements F
 
 ## Q382–385 art and laboratory design
 Planned ownership (not runtime paths): presentation collectible renderer and art registry; laboratory fixture/controller calls combat facade and shared playback. Owning design 36, requirements FR094–095/T76–77. Gallery presentation/collectibles and laboratory plus raid targeting. No new modules until implementation authorized.
+
+## v037 planned ownership (not yet physical modules)
+| Proposed responsibility | Owning specification | Verification |
+|---|---|---|
+| Shared art registry and collectible/status/reaction renderer | 36, 17, 10; actual content registers | FR-094/T76 |
+| Laboratory composition root, fixture validation and isolated controlled RNG | 36, 04, 20, 28–31 | FR-095/T77 |
+| Real playback controls, inspector, metrics, tuning/profile and diagnostic export | 36, 10, 17 | FR-095/T77 |
+| Artwork Laboratory shared preview | 36, 17; category registers | FR-094/095/T76–77 |
+The existing combat facade and source table above remain the current runtime; no paths invented or new modules created. Planned ownership is not a production architecture migration. See [documentation audit](37-v037-documentation-audit.md).

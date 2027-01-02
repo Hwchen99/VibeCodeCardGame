@@ -1,6 +1,6 @@
 # VibeCodeCardGame
 
-**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.10 | **Documentation revision:** 0.7 (2026-12-30)
+**Working title:** Zombie Heist | **Status:** Pre-production | **Design baseline:** v0.10 | **Documentation revision:** 0.8 (2027-01-02)
 
 A single-player finite-deck combat roguelike with ordered attack sequences, elemental reactions, absurd household equipment, zombie raids and safehouse e-shopping. Eight Chapters form the standard run; endless play follows victory. Target: browser and cross-platform native builds from a shared codebase. Experimental browser and Android builds exist; production engine approval is pending.
 
@@ -19,8 +19,10 @@ A single-player finite-deck combat roguelike with ordered attack sequences, elem
 | [Governance](docs/08-governance.md) | Standards-informed document control |
 | [Contributing](CONTRIBUTING.md) | Development workflow |
 | [Changelog](CHANGELOG.md) | Change history |
+| [v037 design](docs/36-art-collectibles-laboratory.md) | Authoritative art, collectible and laboratory design |
+| [Repository-wide documentation audit](docs/37-v037-documentation-audit.md) | Complete Markdown inventory, current baseline and remaining verification |
 
-Next: PR22 recording-driven combat feedback and Physical balance acceptance; Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
+Current runtime: v0.3.6 / merged PR22. Next proposed implementation: approved v0.3.7 art and laboratory design (Q382–401), awaiting explicit owner authorization. Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
 
 ## Gameplay specifications
 
@@ -57,11 +59,9 @@ Next: PR22 recording-driven combat feedback and Physical balance acceptance; And
 - Combat Alpha: after merge/deploy, /alpha/ (separate experimental build). Before merge, use the Combat Alpha CI artifact or run `node alpha/build.mjs` and open `alpha/dist/combat-alpha-offline.html`. See [alpha notes](alpha/README.md).
 
 ## Current development scope
-PR #22 corrective Combat Alpha feedback; the combat engine entry point is `alpha/combat/combat-engine.ts`, not a whole-game engine. See [source ownership map](docs/33-source-ownership.md) and [open acceptance audit](docs/32-feedback-acceptance-audit.md). Future progression, inventory, economy, world and generation implementations are not authorized by this refactor. Code ownership is declared in [.github/CODEOWNERS](.github/CODEOWNERS).
+The combat engine entry point is `alpha/combat/combat-engine.ts`, not a whole-game engine. See [source ownership map](docs/33-source-ownership.md) and [open acceptance audit](docs/32-feedback-acceptance-audit.md). Future progression, inventory, economy, world and generation implementations are not authorized by this refactor. Code ownership is declared in [.github/CODEOWNERS](.github/CODEOWNERS).
 
-## Current owner playtest correction
-PR20 and PR21 merged; PR22 v0.3.6 recording correction is open. See [playtest correction register](docs/34-playtest-corrections.md). Existing visual acceptance audit stays open; PR22 CI and device acceptance pending.
+## Current runtime and approved design
+PR20, PR21 and PR22 are merged; PR22 final Combat Alpha and Mobile WASM checks succeeded (see [recording correction register](docs/35-recording-corrections.md)). Device acceptance remains pending. v036 single-tap Pass enters editable discard selection; End Round confirms, superseding the earlier Q376 extra confirmation. Q377–380 Physical balance is retained; Q381 deferred.
 
-
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](docs/35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+Q382–401 define the approved v037 art, shared collectible renderer and actual-engine Combat Laboratory/Artwork Laboratory. Ground reticle, adaptive outline art, premium treatment, zombie idle motion, isolated laboratory fixtures, deterministic replay/stepping, inspector, tuning profiles and diagnostics are design requirements, not implemented runtime features. Q402 remains unused; no mandatory grilling remains. See [pre-cook gate](docs/23-pre-cook-review.md), [design](docs/36-art-collectibles-laboratory.md), [test plan](docs/05-test-plan.md) and [full documentation audit](docs/37-v037-documentation-audit.md). Implementation requires explicit authorization; prepare a complete branch before opening a PR. No new gameplay, engine or save-schema approval.

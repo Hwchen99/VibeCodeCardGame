@@ -53,7 +53,7 @@ Before ending round, select unplayed cards to discard rather than retain. Unsele
 ## Implementation navigation (PR20)
 Cards ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
 
-## Q375–376 Pass transfer refinement
+## Historical Q375–376 Pass transfer refinement (extra confirmation superseded by v036)
 Attack picks become the initial discard picks on confirmed Pass; retain identity and raised position, change numeric badges to red ×. User can adjust before End Round. Two deliberate taps (proposed 2-second confirmation window) prevent accidental conversion. Neither tap spends, discards or advances the round. Existing five-card retain limit, bottom-of-draw discard order and finite deck rules unchanged. RAID-UI-26/FR-092/T74. This supersedes clearing attack selections on Pass.
 
 ## v0.3.6 recording correction
@@ -63,3 +63,6 @@ Q377–380: Physical remains a high-base-damage card category, +50% versus equiv
 Q384 C: upgraded cards only receive upgrade-coloured art outline. Preserve original element cues and raised-only selection. Q324 high/top-upgrade Ice snowfall reaffirmed; no finite maximum or exact milestone approved. Shared collectible effects and actual instance identity.
 
 Q388: top-upgraded cards receive enhanced material shading/highlights in addition to approved upgrade outline and Ice snowfall where applicable. Ordinary cards retain minimal-fill outlines; Legendary exception applies only if content actually qualifies. No top milestone or maximum level defined.
+
+## v037 card art and laboratory boundary (Q387–401)
+Ordinary card artwork is static minimal-fill outline art; render the same asset at appropriate sizes in hand, deck, inventory and inspection. Preserve element identity, rank, actual level and instance identity; top-upgrade depth/glow and previously approved Ice snowfall follow [36](36-art-collectibles-laboratory.md), not a new cap or inferred milestone. Keep actual inspection/activation motion. Laboratory card fixtures and previews do not acquire cards, edit the live deck or introduce conversion/upgrade mechanics. Current Pass remains a single tap into editable discard selection followed by End Round.

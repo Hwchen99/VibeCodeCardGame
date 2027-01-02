@@ -28,5 +28,8 @@ M2 implements combat foundations, cards, elements, gear, enemies and presentatio
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
 
 
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## v0.3.7 presentation and diagnostic scope
+Q382–401 define recognizable shared artwork, collectible inspection, ground target reticle and isolated developer laboratories. [Art and laboratory specification](36-art-collectibles-laboratory.md) owns these rules; [test plan](05-test-plan.md) owns acceptance. These changes do not extend combat or progression mechanics. The normal/elite/boss and status category registers remain authoritative.

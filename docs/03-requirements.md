@@ -158,7 +158,7 @@ FR-091/T73: haptic diagnostic, significant impact/heartbeat cleanup, terminal de
 FR-092/T74: raised-only attack selection, confirmed Pass transfers selected IDs into discard, adjustable until End Round, timeout/cancellation and no premature state mutation (FR-081/083). Exact confirmation interval proposed. See 34; no visual/device acceptance claimed.
 
 ## v0.3.6 recording correction
-FR-093: Q377–380 high-base Physical cards and original element combo eligibility; effect-specific future conversion/upgrade definitions, Q381 pending. FR-092 revised two-step Pass. FR-084/085/089: recording-driven live combo cue, stronger wave arrival, counter final impact, execution split art and distinct reaction/critical/overkill; retain deterministic event order. T75 recording correction regression.
+FR-093: Q377–380 high-base Physical cards and original element combo eligibility; effect-specific future conversion/upgrade definitions, Q381 pending. FR-092 superseded Q376 two-step Pass: single tap transfers selected IDs to discard; End Round confirms. FR-084/085/089: recording-driven live combo cue, stronger wave arrival, counter final impact, execution split art and distinct reaction/critical/overkill; retain deterministic event order. T75 recording correction regression.
 
 ## Q382–385 art and laboratory design
 FR-094: recognizable outlined selective-colour collectible art, upgrade outline/glow, Q324 snowfall, elite/boss class distinction, shared inspection and ground target reticle. FR-095: isolated real-engine combat laboratory, player/enemy viewpoints and scenario configuration, actual command/events/playback, deterministic replay and no live progression mutation. Design accepted; exact palette, milestones and laboratory control details TBD. T76–77.
@@ -170,3 +170,6 @@ FR-095 Q394: four selectable stepping granularities (action, card/enemy attack, 
 FR-095 Q395: unified synchronized actual combat, presentation, performance and timeline inspector; read-only instrumentation without simulation side effects.
 
 FR-095 Q396–400: adaptive laboratory layout with clean raid mode; supported live presentation tuning, isolated profiles/default comparison/export; labelled controlled RNG via actual rules; reproducible diagnostic export. FR-094/095 Q401: shared artwork preview laboratory covering all collectible, enemy, status and reaction categories with supported size/treatment/inspection/animation controls.
+
+## Current v037 requirements trace (Q382–401)
+FR-094 / T76: Q382–390 art identity, adaptive outlines, separate upgrade/class/element signals, premium depth and idle restrictions, Q324 Ice snowfall, ground reticle, shared inspection and Q386 six layered reaction artworks. FR-094/095 / T76–77: Q401 artwork laboratory uses actual shared assets. FR-095 / T77: Q391–400 dual entry, presets/custom actor statuses, deterministic replay/step, synchronized inspector, adaptive layout, isolated presentation tuning/profiles, labelled controlled RNG and reproducible export. See [36](36-art-collectibles-laboratory.md) for the normative design. All v037 implementation and acceptance checks pending; v036 regression obligations remain.

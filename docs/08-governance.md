@@ -30,5 +30,8 @@ Status taxonomy ownership: 28 shared status system, 29 elemental debuffs, 30 rea
 Owner-approved workflow: complete and review documentation, UI references, code and tests on the feature branch before opening its PR. For corrections to an open PR, stage related commits and publish a consolidated fast-forward update. CI is requested only by the resulting PR/update; report actual run evidence and do not repeatedly dispatch checks.
 
 
-## Current baseline: v0.3.6 / PR22
-Complete all affected documents, SVGs, code and tests on the feature branch; create the requested PR once. For an existing PR use one staged fast-forward update after review; configure same-PR workflow concurrency to cancel obsolete runs where supported. Never weaken tests or merge without owner approval. [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Mandatory full Markdown impact review
+For each implementation increment/PR or owner-requested documentation reconciliation, inventory all tracked Markdown files from the exact branch tree, including hidden directories and skills. Inspect each for impact, update affected files, record unchanged dispositions and distinguish active baseline from historical evidence. Check ownership, decision/requirement/test trace, gallery status, relative file links, current PR facts and actual verification. Never substitute boilerplate for an owning-rule update. Record remaining artwork redraws and unrun tests explicitly. See [repository audit](37-v037-documentation-audit.md).

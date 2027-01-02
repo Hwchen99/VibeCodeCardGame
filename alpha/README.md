@@ -52,8 +52,11 @@ Combat and currency units remain whole BigInt; v1 saves unchanged. Q305 supersed
 Combat Alpha run 53215965544 proved `ReferenceError: applyStatus is not defined` in the offline HTML: manual import stripping removed an alias and collapsed module scopes. Replace concatenation with pinned esbuild 0.25.12 IIFE bundling; retain original TypeScript module exports and v1 saves. Add `alpha/offline-bundle.test.mjs` for executable six-reaction and round parity, keep browser smoke for actual HTML. Fresh CI and device acceptance pending.
 
 ## Current owner playtest correction
-PR20 and PR21 merged; PR22 v0.3.6 recording correction is open. See [playtest correction register](../docs/34-playtest-corrections.md). Existing visual acceptance audit stays open; PR22 CI and device acceptance pending.
+PR20, PR21 and PR22 merged; see [v036 register](../docs/35-recording-corrections.md). Final PR22 Combat Alpha and Mobile WASM checks passed. Existing device visual/audio/haptic acceptance remains open.
 
 
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](../docs/35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](../docs/35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](../docs/36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Planned v0.3.7 (not in this runtime)
+Q382–401 / FR-094–095/T76–77: shared art/inspection and ground reticle; layered reaction artwork and idle motion; isolated Combat Laboratory and Artwork Laboratory using actual engine and presentation, not the legacy comparison spike. See [design](../docs/36-art-collectibles-laboratory.md), [pre-cook review](../docs/23-pre-cook-review.md) and [documentation audit](../docs/37-v037-documentation-audit.md). No standalone laboratory URL or runtime module is available yet. Preserve exact BigInt, v1 saves, normal play and prior feedback acceptance gates.

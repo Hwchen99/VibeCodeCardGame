@@ -69,10 +69,13 @@ Equipment ownership, current code paths, related visual references and verificat
 See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, single-tap Pass into discard (End Round confirms), superseding Q376. The v037 approved design is in [36](36-art-collectibles-laboratory.md); no new mechanics or production engine approval.
 
 ## Q382–385 art and laboratory design
 Q383 C: upgraded gear uses coloured art silhouette outline and subtle glow; no new upgrade mechanics, tiers or palette approved. Share collectible inspection renderer with weapons, cards, sets and enemy entries; retain category data and actual identity.
 
 Q388: ordinary gear/weapon art remains minimal-fill outline; Legendary collectibles may use enhanced material shading/highlights. Upgrade outline and subtle glow Q383 independent; no inferred rarity tiers or new mechanics.
+
+## v037 shared renderer and lab boundaries
+Use actual equipment IDs, supported upgrade/classification data and common adaptive art/inspection; ordinary idle artwork static, actual activation unchanged. Laboratory equipment fixtures and controlled RNG pass through actual eligibility, order and per-instance counters; previews, tuning and exports do not affect live equipment or progression. See [36](36-art-collectibles-laboratory.md).

@@ -27,5 +27,8 @@ Combat Alpha run 53215965544 proved `ReferenceError: applyStatus is not defined`
 See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, single-tap Pass into discard (End Round confirms), superseding Q376. The v037 approved design is in [36](36-art-collectibles-laboratory.md); no new mechanics or production engine approval.
+
+## v037 follow-up acceptance boundary
+The original PR20 audit remains open for actual-device feel, timing, artwork and cue fidelity. PR22 merged; final Combat Alpha and Mobile WASM success is historical evidence recorded in [35](35-recording-corrections.md). Q382–401 add shared artwork, ground reticle, real-engine Combat Laboratory and Artwork Laboratory under FR-094–095/T76–77. Use actual fixture/commands, event IDs, playback instrumentation and diagnostic exports to investigate outstanding feedback; old synthetic demonstration frames are not valid laboratory evidence. Full gallery redraw, v037 runtime tests and device acceptance remain open. See [36](36-art-collectibles-laboratory.md), [37](37-v037-documentation-audit.md).

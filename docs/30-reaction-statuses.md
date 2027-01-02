@@ -10,7 +10,10 @@ See [source ownership](33-source-ownership.md) for current implementation paths,
 See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, single-tap Pass into discard (End Round confirms), superseding Q376. The v037 approved design is in [36](36-art-collectibles-laboratory.md); no new mechanics or production engine approval.
 
 Q386 C: reaction artwork uses individually animated vector components, visual identities in [reaction art](ui-concepts/combat/statuses/reaction-art-v037.svg). No change to application, consumption, damage or persistent status rules.
+
+## v037 reaction preview and execution
+Q386 layered vector illustration uses actual reaction identity and independently animated parts; resulting persistent status art remains distinct. Artwork Laboratory previews use the same supported renderer. In Combat Laboratory use validated actor statuses and actual commands for instantaneous reactions; no mock events, fake damage or additional RNG while stepping. See [36](36-art-collectibles-laboratory.md) and T76–77.

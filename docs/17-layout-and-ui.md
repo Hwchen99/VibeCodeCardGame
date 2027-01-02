@@ -168,7 +168,7 @@ Q340 equal action geometry; Q341/Q344 landscape equipment right of HP, horizonta
 ## Current modular ownership and visual trace
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
 
-## RAID-UI-26 attack selection and deliberate Pass (Q374–376)
+## Historical RAID-UI-26 attack selection and deliberate Pass (Q374–376; extra tap superseded by v036)
 Attack selected cards stay raised with element border unchanged and numbered ordering; no yellow selection outline/glow/background. Preserve separate accessible keyboard focus and temporary combo activation glow. First Pass tap arms confirmation, label Confirm Pass; proposed 2-second expiry, second deliberate tap enters discard selection (not OS double-click), cancel on card/target change, Attack/Clear, phase exit/reload. Keep selected card instance IDs and raised position; replace attack order numbers with red ×, no automatic discard. Adjust freely, including frozen cards per existing discard rules. End Round only if <=5 retained; selected cards returned to draw bottom according to existing engine rules. No save/pile mutation on first or second Pass tap. Stable action sizing and orientation parity; instant/reduced motion respected. Earlier clearing-selection proposal superseded. FR-092/T74. See [storyboard](ui-concepts/combat/cards/pass-confirm-v035.svg).
 
 ## v0.3.6 recording correction
@@ -192,3 +192,6 @@ Q394 D: selectable laboratory stepping granularity (Action / Card or enemy attac
 Q395 D: laboratory unified inspector with synchronized Combat, Presentation, Performance and Timeline views; see 36.
 
 Q396–401: adaptive lab sidebar/mobile drawer/clean raid, tuning and profiles, RNG controls, diagnostic export and shared artwork preview mode. See 36 and gallery; layout illustrative.
+
+## Current v037 layout and reference precedence
+The approved [art and laboratories design](36-art-collectibles-laboratory.md) supersedes older concept art showing generic collectible glyphs, head/enclosing target rings, or animated ordinary collectibles; retain historical layout geometry only where still approved. Target indication is one stationary ground reticle at feet/avatar bottom, independent of moving art, HP and statuses. Shared inspection spans all collectible categories, preserving their real identity and discovery. Lab sidebar/mobile drawer/clean mode mount shared raid UI; live tuning/profiles and diagnostic tools remain lab-only. See [gallery](ui-concepts/README.md) for current concepts and historical/reference boundaries; no runtime or device acceptance implied.

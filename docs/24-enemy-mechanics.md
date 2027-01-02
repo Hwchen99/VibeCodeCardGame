@@ -22,10 +22,13 @@ Owner concept associated with Rusty Pipe/Broken Pipe (Q302–305). Tier, encount
 Enemies ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, single-tap Pass into discard (End Round confirms), superseding Q376. The v037 approved design is in [36](36-art-collectibles-laboratory.md); no new mechanics or production engine approval.
 
 ## Q382–385 art and laboratory design
 Q385 D: elite and boss classes receive distinct outline treatment; normal enemies use base art. Recognizable character silhouettes and selective colour. Ground reticle at feet/bottom of avatar remains stationary independently of art motion. Shared collectible inspection in Encyclopaedia; no combat changes.
 
 Q390 D: shared zombie breathing plus occasional archetype-specific decorative idle movements. No mechanical effect; distinct from actual action profiles. Frozen/dead actors do not idle; target reticle and HUD remain stationary.
+
+## v037 enemy art and test fixtures
+Use actual archetype/instance identities, adaptive outlined artwork and category-specific cues, not inferred Legendary status. Q390 idle remains subordinate to actual actions; stationary ground reticle and HUD. Each lab actor has independently validated initial HP and supported statuses. Actual commands determine attacks and reactions. See [36](36-art-collectibles-laboratory.md).

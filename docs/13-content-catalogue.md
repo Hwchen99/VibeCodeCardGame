@@ -59,5 +59,8 @@ GEAR-012 Drawer Pen: [gear register](15-gear.md), [Drawer Zombie](27-boss-zombie
 See [source ownership](33-source-ownership.md) for current implementation paths, gallery categories and verification. Existing approved content and deferred mechanics remain unchanged.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Shared artwork and laboratory catalogue routing
+Each content entry retains its existing stable ID, owning register, actual availability and approved classification. Q382–401 establish one shared art/inspection system and an Artwork Laboratory across weapons, gear, cards, sets, zombies, statuses and reactions; use real registry entries and renderers, not a parallel catalogue. Preserve hidden/discovery rules in normal play. Do not add placeholder rarity, upgrade thresholds, item effects or content to populate the lab. See [36](36-art-collectibles-laboratory.md).
