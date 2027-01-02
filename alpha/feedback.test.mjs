@@ -33,3 +33,8 @@ test('T68 haptic toggle, cooldown, hidden document and stop',()=>{
   assert.equal(h.pulse([8,110,6],true),true);h.stop();assert.deepEqual(calls,[35,[8,110,6],0]);
  }finally{for(const [name,d] of [['document',oldDoc],['navigator',oldNav]])if(d)Object.defineProperty(globalThis,name,d);else delete globalThis[name]}
 });
+
+test('haptic diagnostics distinguish missing API, disabled, rejected and accepted',()=>{
+ const old=Object.getOwnPropertyDescriptor(globalThis,'navigator'),doc=Object.getOwnPropertyDescriptor(globalThis,'document');
+ try{Object.defineProperty(globalThis,'document',{configurable:true,value:{hidden:false}});Object.defineProperty(globalThis,'navigator',{configurable:true,value:{}});const h=new HapticSystem();assert.equal(h.diagnostic(false),'disabled');assert.equal(h.diagnostic(true),'unsupported');navigator.vibrate=()=>false;assert.equal(h.diagnostic(true),'rejected');navigator.vibrate=()=>true;assert.equal(h.diagnostic(true),'accepted')}finally{for(const [k,v] of [['navigator',old],['document',doc]])if(v)Object.defineProperty(globalThis,k,v);else delete globalThis[k]}
+});
