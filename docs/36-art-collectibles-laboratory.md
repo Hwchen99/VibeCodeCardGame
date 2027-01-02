@@ -16,3 +16,6 @@ Use size-aware stroke weights for the same vector artwork across inventory, raid
 
 ## Q388 lighting and depth hierarchy
 Ordinary artwork uses recognizable outlined silhouettes and interior contour details with minimal fill, not generic glyphs. Selective element/upgrade/class colours remain independent. Only Legendary collectibles or top-upgraded cards receive hybrid material rendering: light/shadow surfaces, selective highlights and material-specific detail. Preserve top-upgrade Ice snowfall in addition to enhanced rendering. Elite/boss classification alone does not imply Legendary shading. Exact milestones/palette remain TBD; no rarity or upgrade mechanic introduced.
+
+## Q389 idle treatment
+Zombie idle motion is subtle and separate from actual combat actions. Collectible artwork does not idle animate; Legendary and top-upgraded cards may have ambient glow only. Q383 static upgrade outline glow and Q324 specific Ice snowfall remain distinct prior approvals. Shared inspection tilt/shine/parallax and actual activation motion unchanged. Reduced motion and instant modes suppress decorative motion.
