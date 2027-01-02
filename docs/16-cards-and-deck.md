@@ -55,3 +55,6 @@ Cards ownership, current code paths, related visual references and verification 
 
 ## Q375–376 Pass transfer refinement
 Attack picks become the initial discard picks on confirmed Pass; retain identity and raised position, change numeric badges to red ×. User can adjust before End Round. Two deliberate taps (proposed 2-second confirmation window) prevent accidental conversion. Neither tap spends, discards or advances the round. Existing five-card retain limit, bottom-of-draw discard order and finite deck rules unchanged. RAID-UI-26/FR-092/T74. This supersedes clearing attack selections on Pass.
+
+## v0.3.6 recording correction
+Q377–380: Physical remains a high-base-damage card category, +50% versus equivalent elemental base at equal rank. Original committed elements determine combo. Future gear/upgrade effect-specific conversion/additional damage/debuffs; Q381 pending. Pass directly enters discard selection with selected IDs; End Round is the confirmation. Supersedes Q376 extra tap.
