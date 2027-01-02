@@ -197,3 +197,5 @@ body.raid-defeated #combat,body.raid-defeated #raidheader{filter:grayscale(.9);o
 @keyframes defeat-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 #haptic-result{display:block;font-size:11px;color:#ccc}
 @media(prefers-reduced-motion:reduce){.defeat-animate{animation:none}}
+
+.gear-transfer{position:fixed;z-index:16;width:8px;height:8px;border-radius:50%;background:#ffe4a2;box-shadow:0 0 8px 3px #eac16f;pointer-events:none}.gear-active-label{font-weight:900!important;font-size:clamp(12px,3vw,19px)!important;color:#ffe1a0!important;text-shadow:0 1px 3px #000,0 0 5px #bd8735;z-index:10;pointer-events:none}
