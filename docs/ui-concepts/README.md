@@ -236,3 +236,6 @@ Ordinary minimal-fill outline; upgraded outline colour/glow independent; Legenda
 
 ## Q389 idle treatment
 Existing [artwork hierarchy](inventory/artwork-depth-v037.svg) remains the static reference. Ordinary collectibles do not idle animate; premium ambient glow only, with prior Q383 static outline glow and Q324 specific Ice snowfall retained. Zombie idle motion leaves HUD/ground reticle stationary. No new static image required for timing-only clarification; actual motion acceptance pending. Full gallery reconciliation remains open.
+
+## Q390 zombie idle motion
+Existing [enemy action storyboard](combat/enemies/enemy-actions.svg) remains the actual attack reference, not an idle sequence. Shared subtle breathing and occasional character-specific idle gestures are motion-only additions; keep ground reticle and HUD stationary. No new static illustration required for cadence; full artwork/ground-reticle gallery reconciliation remains open.
