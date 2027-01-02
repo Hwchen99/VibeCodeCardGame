@@ -50,3 +50,6 @@ Combat and currency units remain whole BigInt; v1 saves unchanged. Q305 supersed
 
 ## Offline module regression correction
 Combat Alpha run 53215965544 proved `ReferenceError: applyStatus is not defined` in the offline HTML: manual import stripping removed an alias and collapsed module scopes. Replace concatenation with pinned esbuild 0.25.12 IIFE bundling; retain original TypeScript module exports and v1 saves. Add `alpha/offline-bundle.test.mjs` for executable six-reaction and round parity, keep browser smoke for actual HTML. Fresh CI and device acceptance pending.
+
+## Current owner playtest correction
+PR20 merged; v0.3.5 corrective feature branch in preparation. See [playtest correction register](../docs/34-playtest-corrections.md). Existing audit stays open, no new PR or verified deployment yet.

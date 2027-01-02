@@ -52,3 +52,6 @@ Before ending round, select unplayed cards to discard rather than retain. Unsele
 
 ## Implementation navigation (PR20)
 Cards ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
+
+## Q375–376 Pass transfer refinement
+Attack picks become the initial discard picks on confirmed Pass; retain identity and raised position, change numeric badges to red ×. User can adjust before End Round. Two deliberate taps (proposed 2-second confirmation window) prevent accidental conversion. Neither tap spends, discards or advances the round. Existing five-card retain limit, bottom-of-draw discard order and finite deck rules unchanged. RAID-UI-26/FR-092/T74. This supersedes clearing attack selections on Pass.

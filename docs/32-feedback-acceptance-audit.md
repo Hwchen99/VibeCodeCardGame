@@ -22,3 +22,6 @@ Run 53179484644 at head 1368859f2381962818b1b42828b6ad81d77589cca950bf43fc09e7a5
 
 ## Offline module regression correction
 Combat Alpha run 53215965544 proved `ReferenceError: applyStatus is not defined` in the offline HTML: manual import stripping removed an alias and collapsed module scopes. Replace concatenation with pinned esbuild 0.25.12 IIFE bundling; retain original TypeScript module exports and v1 saves. Add `alpha/offline-bundle.test.mjs` for executable six-reaction and round parity, keep browser smoke for actual HTML. Fresh CI and device acceptance pending.
+
+## v0.3.5 owner playtest corrections
+See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.

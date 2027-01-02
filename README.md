@@ -58,3 +58,6 @@ Next: PR20 corrective combat feedback and modularization acceptance; Android dev
 
 ## Current development scope
 PR #20 corrective Combat Alpha feedback and modularization; the combat engine entry point is `alpha/combat/combat-engine.ts`, not a whole-game engine. See [source ownership map](docs/33-source-ownership.md) and [open acceptance audit](docs/32-feedback-acceptance-audit.md). Future progression, inventory, economy, world and generation implementations are not authorized by this refactor. Code ownership is declared in [.github/CODEOWNERS](.github/CODEOWNERS).
+
+## Current owner playtest correction
+PR20 merged; v0.3.5 corrective feature branch in preparation. See [playtest correction register](docs/34-playtest-corrections.md). Existing audit stays open, no new PR or verified deployment yet.

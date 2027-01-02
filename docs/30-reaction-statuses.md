@@ -5,3 +5,6 @@ Automatic reactions consume matching equal quantities of elemental stacks, oldes
 
 ## Modular ownership navigation
 See [source ownership](33-source-ownership.md) for current implementation paths, gallery categories and verification. Existing approved content and deferred mechanics remain unchanged.
+
+## v0.3.5 owner playtest corrections
+See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.

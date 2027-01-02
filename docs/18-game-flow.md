@@ -30,3 +30,6 @@ Named enemy records are owned by [Normal](25-normal-zombies.md), [Elite](26-elit
 
 ## Implementation navigation (PR20)
 Raid and future progression ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
+
+## v0.3.5 owner playtest corrections
+See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.

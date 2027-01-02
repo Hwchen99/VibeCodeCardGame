@@ -150,3 +150,9 @@ PR20 corrective audit: [Q340–373 implementation and verification gaps](32-feed
 
 ## Current modular ownership and visual trace
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
+
+## v0.3.5 corrective trace
+FR-089/T71: restore actual severity shake, clean fast execution and per-instance connected equipment feedback (existing FR-078/084).
+FR-090/T72: actual reaction ingredient/result icon choreography, correct persistent counts, no fake events (FR-085).
+FR-091/T73: haptic diagnostic, significant impact/heartbeat cleanup, terminal defeat presentation and existing Casual/Classic rules (FR-086/087).
+FR-092/T74: raised-only attack selection, confirmed Pass transfers selected IDs into discard, adjustable until End Round, timeout/cancellation and no premature state mutation (FR-081/083). Exact confirmation interval proposed. See 34; no visual/device acceptance claimed.

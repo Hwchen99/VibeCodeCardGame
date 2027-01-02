@@ -177,3 +177,51 @@ body.instant .wave-breathe{animation:none!important}
 body[data-quality=low] .reaction-fx,body[data-quality=low] .impact-cluster{filter:none}
 .playerhp{position:relative}.playerhp .impact-cluster{top:100%;transform:translate(-50%,0)}
 @media(max-height:420px){.impact-entry[data-lane=direct],.impact-entry[data-lane=execute]{font-size:29px}.impact-entry.impact-heavy{font-size:36px!important}.impact-entry[data-lane=reaction-damage]{font-size:19px}.impact-entry[data-lane=reaction]{font-size:10px}}
+
+/* v0.3.5 owner playtest corrections */
+body.inraid #combat .hand .card.selected:not(.discard-pick){outline:none;border-color:var(--element,#777);box-shadow:none;background:#101010}
+body.inraid #combat .hand .card.selected:focus-visible{outline:2px dashed #eee;outline-offset:2px}
+.execution-slash{position:absolute;left:50%;top:42%;width:95%;height:3px;background:#fff5e9;box-shadow:0 0 9px #ffb99a;z-index:9;pointer-events:none}
+.impact-cluster [data-lane=execute]{grid-column:2;grid-row:3;font-size:clamp(19px,4vw,32px)}
+.impact-cluster [data-lane=reaction]{display:flex;align-items:center;gap:4px;min-height:22px}
+.reaction-ingredients,.reaction-result{display:inline-flex;align-items:center;gap:2px;transform-origin:center}
+.reaction-ingredients svg,.reaction-result svg{width:19px;height:19px;display:block}
+.reaction-result b{font-size:11px}
+.reaction-ingredients [data-element=Fire]{color:#e67c60}.reaction-ingredients [data-element=Electric]{color:#e9cc59}.reaction-ingredients [data-element=Ice]{color:#78cbd9}.reaction-ingredients [data-element=Water]{color:#6f9be0}
+.reaction-plus{font-size:10px}
+body.raid-defeated #combat,body.raid-defeated #raidheader{filter:grayscale(.9);opacity:.58}
+.defeat-dialog{border:1px solid #8a4444;text-align:center;min-width:min(300px,90vw)}
+.defeat-summary{display:grid;justify-items:center;gap:8px;padding:8px;color:#ddd}
+.defeat-summary svg{width:52px;height:52px;color:#b96666}.defeat-summary strong{font-size:25px;font-variant-numeric:tabular-nums}
+.defeat-actions{justify-content:center}.defeat-animate{animation:defeat-enter .28s ease-out}
+@keyframes defeat-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+#haptic-result{display:block;font-size:11px;color:#ccc}
+@media(prefers-reduced-motion:reduce){.defeat-animate{animation:none}}
+
+.gear-transfer{position:fixed;z-index:16;width:8px;height:8px;border-radius:50%;background:#ffe4a2;box-shadow:0 0 8px 3px #eac16f;pointer-events:none}.gear-active-label{font-weight:900!important;font-size:clamp(12px,3vw,19px)!important;color:#ffe1a0!important;text-shadow:0 1px 3px #000,0 0 5px #bd8735;z-index:10;pointer-events:none}
+
+/* Measured impact lanes: staggered anchor positions, never grid rows. */
+#combat .impact-cluster,#raidheader .impact-cluster{display:block;position:absolute;width:100%;height:clamp(88px,24dvh,175px);max-width:none;left:50%;top:45%;transform:translate(-50%,-50%);overflow:visible}
+#raidheader .impact-cluster{top:100%;width:clamp(110px,24vw,190px);transform:translate(-50%,0)}
+.impact-cluster .impact-entry{position:absolute;display:block;width:max-content;max-width:none;white-space:nowrap;translate:-50% -50%;scale:var(--lane-scale,1);transform-origin:center;line-height:1}
+.impact-cluster .impact-entry[data-lane=gear]{white-space:nowrap;font-size:clamp(10px,2vw,14px)}
+.impact-cluster .impact-entry[data-lane=reaction]{display:flex;align-items:center;gap:2px}
+.impact-cluster .reaction-ingredients,.impact-cluster .reaction-result{display:inline-flex}
+.impact-cluster .reaction-result{position:absolute;left:50%;top:50%;translate:-50% -50%}
+.enemy-art{position:relative}
+body.inraid #combat .enemy-wrap .enemy-art .element-layers{position:absolute;inset:0;pointer-events:none;z-index:2}
+body.inraid #combat .enemy-wrap .enemy-art .element-layer{position:absolute;inset:0;width:100%;height:100%;filter:none;opacity:var(--layer-opacity);overflow:visible;stroke-width:1.7}
+body.inraid #combat .enemy-art .layer-Fire{color:#ff9254;animation:ember-rise 1.2s ease-in-out infinite}
+body.inraid #combat .enemy-art .layer-Fire circle{fill:#ff9254!important;stroke:#ffb16c!important;stroke-width:.5!important}
+body.inraid #combat .enemy-art .layer-Electric{color:#f5db64;animation:spark-pulse .85s steps(2,end) infinite}
+body.inraid #combat .enemy-art .layer-Ice{color:#a9e5ff}
+body.inraid #combat .enemy-art .layer-Water{color:#6db1f4;animation:drip-layer 1.6s ease-in-out infinite}
+body.inraid #combat .enemy-art .layer-Water path{fill:#6db1f433!important}
+body.inraid #combat .enemy-art .layer-Frozen{color:#b8e9ff}
+body.inraid #combat .enemy-art .layer-Frozen path{fill:#79c9ef18!important}
+@keyframes ember-rise{50%{transform:translateY(-4px);opacity:calc(var(--layer-opacity)*.72)}}
+@keyframes spark-pulse{50%{opacity:calc(var(--layer-opacity)*.45)}}
+@keyframes drip-layer{50%{transform:translateY(3px);opacity:calc(var(--layer-opacity)*.7)}}
+body[data-quality=low] .element-layer,body.instant .element-layer{animation:none!important}
+@media(prefers-reduced-motion:reduce){.element-layer{animation:none!important}}
+#pass.pass-armed{background:#eac16f;color:#101010;border-color:#eac16f;font-weight:800}
