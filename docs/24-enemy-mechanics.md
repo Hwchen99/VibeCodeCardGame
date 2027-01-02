@@ -27,3 +27,5 @@ See [recording correction register](35-recording-corrections.md) for current fee
 
 ## Q382–385 art and laboratory design
 Q385 D: elite and boss classes receive distinct outline treatment; normal enemies use base art. Recognizable character silhouettes and selective colour. Ground reticle at feet/bottom of avatar remains stationary independently of art motion. Shared collectible inspection in Encyclopaedia; no combat changes.
+
+Q390 D: shared zombie breathing plus occasional archetype-specific decorative idle movements. No mechanical effect; distinct from actual action profiles. Frozen/dead actors do not idle; target reticle and HUD remain stationary.
