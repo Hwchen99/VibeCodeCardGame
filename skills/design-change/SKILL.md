@@ -12,3 +12,6 @@ Read AGENTS.md, docs/07-decisions.md, docs/08-governance.md and owning spec. Use
 
 ## Modular ownership navigation
 Use docs/33-source-ownership.md for current code and subsystem gallery paths. Update relevant visual references, requirements, tests and ownership with any changed approved design.
+
+## Incremental owner design record
+During grilling, commit accepted decisions and affected visual references immediately before asking next question. Preserve previous approved effects (including Q324 snowfall); no re-asking. Keep branch in preparation until owner requests PR, then actually create it.
