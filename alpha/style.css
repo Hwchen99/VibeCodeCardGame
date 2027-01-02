@@ -177,3 +177,23 @@ body.instant .wave-breathe{animation:none!important}
 body[data-quality=low] .reaction-fx,body[data-quality=low] .impact-cluster{filter:none}
 .playerhp{position:relative}.playerhp .impact-cluster{top:100%;transform:translate(-50%,0)}
 @media(max-height:420px){.impact-entry[data-lane=direct],.impact-entry[data-lane=execute]{font-size:29px}.impact-entry.impact-heavy{font-size:36px!important}.impact-entry[data-lane=reaction-damage]{font-size:19px}.impact-entry[data-lane=reaction]{font-size:10px}}
+
+/* v0.3.5 owner playtest corrections */
+body.inraid #combat .hand .card.selected:not(.discard-pick){outline:none;border-color:var(--element,#777);box-shadow:none;background:#101010}
+body.inraid #combat .hand .card.selected:focus-visible{outline:2px dashed #eee;outline-offset:2px}
+.execution-slash{position:absolute;left:50%;top:42%;width:95%;height:3px;background:#fff5e9;box-shadow:0 0 9px #ffb99a;z-index:9;pointer-events:none}
+.impact-cluster [data-lane=execute]{grid-column:2;grid-row:3;font-size:clamp(19px,4vw,32px)}
+.impact-cluster [data-lane=reaction]{display:flex;align-items:center;gap:4px;min-height:22px}
+.reaction-ingredients,.reaction-result{display:inline-flex;align-items:center;gap:2px;transform-origin:center}
+.reaction-ingredients svg,.reaction-result svg{width:19px;height:19px;display:block}
+.reaction-result b{font-size:11px}
+.reaction-ingredients [data-element=Fire]{color:#e67c60}.reaction-ingredients [data-element=Electric]{color:#e9cc59}.reaction-ingredients [data-element=Ice]{color:#78cbd9}.reaction-ingredients [data-element=Water]{color:#6f9be0}
+.reaction-plus{font-size:10px}
+body.raid-defeated #combat,body.raid-defeated #raidheader{filter:grayscale(.9);opacity:.58}
+.defeat-dialog{border:1px solid #8a4444;text-align:center;min-width:min(300px,90vw)}
+.defeat-summary{display:grid;justify-items:center;gap:8px;padding:8px;color:#ddd}
+.defeat-summary svg{width:52px;height:52px;color:#b96666}.defeat-summary strong{font-size:25px;font-variant-numeric:tabular-nums}
+.defeat-actions{justify-content:center}.defeat-animate{animation:defeat-enter .28s ease-out}
+@keyframes defeat-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+#haptic-result{display:block;font-size:11px;color:#ccc}
+@media(prefers-reduced-motion:reduce){.defeat-animate{animation:none}}
