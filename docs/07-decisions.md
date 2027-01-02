@@ -402,3 +402,5 @@ Q388 A with D exception accepted: ordinary collectible and character art uses pu
 Q389 C with owner clarification: zombies may have subtle idle movement; ordinary collectibles remain static, Legendary collectibles and top-upgraded cards receive ambient glow only, not idle artwork movement. Preserve Q383 upgraded gear subtle outline glow as a static upgrade cue and Q324 top-upgrade Ice snowfall as the previously approved specific cosmetic exception; no new ambient animated effects. Interaction/actual combat activation animations remain. Q390 next unused.
 
 Q390 D accepted: shared subtle zombie breathing with occasional character-specific idle movement; idle is not an attack, reaction or status event. Ground reticle, HP, name and status indicators stationary. Q391 next unused.
+
+Q391 D accepted: Combat Laboratory accessible through Safehouse Settings → Developer Tools and a standalone testing webpage, both sharing one implementation and real combat/presentation systems. No live raid progression mutation. Q392 next unused.
