@@ -578,5 +578,40 @@
     "key": "Combat.RecordedStats",
     "text": "Recorded: {0} damage · {1} defeated · {2} reactions",
     "maxChars": 100
+  },
+  {
+    "key": "Settings.TestHaptics",
+    "text": "Test vibration",
+    "maxChars": 32
+  },
+  {
+    "key": "Settings.HapticDisabled",
+    "text": "Combat vibration is disabled.",
+    "maxChars": 80
+  },
+  {
+    "key": "Settings.HapticUnsupported",
+    "text": "This browser does not expose vibration.",
+    "maxChars": 80
+  },
+  {
+    "key": "Settings.HapticAccepted",
+    "text": "Request accepted. Did your phone vibrate?",
+    "maxChars": 80
+  },
+  {
+    "key": "Settings.HapticRejected",
+    "text": "Vibration request rejected by browser.",
+    "maxChars": 80
+  },
+  {
+    "key": "Combat.DefeatTitle",
+    "text": "RAID FAILED",
+    "maxChars": 32
+  },
+  {
+    "key": "Combat.DefeatBody",
+    "text": "Your health reached zero.",
+    "maxChars": 64
   }
 ]
