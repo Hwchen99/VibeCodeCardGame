@@ -36,12 +36,13 @@ try{
  // Corrective feedback regression: real engine reaction plus direct damage must coexist.
  let fx=start({...defaultSetup(),scenario:'solo',gear:['GEAR-003'],weapon:'WPN-002'});
  const {cardById}=await import('./dist/content.js');
- const fire=fx.hand.find(id=>cardById(id).elements.includes('Fire'));
+ const fire=fx.setup.deck.find(id=>cardById(id).elements.length===1&&cardById(id).elements[0]==='Fire');
+ fx.hand=[fire];fx.draw=fx.setup.deck.filter(id=>id!==fire);fx.spent=[];
  assert(fire!==undefined);fx.enemies[0].hp=1000n;fx.enemies[0].max=1000n;fx.enemies[0].status.stacks.Electric=3;fx.enemies[0].status.order=['Electric'];
- const expected=attack(fx,[{card:fire,target:'a'}]);
+ const expected=attack(fx,[{card:fire,target:'a'}]);assert(expected.events.some(e=>e.kind==='reaction'&&e.reactionName==='Overload'),'fixture must actually trigger Overload');
  await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='1';p.quality='high';p.haptics=true;localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(fx));
- await page.reload();await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
- await page.locator('.reaction-fx[data-reaction="Overload"] svg path').waitFor({state:'attached'});assert.equal(await page.locator('.reaction-ingredients svg').count(),2);assert.equal(await page.locator('.reaction-result svg').count(),1);
+ await page.reload();assert.equal(await page.locator('#speed').inputValue(),'1');await page.evaluate(()=>{window.__reactionAnimations=[];const original=Element.prototype.animate;Element.prototype.animate=function(frames,options){const a=original.call(this,frames,options);if(this.classList.contains('reaction-fx'))window.__reactionAnimations.push({name:this.dataset.reaction,paths:this.querySelectorAll('svg path').length,duration:a.effect.getTiming().duration});return a}});await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
+ await page.locator('.reaction-result svg').waitFor({state:'attached'});assert.equal(await page.locator('.reaction-ingredients svg').count(),2);assert.equal(await page.locator('.reaction-result svg').count(),1);assert.deepEqual(await page.evaluate(()=>window.__reactionAnimations),[{name:'Overload',paths:1,duration:340}]);
  await page.locator('.impact-cluster [data-lane="reaction-damage"]').waitFor();
  await page.locator('.impact-cluster [data-lane="direct"]').waitFor();assert.equal(await page.locator('.impact-cluster').evaluate(el=>getComputedStyle(el).display),'block');assert.equal(await page.locator('.impact-entry[data-collision="overflow"]').count(),0);
  assert.equal(await page.locator('.impact-cluster [data-lane="reaction-damage"]').count(),1);
