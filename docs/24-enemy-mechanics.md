@@ -24,3 +24,6 @@ Enemies ownership, current code paths, related visual references and verificatio
 
 ## Current baseline: v0.3.6 / PR22
 See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
+
+## Q382–385 art and laboratory design
+Q385 D: elite and boss classes receive distinct outline treatment; normal enemies use base art. Recognizable character silhouettes and selective colour. Ground reticle at feet/bottom of avatar remains stationary independently of art motion. Shared collectible inspection in Encyclopaedia; no combat changes.
