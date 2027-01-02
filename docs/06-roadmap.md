@@ -30,3 +30,7 @@ M2 next gate: post-v0.3 presentation refinement and localization infrastructure 
 
 ## Current M2 gate (supersedes historical next-task entries)
 PR20 corrective feedback fidelity and scoped combat module migration: see 32 and 33. Complete Q340–373 acceptance before M3, including actual device review. Future full-game engines/systems are not implementation scope; production stack approval still pending.
+
+
+## Current baseline: v0.3.6 / PR22
+Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
