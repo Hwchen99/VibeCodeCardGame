@@ -212,3 +212,9 @@ Existing attack, status, header, combo and reward storyboards cover visual inten
 
 ## PR20 fidelity correction
 Existing approved reaction-identities, damage-typography, impact-cluster and attack-impact SVGs remain the target, not revised to match deficient runtime. See [acceptance audit](../32-feedback-acceptance-audit.md). Actual screenshots and device comparison outstanding.
+
+## v0.3.5 owner playtest corrections
+![Confirmed Pass preserves selected cards](combat/cards/pass-confirm-v035.svg)
+Q374–376: raised attack picks retain elemental borders, first Pass arms confirmation, second converts same picks to red ×. Proposed 2s window, End Round commits discard. Supersedes earlier selection-clearing proposal.
+![Player defeat sequence](presentation/feedback/player-defeat-v035.svg)
+Actual fatal impact, 0 HP and terminal dialog; Casual Retry only, instant bypass. Existing [attack impact](combat/attack-impact-v034.svg), [execution](combat/enemies/defeat-v034.svg), [reaction identities](combat/statuses/reaction-identities-v034.svg), [status transformation](combat/statuses/status-intensity-v034.svg), [gear choreography](combat/equipment/card-gear-choreography.svg) and [Arrh9 example](combat/equipment/arrh9-feedback-v034.svg) remain the approved visual targets, not redrawn to match defective runtime. Haptic diagnostic is capability text, not proof of physical vibration. See [correction register](../34-playtest-corrections.md).
