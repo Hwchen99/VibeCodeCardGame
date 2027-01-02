@@ -19,3 +19,6 @@ Ordinary artwork uses recognizable outlined silhouettes and interior contour det
 
 ## Q389 idle treatment
 Zombie idle motion is subtle and separate from actual combat actions. Collectible artwork does not idle animate; Legendary and top-upgraded cards may have ambient glow only. Q383 static upgrade outline glow and Q324 specific Ice snowfall remain distinct prior approvals. Shared inspection tilt/shine/parallax and actual activation motion unchanged. Reduced motion and instant modes suppress decorative motion.
+
+## Q390 zombie idle choreography
+Shared gentle breathing plus occasional archetype-specific idle gestures. Proposed examples: Kitchen adjusts cleaver, Leaky drips, Faulty briefly glitches. These are decorative, not actual attacks or elemental applications. Suspend idle during actual attack, impact, execution, death, Frozen, instant/reduced motion or background suspension; resume only for living eligible actors. Separate avatar motion from ground reticle/HUD. Exact cadence and intensity tunable.
