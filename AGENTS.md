@@ -94,3 +94,6 @@ Owner requests fixing post-PR20 feedback regressions and documenting everything.
 
 ## v0.3.6 recording correction
 Owner authorizes v036 recording corrections and Q377–380 Physical +50% base balance; remove redundant Pass confirmation, preserve discard picks. Q381 and concrete conversion/upgrade mechanics remain deferred. Review all owning docs and SVGs, .mjs suites, create PR after branch preparation, monitor exact head CI and correct failures; no merge/deploy.
+
+## Incremental owner design record
+Owner requires each grill answer recorded in owning specs, decision register, requirements/tests and affected gallery visuals before asking next question. Q382–385 accepted; preserve Q324 top-upgrade Ice snowfall (threshold TBD). Design branch docs/v037-art-laboratory; no runtime authorization yet. Prepare branch before PR; explicit create PR request must actually create it. Q381 pending, next new Q386.
