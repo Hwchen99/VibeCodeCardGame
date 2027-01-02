@@ -52,3 +52,6 @@ Combat engine is the experimental simulation facade at `alpha/combat/combat-engi
 
 ## Current baseline: v0.3.6 / PR22
 Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+
+## Q382–385 art and laboratory design
+Design Q382–385 and owner laboratory request: plan shared collectible renderer and art asset registry separate from simulation, and isolated laboratory fixture/controller using actual combat commands and shared raid playback, no synthetic events or progress writes. See 36. No empty runtime modules or implementation yet.
