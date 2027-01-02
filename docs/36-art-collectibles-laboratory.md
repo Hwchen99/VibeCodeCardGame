@@ -13,3 +13,6 @@ Q386 C: independently animated layered vector artwork for all reactions. Distinc
 
 ## Q387 adaptive outline thickness
 Use size-aware stroke weights for the same vector artwork across inventory, raid, deck and inspection. Strengthen outer contour at small sizes and simplify subpixel detail; retain finer interior strokes at larger sizes. Keep upgrade glow/colour and enemy class cues independent. Exact stroke thresholds are proposed tuning, not approved fixed values.
+
+## Q388 lighting and depth hierarchy
+Ordinary artwork uses recognizable outlined silhouettes and interior contour details with minimal fill, not generic glyphs. Selective element/upgrade/class colours remain independent. Only Legendary collectibles or top-upgraded cards receive hybrid material rendering: light/shadow surfaces, selective highlights and material-specific detail. Preserve top-upgrade Ice snowfall in addition to enhanced rendering. Elite/boss classification alone does not imply Legendary shading. Exact milestones/palette remain TBD; no rarity or upgrade mechanic introduced.
