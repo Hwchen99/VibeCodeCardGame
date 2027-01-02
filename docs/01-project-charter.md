@@ -17,5 +17,8 @@ Complete run playable; browser and desktop share rules; identical seed and actio
 KISS, data-driven systems, no needless complexity. Public repository; license and engine pending. No schedule/budget commitment. Owner reviews design baseline, engine selection, vertical slice and release readiness.
 
 
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## v0.3.7 experimental quality scope
+The approved artwork and isolated diagnostic laboratory increment supports M2 presentation quality and reproducible testing, not new player progression, commerce, accounts or production engine scope. See [design](36-art-collectibles-laboratory.md) and [review](23-pre-cook-review.md). No implementation/release authorization implied.

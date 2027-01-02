@@ -34,5 +34,8 @@ See [pre-cook review](23-pre-cook-review.md), UI-SPEC-001, AV-001 and LOC-SPEC-0
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Next authorized-design increment: v0.3.7 (implementation authorization pending)
+Use [36](36-art-collectibles-laboratory.md), Q382–401 and FR-094–095/T76–77. Proposed dependency order: (1) audit existing assets/rendering, actual engine/playback and baseline tests; (2) shared collectible/art/status/reaction rendering and stationary ground reticle; (3) isolated real-engine fixtures, controlled RNG and deterministic replay with both entry points; (4) step controls, actual timeline/inspector, tuning profiles and diagnostic exports; (5) shared Artwork Laboratory; (6) complete gallery reconciliation, localization, offline/browser/device acceptance and full documentation review. Each stage preserves current mechanics, normal raid behavior, exact whole numbers and v1 saves. No fabricated effects, duplicate engine or live progression writes. Prepare the complete branch before PR. No additional speculative grilling or runtime changes without owner authorization. See [pre-cook review](23-pre-cook-review.md).

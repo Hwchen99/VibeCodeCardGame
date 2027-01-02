@@ -168,8 +168,30 @@ Q340 equal action geometry; Q341/Q344 landscape equipment right of HP, horizonta
 ## Current modular ownership and visual trace
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
 
-## RAID-UI-26 attack selection and deliberate Pass (Q374–376)
+## Historical RAID-UI-26 attack selection and deliberate Pass (Q374–376; extra tap superseded by v036)
 Attack selected cards stay raised with element border unchanged and numbered ordering; no yellow selection outline/glow/background. Preserve separate accessible keyboard focus and temporary combo activation glow. First Pass tap arms confirmation, label Confirm Pass; proposed 2-second expiry, second deliberate tap enters discard selection (not OS double-click), cancel on card/target change, Attack/Clear, phase exit/reload. Keep selected card instance IDs and raised position; replace attack order numbers with red ×, no automatic discard. Adjust freely, including frozen cards per existing discard rules. End Round only if <=5 retained; selected cards returned to draw bottom according to existing engine rules. No save/pile mutation on first or second Pass tap. Stable action sizing and orientation parity; instant/reduced motion respected. Earlier clearing-selection proposal superseded. FR-092/T74. See [storyboard](ui-concepts/combat/cards/pass-confirm-v035.svg).
 
 ## v0.3.6 recording correction
 v036: single Pass tap converts attack selection into discard selection; End Round confirms, retain limit unchanged. Remove extra confirmation Q376. Live qualifying combo glyphs and base-to-combo subtotal excluding gear/reactions; brighten selected cards on strengthening, remove icons when broken. Growing wave arrival plus small breathing HUD text. Existing split-art/counter/wave and selection concepts remain target.
+
+## Q382–385 art and laboratory design
+Q382–385: recognizable outlined object/character art with selective colour; upgraded gear outline + subtle glow, upgraded cards only receive upgrade outline while elemental identity stays readable; Q324 top-upgrade Ice snowfall remains required. Elite/boss outline treatment only; exact palette TBD. Replace head/portrait target ring with stationary ground reticle at feet/bottom of avatar. Shared collectible inspection for cards, weapons, gear, sets and normal/elite/boss zombies; same tilt, reflection, parallax, spring return; category-specific details and discovery restrictions. See 36 and gallery.
+
+Q387 D: same art asset across surfaces, size-aware outline weight and detail visibility. No change to layout dimensions, element identity, upgrade/class colours or target reticle.
+
+Q388: ordinary collectibles and characters minimal-fill outline rendering; Legendary collectibles or top-upgraded cards gain material shading and highlights. Same asset framework and adaptive stroke; preserve actual discovery/upgrade data, element cues and Q324 snowfall.
+
+Q389: idle collectible art static; Legendary or top-upgraded card ambient glow only. Existing upgrade outline glow and Ice snowfall retained as distinct cues. Zombie idle movement does not move HP, target reticle or status indicators.
+
+Q391 D: expose Combat Laboratory through Safehouse Settings Developer Tools and a standalone webpage; shared interface and implementation. Keep normal raid controls/navigation unchanged, preserve safehouse state on return.
+
+Q392–393 D: laboratory preset/custom fixture editor with independent player/enemy status selectors and normal/auto/step/pause/resume/restart/replay controls. See 36; exact layout illustrative.
+
+Q394 D: selectable laboratory stepping granularity (Action / Card or enemy attack / Event / Presentation); see 36.
+
+Q395 D: laboratory unified inspector with synchronized Combat, Presentation, Performance and Timeline views; see 36.
+
+Q396–401: adaptive lab sidebar/mobile drawer/clean raid, tuning and profiles, RNG controls, diagnostic export and shared artwork preview mode. See 36 and gallery; layout illustrative.
+
+## Current v037 layout and reference precedence
+The approved [art and laboratories design](36-art-collectibles-laboratory.md) supersedes older concept art showing generic collectible glyphs, head/enclosing target rings, or animated ordinary collectibles; retain historical layout geometry only where still approved. Target indication is one stationary ground reticle at feet/avatar bottom, independent of moving art, HP and statuses. Shared inspection spans all collectible categories, preserving their real identity and discovery. Lab sidebar/mobile drawer/clean mode mount shared raid UI; live tuning/profiles and diagnostic tools remain lab-only. See [gallery](ui-concepts/README.md) for current concepts and historical/reference boundaries; no runtime or device acceptance implied.

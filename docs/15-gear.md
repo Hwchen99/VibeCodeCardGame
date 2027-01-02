@@ -243,5 +243,8 @@ Equipment ownership, current code paths, related visual references and verificat
 See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+## Current baseline: v0.3.6 / merged PR22
+See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, single-tap Pass into editable discard selection (End Round confirms), final PR22 checks and outstanding device acceptance. Q381 deferred; no new conversion gear or upgrade engine authorized.
+
+## v037 shared artwork and laboratory boundary
+Q382–401 in [art and laboratory design](36-art-collectibles-laboratory.md) apply to gear art, inspection and preview using actual content IDs, discovery and supported treatments. Do not invent rarity, upgrade thresholds, gear effects or new acquisition logic from appearance. The Artwork Laboratory previews shared assets and supported inspection paths; actual Combat Laboratory fixtures reuse the combat engine and remain isolated from live rewards, discovery and progression. See [shared equipment mechanics](21-equipment-mechanics.md), [requirements](03-requirements.md) and [test plan](05-test-plan.md). Design only; implementation requires explicit owner authorization.

@@ -9,5 +9,8 @@ Owner concept Q167/Q170: transforms frying pans into pots. Tier: Elite. Final na
 See [source ownership](33-source-ownership.md) for current implementation paths, gallery categories and verification. Existing approved content and deferred mechanics remain unchanged.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, single-tap Pass into discard (End Round confirms), superseding Q376. The v037 approved design is in [36](36-art-collectibles-laboratory.md); no new mechanics or production engine approval.
+
+## v037 presentation boundary
+Elite outline cue is independent of upgrade/element/premium treatments. Elite class alone does not imply Legendary shading or mechanical bonuses. Use shared adaptive art, inspection, stationary ground reticle and idle rules; no new effects or fixture-derived balance. See [24](24-enemy-mechanics.md) and [36](36-art-collectibles-laboratory.md).

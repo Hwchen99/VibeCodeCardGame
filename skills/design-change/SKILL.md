@@ -12,3 +12,9 @@ Read AGENTS.md, docs/07-decisions.md, docs/08-governance.md and owning spec. Use
 
 ## Modular ownership navigation
 Use docs/33-source-ownership.md for current code and subsystem gallery paths. Update relevant visual references, requirements, tests and ownership with any changed approved design.
+
+## Incremental owner design record
+During grilling, commit accepted decisions and affected visual references before asking the next batch. Preserve previous approved effects (including Q324 snowfall); no re-asking. Keep branch in preparation until owner requests PR, then actually create it.
+
+## Current design and full-document reconciliation
+Use the actual feature branch, not stale main, to recover the last accepted decision. Q382–401 cross-cutting art/lab design belongs in docs/36-art-collectibles-laboratory.md. Ask batches of five or six genuine unresolved questions only if needed; record approved answers before the next batch. At implementation/PR or owner-requested full audit, enumerate every tracked Markdown file and inspect each for impact, reconcile active/historical statements, update affected files and gallery, and record unchanged dispositions. See AGENTS.md and docs/08-governance.md. No implementation authorization inferred.

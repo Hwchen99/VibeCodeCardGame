@@ -31,5 +31,8 @@ CI run 52725484647: checkout, native Rust unit tests, WASM and TypeScript builds
 Disposition: promising feasibility evidence; production stack approval pending owner decision. Next: explicit combo/damage fixtures and event playback, further mobile testing. Do not claim full combat conformance.
 
 
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Relationship to v037
+This historical feasibility spike remains separate from the planned shared Combat Laboratory; its small fixture scope and device results do not establish laboratory or production engine acceptance. The v037 standalone laboratory requires separate offline/mobile and actual-device verification under T77; see [36](36-art-collectibles-laboratory.md).

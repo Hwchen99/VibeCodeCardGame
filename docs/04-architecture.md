@@ -50,5 +50,17 @@ Owner requests replacing the growing monolithic experimental engine with distinc
 Combat engine is the experimental simulation facade at `alpha/combat/combat-engine.ts`, not the whole-game engine. Physical module paths and spec ownership: [source ownership map](33-source-ownership.md). A future top-level game coordinator and progression/economy/inventory/world/generation subsystems remain design-only. Current partial extraction is not a completed architecture migration; damage, raid and persistence still reside in combat facade and UI remains partly monolithic.
 
 
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Current baseline: v0.3.6 / merged PR22
+See [v0.3.6 correction register](35-recording-corrections.md) for merged PR22 and final checks; device acceptance remains pending. Q377–380 Physical balance retained; single-tap Pass enters editable discard selection, End Round confirms (Q376 extra confirmation superseded). Q381 deferred; no new conversion gear, upgrade engine or save schema authorized.
+
+## Q382–385 art and laboratory design
+Design Q382–385 and owner laboratory request: plan shared collectible renderer and art asset registry separate from simulation, and isolated laboratory fixture/controller using actual combat commands and shared raid playback, no synthetic events or progress writes. See 36. No empty runtime modules or implementation yet.
+
+Q391 D: two entry points to one laboratory composition root, importing existing combat facade and shared presentation. Standalone build must use same source modules, not copied logic. Isolate live persistence and progression side effects.
+
+Q392–393: validated actor-specific initial status fixtures and deterministic seed/command replay; separate playback controls from simulation mutation. See 36; no runtime authorization.
+
+Q396–401: isolate lab presentation profiles, controlled RNG and diagnostic exports from live gameplay; use injected lab-only RNG inputs through real rules, actual shared presentation/assets and measured instrumentation. See 36. No runtime authorization.
+
+## Current v037 architecture boundary (Q382–401)
+The [art and laboratory design](36-art-collectibles-laboratory.md) is authoritative for the shared collectible renderer, adaptive artwork, ground reticle, isolated actual-engine laboratory, replay and stepping, inspector, tuning and diagnostic profiles. Lab entry points share one composition root and actual presentation modules. Lab fixtures, controlled RNG, profile edits and exports are isolated from live progression and persistence; no invented combat outcomes, duplicated simulator or synthetic event playback. Design only; Q402 unused, explicit implementation authorization required. See [source ownership](33-source-ownership.md), [pre-cook gate](23-pre-cook-review.md) and [requirements](03-requirements.md).

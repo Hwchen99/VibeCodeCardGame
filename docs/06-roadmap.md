@@ -24,13 +24,16 @@ No dates or budget committed. Dependency-ordered gates.
 | R09 Unlicensed code/assets | Medium/high | Owner selects license; provenance |
 | R10 Hidden intent unfairness | Medium/medium | Playtest feedback and safeguards |
 
-Next: Q121–130 accepted; M1 mobile-first feasibility spike approved for testing only. See docs/09-mobile-spike.md. Remaining production balance and stack approval pending.
+Historical next task: Q121–130 accepted; M1 mobile-first feasibility spike approved for testing only. See docs/09-mobile-spike.md. Remaining production balance and stack approval pending.
 
-M2 next gate: post-v0.3 presentation refinement and localization infrastructure (FR-059–064/T40–45), after documentation review and explicit owner authorization. Critical-HP breathing BGM belongs to future music work. Actual-device acceptance, full production discovery/shop/campaign and engine approval remain separate gates.
+Historical M2 gate: post-v0.3 presentation refinement and localization infrastructure (FR-059–064/T40–45), after documentation review and explicit owner authorization. Critical-HP breathing BGM belongs to future music work. Actual-device acceptance, full production discovery/shop/campaign and engine approval remain separate gates.
 
-## Current M2 gate (supersedes historical next-task entries)
+## Historical M2 corrective gate (PR20; acceptance obligations retained)
 PR20 corrective feedback fidelity and scoped combat module migration: see 32 and 33. Complete Q340–373 acceptance before M3, including actual device review. Future full-game engines/systems are not implementation scope; production stack approval still pending.
 
 
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Current M2 increment — v0.3.7
+Approved design Q382–401 / FR-094–095 / T76–77. On explicit implementation authorization: establish shared art/renderer and ground reticle; build isolated real-engine laboratory and actual event/playback controls; add tuning, profiles, diagnostics and artwork workspace; reconcile all gallery references and run regression/device gates. Stage the complete feature branch before PR. M3 remains gated by M2 acceptance, not by more speculative grilling. Q381, exact premium milestone/palette, production engine/Android device acceptance and future progression remain deferred; tuning choices may be reviewed in the lab. See [pre-cook review](23-pre-cook-review.md) and [audit](37-v037-documentation-audit.md).

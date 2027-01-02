@@ -48,3 +48,6 @@ Use docs 28–31 for category and eligibility; specify exactly which status cate
 
 ## Modular ownership navigation
 Use docs/33-source-ownership.md for current code and subsystem gallery paths. Update relevant visual references, requirements, tests and ownership with any changed approved design.
+
+## Shared artwork and complete documentation impact
+For v037, route cross-category artwork/inspection/laboratory rules to docs/36-art-collectibles-laboratory.md. Use actual IDs, discovery and supported classification; do not invent rarity or milestones from art. For each increment or requested full reconciliation, follow the repository-wide Markdown inventory/impact gate in AGENTS.md; update affected content, catalogue, shared rules, requirements/tests, gallery and evidence before delivery.

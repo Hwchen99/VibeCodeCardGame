@@ -11,3 +11,6 @@ Authoritative gameplay values remain in docs, not duplicated in skill files.
 
 ## Modular ownership navigation
 Use docs/33-source-ownership.md for current code and subsystem gallery paths. Update relevant visual references, requirements, tests and ownership with any changed approved design.
+
+## Repository-wide documentation gate
+All skills follow the mandatory tracked-Markdown inventory and impact review in AGENTS.md and docs/08-governance.md. Include root, hidden directories, Alpha, numbered docs, gallery index and skills; record updated/unaffected files and historical/superseded statements in the current audit. Verify the actual feature branch and PR/test evidence before delivery.

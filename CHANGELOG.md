@@ -46,5 +46,10 @@ Rename experimental engine to combat-engine and group combat, shared, and feedba
 Owner device feedback after merged PR20: restore shake, Katana execution, reaction icons, stronger connected gear activation, no redundant yellow selected-card outline, vibration diagnostic (Firefox/Chrome no physical vibration reported), terminal defeat presentation. Q374–376: raised-only selection and two-tap Pass with selected cards carried into discard. Documentation and visual trace 34; implementation partial, tests/device acceptance outstanding. No new balance or save rules.
 
 
-## Current baseline: v0.3.6 / PR22
-Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](docs/35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](docs/35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](docs/36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Planned — v0.3.7 art direction and laboratory (documentation only)
+- Q382–401: shared outline art, premium/static collectible hierarchy, fixed ground reticle, six layered reaction artworks, zombie idle motion, real-engine Combat Laboratory and shared Artwork Laboratory.
+- FR-094–095/T76–77; isolated fixtures, deterministic replay, stepped playback, actual instrumentation, lab-only tuning/RNG and diagnostic exports.
+- Repository-wide documentation and gallery-reference reconciliation; see [audit](docs/37-v037-documentation-audit.md) and [design](docs/36-art-collectibles-laboratory.md). No runtime implementation, v037 test execution, release or device acceptance claimed.

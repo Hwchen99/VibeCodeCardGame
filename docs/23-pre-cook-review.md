@@ -1,7 +1,7 @@
-# Pre-cook review: post-v0.3 refinement
+# Pre-cook review: historical refinements and current v0.3.7 gate
 ID REVIEW-001 | Revision 0.1 | 2026-12-31 | Documentation review; implementation not authorized
 
-## Baseline and review scope
+## Historical baseline and review scope (PR14–15)
 PR #14 merged bf67bca7c7df9ecaed0b3873b81bab97e8e8fa1e12d71a3c91f475604234db6c. Final PR Combat Alpha 52782120409 and Mobile WASM spike 52782120451 succeeded. Owner provided portrait/landscape screenshots and feedback; not complete actual-device acceptance. PR #15 is design-only. Reviewed README, AGENTS, charter, GDD, requirements, architecture, test plan, roadmap, decision register, governance, AV, engine comparison, M2 plan, catalogue, item registers, cards, UI, flow, economy, combat, equipment rules, localization, UI gallery, contribution guide, changelog, Alpha README and selected current code. Review focused on next increment and cross-document consistency, not exhaustive proof of all historical decisions, every item variant or all production requirements.
 
 ## Confirmed implementation scope (after owner authorization)
@@ -24,10 +24,10 @@ PR #14 merged bf67bca7c7df9ecaed0b3873b81bab97e8e8fa1e12d71a3c91f475604234db6c. 
 - Existing discovery, economy and campaign are experimental/incomplete. Keep out of scope except approved navigation and localization changes. Preserve reward payout and popup.
 - Critical-HP breathing BGM is future music scope; exact timing and lost-HP trail remain visual proposals. Freeze target distinction and classification of heavy tick/reaction damage remain open presentation refinements, not blockers for approved ordinary/critical cases.
 
-## Before coding
+## Historical PR15 pre-cook gate
 Merge/review PR #15 and obtain explicit owner authorization. Read owning specifications and current code, confirm branch state, add regression fixtures and test exact event data/scroll behavior. Implement in coherent small increments; run engine, build/offline, browser viewport and localization checks. Inspect actual device and reduced motion/audio where feasible; report unrun checks, no deployment or device claim from CI alone. Do not change production engine, balance, save contract or hidden discovery rules without approval. Q292 next unused.
 
-## Next increment after merged PR17 (2027-01-01)
+## Historical increment after merged PR17 (2027-01-01)
 Q317–319 / FR-072–075 / T54–57 replace the historical next-increment list above for current planning. Scope: reorder gear during select and retain, phase-relevant controls, stronger incoming and distinct defensive feedback, common enemy HP baseline and single target outline. Inspect current reorder validation (select-only), render gating, target marker CSS and structured event metadata before changes. Preserve exact whole-number arithmetic, v1 saves, hammer/radio/pipe progression and earnings. Incoming medium cutoff, audio timbre and exact animation timing require tuning, not new mechanics. Avoidance demo is visual only; no actual dodge/intangible mechanics approved. Actual device and new tests pending. Documentation only, wait for explicit cook authorization. Q320 next unused.
 
 ## Enemy attack motion addition (Q320)
@@ -45,5 +45,8 @@ Audit repository-wide active terminology across docs, skills, Alpha engine, UI, 
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, single-tap Pass into discard (End Round confirms), superseding Q376. The v037 approved design is in [36](36-art-collectibles-laboratory.md); no new mechanics or production engine approval.
+
+## Current pre-cook gate — v0.3.7
+Q382–401 accepted; no mandatory design questions remain. PR22 merged 2027-01-02; final Combat Alpha run 53243756347 and Mobile WASM run 53243756273 succeeded at head 943d23f10b76059b6db2f130081385acfc56b423deea2d067638b3a3f4b3fe56. Historical runtime evidence, not v037 acceptance. On explicit cook authorization, implement FR-094–095/T76–77 per [36](36-art-collectibles-laboratory.md) and [M2 plan](12-combat-implementation-plan.md); inspect renderer/assets, event/command/RNG paths, playback and persistence first. Preserve mechanics, v1 saves, single-tap Pass and discovery/reward isolation. Complete affected SVGs, automated regression and device gates. Exact palette, upgrade milestone and timing remain TBD/tunable; no invented progression. Q381 deferred, Q402 unused. Full Markdown review: [37](37-v037-documentation-audit.md). Documentation only; no PR, implementation, merge or deploy requested.

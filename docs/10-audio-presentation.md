@@ -165,3 +165,19 @@ Restore severity-dependent whole-screen shake synchronized with actual heavy/cri
 
 ## v0.3.6 recording correction
 v036 recording correction: accelerating counter with stronger final squash and synchronized impact, distinct critical/overkill/reaction/execute typography, execution clipped split artwork and fast 110ms slash, larger growing wave announcement and slide-in, selection combo icon and actual base-to-combo direct subtotal preview excluding equipment/reactions. Shorter overlapping gear and reaction presentation delays; no event arithmetic changes except approved Physical card baseline. Proposed timing tunable; no claim of complete timeline refactor or device acceptance.
+
+## Q382–385 art and laboratory design
+Q382–385: art is not a generic UI icon; strong silhouette, internal details, selective colour. Preserve meaningful animated parts and actual reaction/impact choreography. Upgrade colour and subtle glow on gear art outline; upgraded cards only, preserve element colour separately. Q324 highest-upgrade Ice snowfall reaffirmed, milestone TBD because upgrades unbounded. Elite/boss class outline only, normal base outline. Ground reticle independent of hit motion. Shared collectible inspection effects across all categories.
+
+Q386 C: independently animated vector layers for Overload combustion/arcs/sparks, Thermal Shock heat distortion and frost fracture, Shatter faceted shards, Steam vapour lobes/wisps, Electrocution branching arcs, Deep Freeze growing crystals. Use actual events only; no damage for non-damaging reactions. Keep persistent status art distinct, speed/reduced motion/quality respected, decorative layers capped and target readable.
+
+Q387 D: adapt artwork outline weight to rendered size; maintain recognizable silhouette at small scale, finer interior details in inspection. Do not thicken status or targeting layers as a side effect.
+
+Q388: baseline minimal-fill outline art; hybrid shaded/highlighted material treatment only for Legendary collectibles or top-upgraded cards. Preserve element/upgrade/class outline colours and bounded local status/reaction effects; top-upgrade Ice snowfall unchanged. Reaction artwork Q386 remains independently layered and is not reclassified as collectible rarity art.
+
+Q389: subtle zombie idle motion only; collectible artwork static while idle, premium ambient glow only. Keep static upgrade outline glow Q383 and specific top-upgrade Ice snowfall Q324 separate. Actual inspection/activation feedback unchanged; idle must never resemble an attack.
+
+Q390 D: shared subtle breathing plus sparse character-specific idle gestures, subordinate to actual combat feedback. Idle must not generate combat events, damage, reaction, haptic or attack audio cues. Pause during attack/impact/death/Frozen and reduced motion/instant; ground reticle and indicators stationary.
+
+## v037 presentation instrumentation and tuning (Q393–401)
+Laboratory uses actual shared playback, art, audio and haptics; action/card/event/presentation-stage stepping and synchronized event inspector preserve event causality. Record real timing, frame duration, FPS and supported cue outcomes, not fabricated physical vibration evidence. Lab-only parameter tuning and profiles may compare current defaults; no automatic baseline change. Preserve speed, instant/reduced-motion, bounded layers, rate budgets, actual event attribution and independent toggles. Artwork preview uses the same actual supported animation paths; see [36](36-art-collectibles-laboratory.md), T76–77. No runtime implementation yet.

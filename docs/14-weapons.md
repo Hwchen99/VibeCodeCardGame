@@ -83,5 +83,8 @@ Equipment ownership, current code paths, related visual references and verificat
 Current Alpha threshold inclusive <=15% after actual direct damage to surviving target, equipped active Katana. Current Drawer boss fixture immune; implementation uses boss flag, while production design specifies selected boss resistance, so per-archetype resistance remains a tracked future discrepancy, not authorized balance change. Actual execution distinct from direct lethal hit. Fast clean slash, immediate numeral, no ordinary count-up or delayed gear ceremony (Q351); T71 covers real qualifying target and presentation, threshold, disabled weapon, resistance and direct lethal. Owner reports passive feels absent; cause of specific encounter not confirmed.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## v037 weapon presentation
+All weapon illustrations follow the shared recognizable outline asset/inspection rules in [36](36-art-collectibles-laboratory.md), Q382–390; sizes and eligible premium treatments derive from actual item data, not invented rarity. Preview supported weapon art and effects in the Artwork Laboratory; actual triggers, execution and counter behavior remain in this register and 21/20. No new weapons, acquisition rules or mechanics approved.

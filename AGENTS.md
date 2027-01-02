@@ -2,7 +2,7 @@
 Revision 0.8 | 2026-12-30 | Owner: repository maintainer
 
 ## Start every session
-1. Read README.md, docs/07-decisions.md, docs/03-requirements.md and docs/06-roadmap.md.
+1. Verify the active feature branch and read README.md, docs/07-decisions.md, docs/03-requirements.md, docs/06-roadmap.md and the current audit (docs/37-v037-documentation-audit.md).
 2. Read the GDD index, relevant item registers and subsystem specifications (docs/14–21), audio specification if applicable, catalogue and architecture; inspect current repository state. Never assume it is empty.
 3. Identify the next approved task. Ask the owner about blocking design choices; do not silently finalize gameplay.
 4. Make small, testable changes linked to requirement IDs. Update decisions, requirements, tests and documentation together.
@@ -24,7 +24,7 @@ Do not choose an engine without owner approval. Separate simulation, content, UI
 ## Workflow
 Use feature branches and PRs after initial documentation baseline; prefer conventional commits. Record each product decision in its owning subsystem specification and index it in the decision register. Weapon and gear item details belong in registers 14 and 15; general rules in 21. Catalogue 13 indexes those items and holds other content until dedicated registers exist. Always use the structured item record in content-intake skill; do not invent prices or flavour approval. Avoid duplicate authoritative rules; cross-link instead. Record architectural changes in ADRs. Reconcile requirements and tests before implementing changed rules. Definition of done: requirement trace, tests and evidence, current docs, review of save compatibility and platform impact. No engine or license approved yet.
 
-## Next task
+## Historical next task (Q141/M2)
 Q141 Android feasibility: CI build passed (run 52738073602); actual device installation, offline play, saves and audio remain unverified. Production engine approval pending owner decision. Experimental M2 demo may proceed before final engine approval; execute M2 plan (docs/12-combat-implementation-plan.md). Q134–291 are indexed in docs/07-decisions.md and owned by subsystem docs. Experimental TypeScript Combat Alpha approved under Q280–284; provisional numerical balance delegated, not general rule changes. Q285 Arrh9 eligibility approved. Prioritize Combat Alpha implementation and executable test suite; next design question Q292 only when needed for a blocker or playtest feedback. Do not assume approval of new proposals. Keep original browser lab available. Maintain PR workflow and do not claim unverified tests.
 
 ## Next playtest increment
@@ -94,3 +94,20 @@ Owner requests fixing post-PR20 feedback regressions and documenting everything.
 
 ## v0.3.6 recording correction
 Owner authorizes v036 recording corrections and Q377–380 Physical +50% base balance; remove redundant Pass confirmation, preserve discard picks. Q381 and concrete conversion/upgrade mechanics remain deferred. Review all owning docs and SVGs, .mjs suites, create PR after branch preparation, monitor exact head CI and correct failures; no merge/deploy.
+
+## Incremental owner design record
+Owner requires each grill answer recorded in owning specs, decision register, requirements/tests and affected gallery visuals before asking next question. Q382–385 accepted; preserve Q324 top-upgrade Ice snowfall (threshold TBD). Design branch docs/v037-art-laboratory; no runtime authorization yet. Prepare branch before PR; explicit create PR request must actually create it. Q381 pending, next new Q386.
+
+Q386–393 accepted on docs/v037-art-laboratory; see 36 and decision register. Q394 next unused; Q381 deferred. Continue incremental documentation/gallery updates; no runtime authorization.
+
+Q394 D accepted; Q395 next unused. Documentation only.
+
+Q395 D accepted; Q396 next unused. Owner requests batches of five or six unresolved design questions, recording confirmed answers before next batch. Documentation only.
+
+Q396–401 all D accepted; Q402 next unused if a genuine blocker remains. Owner asks readiness for cooking; design documentation only until explicit implementation authorization. Preserve FR-094–095/T76–77, prepare full branch before PR.
+
+## Mandatory repository-wide documentation gate (owner, 2027-01-02)
+Before each implementation increment/PR or requested full documentation review, enumerate and inspect every tracked Markdown file (including hidden directories, root, alpha, docs and skills). Work from the exact feature branch and verify PR/CI facts at exact heads. Update every affected file, classify unchanged files with reason, reconcile stale active baseline/next-task statements, authoritative rules, requirements, tests, source ownership, glossary, gallery and changelog. Review all affected SVGs; identify historical/superseded concepts and remaining redraws. Validate links and record actual verification or unrun checks. No blind duplication or rewriting history. Keep the audit record current (docs/37-v037-documentation-audit.md). During grilling record each accepted batch before asking the next; only ask genuine blockers.
+
+## Current task — v0.3.7 design baseline (supersedes historical next tasks)
+PR22 v0.3.6 merged 2027-01-02; one-tap Pass enters discard selection, End Round commits. Q382–401 accepted; use docs/36-art-collectibles-laboratory.md, FR-094–095/T76–77 and docs/37-v037-documentation-audit.md. Q381 deferred; Q402 unused and no mandatory design question remains. Design branch docs/v037-art-laboratory. Owner requested repository-wide documentation reconciliation, not runtime implementation. Wait for explicit cooking authorization; prepare full feature branch before opening PR. No merge, deploy, production engine, new mechanics or save-schema authorization.

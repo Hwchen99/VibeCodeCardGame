@@ -17,3 +17,6 @@ Read docs/33-source-ownership.md for scoped module ownership; reconcile all affe
 
 ## CI queue discipline
 Finish and review the branch before creating a PR; multiple logical commits are allowed. For corrections on an open PR, stage fixes from the exact head and fast-forward it once, without force or unrelated changes. Do not manually dispatch duplicate workflows.
+
+## Mandatory whole-repository documentation review
+Before coding and again before PR, inventory all tracked Markdown files from the exact feature branch (including root, hidden paths, Alpha, specs, gallery index and skills). Inspect each for impact; update all affected files and record explicit unchanged reasons, current baseline, requirement/test trace, gallery status, source ownership, changelog and exact evidence. Check links and existing documentation tests; do not claim unrun checks or SVG/device acceptance. For v037 use docs/36-art-collectibles-laboratory.md and the pre-cook/audit gate; preserve real engine and lab isolation, no fake events or new gameplay rules. Wait for explicit owner authorization.

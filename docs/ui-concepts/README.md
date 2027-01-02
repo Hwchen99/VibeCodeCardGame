@@ -1,5 +1,5 @@
 # UI concept references
-Design reference revision 2027-01-02. Original SVG wireframes reconstructed from chat layout concepts; not exact exports of ChatGPT interactive widgets. Values and exact dimensions illustrative. Authoritative requirements: [UI specification](../17-layout-and-ui.md), [cards](../16-cards-and-deck.md), [audio/feedback](../10-audio-presentation.md). Static design references only; PR18 v0.3.3 merged. Illustrations show approved design intent, not screenshots or verification of the runtime.
+Design reference revision 2027-01-02. Original SVG wireframes reconstructed from chat layout concepts; not exact exports of ChatGPT interactive widgets. Values and exact dimensions illustrative. Authoritative requirements: [UI specification](../17-layout-and-ui.md), [cards](../16-cards-and-deck.md), [audio/feedback](../10-audio-presentation.md). Static design references only; PR22 v0.3.6 merged. v037 Q382–401 approved design, not implemented. Illustrations show approved design intent, not screenshots or verification of the runtime.
 
 
 ## Browse by subsystem
@@ -50,6 +50,19 @@ Design reference revision 2027-01-02. Original SVG wireframes reconstructed from
 - [player-feedback](presentation/feedback/player-feedback.svg)
 - [defensive-feedback](presentation/feedback/defensive-feedback.svg)
 - [clean-status-layers-v034](presentation/feedback/clean-status-layers-v034.svg)
+
+### v037 laboratory
+- [entry-points-v037](presentation/laboratory/entry-points-v037.svg)
+- [fixture-editor-v037](presentation/laboratory/fixture-editor-v037.svg)
+- [inspector-v037](presentation/laboratory/inspector-v037.svg)
+- [workspace-v037](presentation/laboratory/workspace-v037.svg)
+
+### v037 art and targeting
+- [reaction-art-v037](combat/statuses/reaction-art-v037.svg)
+- [adaptive-outlines-v037](inventory/adaptive-outlines-v037.svg)
+- [artwork-depth-v037](inventory/artwork-depth-v037.svg)
+- [ground-reticle-v037](presentation/raid/ground-reticle-v037.svg)
+- [shared-collectibles-v037](inventory/shared-collectibles-v037.svg)
 
 ### progression
 - [victory-discovery-v034](progression/victory-discovery-v034.svg)
@@ -114,7 +127,7 @@ Select discards, keep at most five; End round only when valid. Sort equipped gea
 ## Enemy action motion (Q320–321, Q325–326, Q328; AV-004)
 ![Enemy motions](combat/enemies/enemy-actions.svg)
 
-Static rest/anticipation/impact frames; return to rest afterwards. Kitchen swing, Leaky splash, Faulty glitch/discharge, Drawer slam/thrust. Missing profiles use local shake; frozen/skipped/dead enemies do not attack. Names, bars and target outline remain still. See registers 24–27.
+Static rest/anticipation/impact frames; return to rest afterwards. Kitchen swing, Leaky splash, Faulty glitch/discharge, Drawer slam/thrust. Missing profiles use local shake; frozen/skipped/dead enemies do not attack. Names and bars remain still; v037 replaces the historical target outline with a stationary ground reticle. See registers 24–27.
 
 ## Card launch and gear feedback (Q322–323; AV-005/006, RAID-UI-23)
 ![Card and gear choreography](combat/equipment/card-gear-choreography.svg)
@@ -221,3 +234,57 @@ Actual fatal impact, 0 HP and terminal dialog; Casual Retry only, instant bypass
 
 ## v036 recording correction
 Existing [attack rhythm](combat/attack-impact-v034.svg), [impact cluster](combat/impact-cluster-v034.svg), [damage typography](combat/damage-typography-v034.svg), [reaction identities](combat/statuses/reaction-identities-v034.svg), [layered statuses](presentation/feedback/clean-status-layers-v034.svg), [equipment choreography](combat/equipment/card-gear-choreography.svg) and [enemy defeat](combat/enemies/defeat-v034.svg) remain authoritative. New [selection and wave](combat/cards/selection-wave-v036.svg) supersedes extra Pass confirmation in pass-confirm-v035. New [impact rhythm](combat/impact-rhythm-v036.svg) clarifies final accent and clipped execution art. These are concepts, not runtime evidence.
+
+## Q386 reaction artwork
+![Layered vector reaction artwork](combat/statuses/reaction-art-v037.svg)
+Supersedes generic glyph art in reaction-identities-v034 as the artwork target. All six use independent vector components; no frame-by-frame requirement. Static concept, not final production assets or runtime proof.
+
+## Q387 adaptive outlines
+![Same artwork at three scales](inventory/adaptive-outlines-v037.svg)
+Size-dependent contour emphasis and internal detail, independent of upgrade colour. Stroke weights illustrative, not production values. Remaining gallery redesign open.
+
+## Q388 artwork lighting hierarchy
+![Ordinary outlines and premium depth](inventory/artwork-depth-v037.svg)
+Ordinary minimal-fill outline; upgraded outline colour/glow independent; Legendary or top-upgraded cards gain material shading/highlights, with Q324 Ice snowfall retained. Colours illustrative, no thresholds or finite upgrade cap approved. This supersedes filled ordinary artwork examples in earlier references; remaining gallery reconciliation outstanding.
+
+## Q389 idle treatment
+Existing [artwork hierarchy](inventory/artwork-depth-v037.svg) remains the static reference. Ordinary collectibles do not idle animate; premium ambient glow only, with prior Q383 static outline glow and Q324 specific Ice snowfall retained. Zombie idle motion leaves HUD/ground reticle stationary. No new static image required for timing-only clarification; actual motion acceptance pending. Full gallery reconciliation remains open.
+
+## Q390 zombie idle motion
+Existing [enemy action storyboard](combat/enemies/enemy-actions.svg) remains the actual attack reference, not an idle sequence. Shared subtle breathing and occasional character-specific idle gestures are motion-only additions; keep ground reticle and HUD stationary. No new static illustration required for cadence; full artwork/ground-reticle gallery reconciliation remains open.
+
+## Q391 laboratory entry points
+![Shared laboratory entry points](presentation/laboratory/entry-points-v037.svg)
+Developer Tools and standalone webpage share one real-engine laboratory controller and raid presentation. No live progression writes. Navigation concept only; full laboratory interface and gallery reconciliation remain open.
+
+## Q392–393 laboratory fixture and execution controls
+![Fixture editor and playback controls](presentation/laboratory/fixture-editor-v037.svg)
+Illustrative preset/custom fixture controls, independent actor status selection and actual-engine playback controls. Exact layout and step granularity TBD; not runtime evidence.
+
+Q394: fixture-editor-v037 includes selectable stepping granularity; controls illustrative, no runtime evidence.
+
+## Q395 laboratory inspector
+![Unified laboratory inspector](presentation/laboratory/inspector-v037.svg)
+Illustrative synchronized views of actual combat and presentation evidence, with measured performance and event timeline. Values/layout illustrative, not runtime measurements.
+
+## Q396–401 laboratory workspace
+![Adaptive workspace and artwork laboratory](presentation/laboratory/workspace-v037.svg)
+Illustrative wide sidebar, mobile drawer and clean raid modes; tuning/profile/RNG/export controls and shared artwork previews. Exact layout, tuning bounds and runtime evidence pending.
+
+## Current v037 reference precedence and reconciliation (Q382–401)
+The [v037 specification](../36-art-collectibles-laboratory.md) is authoritative. New v037 drawings are concept references only. Earlier SVGs retain approved layout, gesture and event choreography only to the extent consistent with current specs; their ordinary filled/generic artwork and head/enclosing target markers are superseded. Do not copy those obsolete details into runtime. All seven existing v037 SVGs are indexed above/below; the following two references clarify the cross-cutting ground-reticle and shared collectible contract.
+
+![Ground target reticle independent of avatar motion](presentation/raid/ground-reticle-v037.svg)
+One reticle beneath the selected avatar, stationary while artwork moves; HUD remains aligned. No enclosing/head target ring. Static concept, exact geometry/colour TBD.
+
+![Shared collectible inspection and render contract](inventory/shared-collectibles-v037.svg)
+Same renderer/asset identity across categories; actual content/discovery metadata selects applicable treatment. Ordinary artwork static; actual interaction motion, premium depth/glow, upgrade outline and Q324 Ice snowfall are distinct. Diagram only, not final production illustration.
+
+### Historical gallery disposition
+- Raid layouts/header/drawer: preserve approved current geometry and navigation; earlier wave bars, head/enclosing markers and old art superseded. Ground-reticle reference above controls targeting.
+- Safehouse, deck and Encyclopaedia: preserve current navigation, deck membership and inspection mechanics; generic collectible glyphs and ordinary filled art superseded by shared renderer/art direction.
+- Combat feedback, hit sequence, attack/impact/defeat, gear and status diagrams: preserve actual event choreography, timing/attribution and layout subject to later decisions. Q386 replaces generic reaction art; Q389–390 and ground marker rules apply across moving avatars.
+- Pass confirmation storyboard is historical; selection-wave-v036 is current for single-tap Pass and End Round confirmation. Legacy defensive/avoidance concepts do not authorize unsupported mechanics.
+- v037 laboratory drawings: current illustrative interface/architecture only. No standalone page, real assets, motion tests or measured performance established by these SVGs.
+
+Full production artwork redraw and all affected historical SVG artwork reconciliation remain implementation work. Do not treat a gallery index audit as finished artwork or actual device acceptance. See [37](../37-v037-documentation-audit.md).

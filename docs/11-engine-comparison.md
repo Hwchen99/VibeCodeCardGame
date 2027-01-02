@@ -7,5 +7,8 @@ Benchmark: three alternating trials of 200 deterministic short raids, includes s
 Deployment: same GitHub Pages workflow; new page compare.html, original index.html retained. Record device/browser, actual build SHA, results, subjective audio preference. No claim of successful deployment or tests until evidence.
 
 
-## Current baseline: v0.3.6 / PR22
-See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+## Runtime baseline: v0.3.6 / PR22 (merged)
+PR22 merged on 2027-01-02. [Recording correction register](35-recording-corrections.md) owns v036 evidence: Q377–380 and single-tap Pass into discard (End Round confirms), superseding Q376. Prior notes remain historical; v037 approved design is in [36](36-art-collectibles-laboratory.md). No new mechanics or production engine approval.
+
+## Distinction from v037 laboratories
+The engine comparison is a historical feasibility spike; it is not the v037 Combat or Artwork Laboratory. The latter share actual Alpha engine/presentation and asset paths, with isolated fixtures and deterministic diagnostics. Do not infer production engine selection, comparative performance or current-device acceptance from the new design. See [36](36-art-collectibles-laboratory.md) and T77.
