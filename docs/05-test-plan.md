@@ -171,3 +171,6 @@ T76–77 cover Q382–401 in the approved [design](36-art-collectibles-laborator
 
 ## T76–77 executable checkpoint
 `alpha/laboratory.test.mjs` covers actual catalogue motifs, distinct zombies/reactions, independent actor statuses, validation, deterministic engine parity/replay and offline packaging. `alpha/browser-smoke.mjs` adds laboratory entry, raid UI/reticle and save/discovery isolation assertions. `alpha/documentation.test.mjs` expands relative-link coverage; package and CI include new suite. Tests authored, not executed; remaining coverage and device acceptance pending. See [38](38-v037-implementation-status.md).
+
+## PR24 CI correction and laboratory expansion
+At prior head `0b427b9c` Combat Alpha run 53268961122 passed build, all six Node test suites and syntax checks; browser smoke failed at line 45 because Overload now contains three paths rather than one. Mobile WASM run 53268961120 passed. Correction asserts three independently animated layers and original outer duration. Added actual-command scoped controlled RNG, actor form, presentation stage gates, replay/autoplay, four inspector views, lab-only tuning/profile controls and corresponding Node tests. New head CI is not yet verified; previous passes do not transfer. Final SVG reconciliation, complete documentation review and device acceptance remain open.

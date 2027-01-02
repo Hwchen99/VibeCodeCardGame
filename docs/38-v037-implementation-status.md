@@ -61,3 +61,6 @@ All 48 existing paths enumerated. Updated files below reflect current implementa
 
 ## Verification boundary
 No local build, Node suite, browser or CI run executed at this checkpoint. Existing PR22/23 evidence is historical. Final branch-wide documentation/link/gallery and T76–77 review required before PR.
+
+## PR24 CI correction and laboratory expansion
+At prior head `0b427b9c` Combat Alpha run 53268961122 passed build, all six Node test suites and syntax checks; browser smoke failed at line 45 because Overload now contains three paths rather than one. Mobile WASM run 53268961120 passed. Correction asserts three independently animated layers and original outer duration. Added actual-command scoped controlled RNG, actor form, presentation stage gates, replay/autoplay, four inspector views, lab-only tuning/profile controls and corresponding Node tests. New head CI is not yet verified; previous passes do not transfer. Final SVG reconciliation, complete documentation review and device acceptance remain open.

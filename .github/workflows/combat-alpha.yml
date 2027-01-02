@@ -35,6 +35,7 @@ jobs:
           node-version: '24'
       - run: node alpha/build.mjs
       - run: node --test alpha/engine.test.mjs alpha/localization.test.mjs alpha/feedback.test.mjs alpha/documentation.test.mjs alpha/offline-bundle.test.mjs alpha/laboratory.test.mjs
+      - run: node --check alpha/laboratory/presentation.js
       - run: node --check alpha/laboratory/session.js
       - run: node --check alpha/presentation/art/art.js
       - run: node --check alpha/ui.js

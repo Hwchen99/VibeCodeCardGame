@@ -56,3 +56,6 @@ PR22 merged on 2027-01-02. [Recording correction register](docs/35-recording-cor
 
 ## Unreleased v0.3.7 implementation checkpoint
 Added original outline art, four enemy variants, six layered reactions, ground marker, inspection/idle treatment, isolated engine fixtures, standalone lab build entry and initial replay/inspector/export/artwork workspace. Added partial T76–77 assertions and CI wiring. Full tuning, controlled RNG, step granularity, artwork hierarchy and acceptance incomplete. No release or verified test pass.
+
+## PR24 CI correction and laboratory expansion
+At prior head `0b427b9c` Combat Alpha run 53268961122 passed build, all six Node test suites and syntax checks; browser smoke failed at line 45 because Overload now contains three paths rather than one. Mobile WASM run 53268961120 passed. Correction asserts three independently animated layers and original outer duration. Added actual-command scoped controlled RNG, actor form, presentation stage gates, replay/autoplay, four inspector views, lab-only tuning/profile controls and corresponding Node tests. New head CI is not yet verified; previous passes do not transfer. Final SVG reconciliation, complete documentation review and device acceptance remain open.

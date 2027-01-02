@@ -41,8 +41,8 @@ try{
  assert(fire!==undefined);fx.enemies[0].hp=1000n;fx.enemies[0].max=1000n;fx.enemies[0].status.stacks.Electric=3;fx.enemies[0].status.order=['Electric'];
  const expected=attack(fx,[{card:fire,target:'a'}]);assert(expected.events.some(e=>e.kind==='reaction'&&e.reactionName==='Overload'),'fixture must actually trigger Overload');
  await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='1';p.quality='high';p.haptics=true;localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(fx));
- await page.reload();assert.equal(await page.locator('#speed').inputValue(),'1');await page.evaluate(()=>{window.__reactionAnimations=[];const original=Element.prototype.animate;Element.prototype.animate=function(frames,options){const a=original.call(this,frames,options);if(this.classList.contains('reaction-fx'))window.__reactionAnimations.push({name:this.dataset.reaction,paths:this.querySelectorAll('svg path').length,duration:a.effect.getTiming().duration});return a}});await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
- await page.locator('.reaction-result svg').waitFor({state:'attached'});assert.equal(await page.locator('.reaction-ingredients svg').count(),2);assert.equal(await page.locator('.reaction-result svg').count(),1);assert.deepEqual(await page.evaluate(()=>window.__reactionAnimations),[{name:'Overload',paths:1,duration:340}]);
+ await page.reload();assert.equal(await page.locator('#speed').inputValue(),'1');await page.evaluate(()=>{window.__reactionAnimations=[];window.__reactionLayers=[];const original=Element.prototype.animate;Element.prototype.animate=function(frames,options){const a=original.call(this,frames,options);if(this.classList.contains('reaction-fx'))window.__reactionAnimations.push({name:this.dataset.reaction,paths:this.querySelectorAll('svg path').length,duration:a.effect.getTiming().duration});if(this.classList.contains('reaction-layer'))window.__reactionLayers.push({layer:this.dataset.layer,duration:a.effect.getTiming().duration});return a}});await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
+ await page.locator('.reaction-result svg').waitFor({state:'attached'});assert.equal(await page.locator('.reaction-ingredients svg').count(),2);assert.equal(await page.locator('.reaction-result svg').count(),1);assert.deepEqual(await page.evaluate(()=>window.__reactionAnimations),[{name:'Overload',paths:3,duration:340}]);assert.deepEqual(await page.evaluate(()=>window.__reactionLayers),[{layer:'0',duration:300},{layer:'1',duration:335},{layer:'2',duration:370}]);
  await page.locator('.impact-cluster [data-lane="reaction-damage"]').waitFor();
  await page.locator('.impact-cluster [data-lane="direct"]').waitFor();assert.equal(await page.locator('.impact-cluster').evaluate(el=>getComputedStyle(el).display),'block');assert.equal(await page.locator('.impact-entry[data-collision="overflow"]').count(),0);
  assert.equal(await page.locator('.impact-cluster [data-lane="reaction-damage"]').count(),1);
@@ -83,7 +83,7 @@ try{
  // T76–77: direct offline lab and actual raid renderer; live save/discovery unchanged.
  const snapshot=await page.evaluate(()=>({save:localStorage.getItem('zombie-heist-alpha-v1'),discovery:localStorage.getItem('alpha-discovery-v03')}));
  await page.goto(pathToFileURL(resolve('alpha/dist/laboratory.html')).href);
- await page.locator('#lab-fixture').waitFor();
+ await page.locator('#lab-fixture').waitFor({state:'attached'});
  await page.locator('#lab-start').click();
  await page.locator('#combat .hand .card').first().waitFor();
  await page.locator('#lab-clean').click();
