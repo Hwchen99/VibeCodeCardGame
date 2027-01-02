@@ -176,3 +176,5 @@ Q387 D: adapt artwork outline weight to rendered size; maintain recognizable sil
 Q388: baseline minimal-fill outline art; hybrid shaded/highlighted material treatment only for Legendary collectibles or top-upgraded cards. Preserve element/upgrade/class outline colours and bounded local status/reaction effects; top-upgrade Ice snowfall unchanged. Reaction artwork Q386 remains independently layered and is not reclassified as collectible rarity art.
 
 Q389: subtle zombie idle motion only; collectible artwork static while idle, premium ambient glow only. Keep static upgrade outline glow Q383 and specific top-upgrade Ice snowfall Q324 separate. Actual inspection/activation feedback unchanged; idle must never resemble an attack.
+
+Q390 D: shared subtle breathing plus sparse character-specific idle gestures, subordinate to actual combat feedback. Idle must not generate combat events, damage, reaction, haptic or attack audio cues. Pause during attack/impact/death/Frozen and reduced motion/instant; ground reticle and indicators stationary.
