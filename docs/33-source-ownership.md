@@ -19,3 +19,6 @@ Audio remains in spike/web/audio.ts; packaging and UI extraction are incomplete.
 [Architecture](04-architecture.md) · [Gallery](ui-concepts/README.md) · [Acceptance audit](32-feedback-acceptance-audit.md) · [Test plan](05-test-plan.md) · [CODEOWNERS](../.github/CODEOWNERS).
 ## Change control
 Review affected specifications, gallery links, imports, tests, scripts and workflow together. Keep historical evidence intact. Do not infer visual acceptance from a static reference. Owner @Hwchen99 covers all paths; branch protection is separate.
+
+## v0.3.5 owner playtest corrections
+See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
