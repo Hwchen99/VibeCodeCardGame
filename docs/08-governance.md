@@ -22,3 +22,9 @@ Language and content writing standards are owned by LOC-SPEC-001 (22). Review te
 24 owns shared enemy record conventions and unclassified concepts; 25 Normal, 26 Elite, 27 Boss own named archetypes and unique action motions. 13 indexes them; 18 encounter/progression, 20 combat, 10 shared presentation. Do not duplicate authoritative item stats or infer production tiers from Alpha fixtures.
 
 Status taxonomy ownership: 28 shared status system, 29 elemental debuffs, 30 reaction statuses and instantaneous reactions, 31 special statuses. Combat 20 owns resolution; UI 17 and audio 10 presentation. Preserve historical decision language and distinguish category-specific effects from all statuses.
+
+## Source and review ownership
+[Source ownership map](33-source-ownership.md) ties active code paths to authoritative specifications and tests. Every rename/move reviews repo docs, workflows, scripts, imports and links; retain historical evidence. `.github/CODEOWNERS` assigns @Hwchen99 as owner for default and listed subsystem paths. Required owner review is separate GitHub protection/ruleset configuration; no enforcement change claimed.
+
+## PR preparation gate
+Owner-approved workflow: complete and review documentation, UI references, code and tests on the feature branch before opening its PR. For corrections to an open PR, stage related commits and publish a consolidated fast-forward update. CI is requested only by the resulting PR/update; report actual run evidence and do not repeatedly dispatch checks.

@@ -5,3 +5,6 @@ Drawer Pen targets only elemental debuffs (Q339). Highest stack count, random ti
 
 ## Environmental modifier ideas (owner, not approved mechanics)
 Potential weather/place conditions: sunny day might increase Burn by ×1.1; rainy day might cause Electrocution; snowy day might cause Frost or reduce Fire attack power. These are exploratory examples, not approved parameters, new statuses or encounter rules. Source, scope, duration, integer rounding, stacking, UI warnings, counters and balance TBD. Do not implement or allocate runtime effects.
+
+## Modular ownership navigation
+See [source ownership](33-source-ownership.md) for current implementation paths, gallery categories and verification. Existing approved content and deferred mechanics remain unchanged.

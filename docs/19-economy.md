@@ -56,3 +56,7 @@ Digital dollars only (Q228/Q230); no real payments or commerce integrations. The
 - Q256: Manual multi-selection and bulk sale permitted; no automatic sale filters.
 
 - Q277: Upgraded cards have increased resale value based on upgrade level; exact formula TBD and must preserve anti-farming constraints.
+
+
+## Implementation navigation (PR20)
+Economy ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.

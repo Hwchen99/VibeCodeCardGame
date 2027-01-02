@@ -1,0 +1,21 @@
+# Source ownership and architecture navigation
+Status: owner-approved scoped naming; partial physical extraction, PR20. Experimental combat only.
+| Source path (under alpha/) | Responsibility | Owning specs | Gallery category | Verification |
+|---|---|---|---|---|
+| combat/combat-engine.ts | Commands, remaining damage, raid, persistence | 18,20,21 | combat | engine.test.mjs |
+| combat/domain.ts | Combat types, exact arithmetic | 04,20,28 | combat | engine.test.mjs |
+| combat/cards/card-system.ts | Piles and combos | 16,20 | combat/cards | engine.test.mjs |
+| combat/equipment/equipment-system.ts | Eligibility and outgoing modifiers | 14,15,21 | combat/equipment | engine.test.mjs |
+| combat/statuses/status-system.ts | Debuffs and reactions | 28–31 | combat/statuses | engine.test.mjs |
+| combat/enemies/enemy-system.ts | Enemy and wave fixtures | 24–27 | combat/enemies | engine.test.mjs |
+| combat/events/event-system.ts | Structured event emission | 04,20 | combat | engine.test.mjs |
+| shared/shared-systems.ts | RNG, economy helpers, status initialization | 04,19,28 | none | engine.test.mjs |
+| presentation/feedback/feedback.js | Impact lanes, counters, reaction art, haptics | 10,17 | combat and presentation | feedback.test.mjs, browser-smoke.mjs |
+| ui.js, style.css, index.html | Remaining UI and playback orchestration | 10,17 | presentation, combat, inventory, progression | browser-smoke.mjs |
+| resources/ | Language catalogue and validator | 22 | all | localization.test.mjs |
+| content.ts | Experimental data registry | 13–16,24–27 | all | engine.test.mjs |
+Audio remains in spike/web/audio.ts; packaging and UI extraction are incomplete. Gallery categories describe subject ownership, not simulation rendering responsibilities. Future progression, world, generation, inventory and economy engines remain planned. No empty runtime modules or new mechanics.
+## Navigation
+[Architecture](04-architecture.md) · [Gallery](ui-concepts/README.md) · [Acceptance audit](32-feedback-acceptance-audit.md) · [Test plan](05-test-plan.md) · [CODEOWNERS](../.github/CODEOWNERS).
+## Change control
+Review affected specifications, gallery links, imports, tests, scripts and workflow together. Keep historical evidence intact. Do not infer visual acceptance from a static reference. Owner @Hwchen99 covers all paths; branch protection is separate.

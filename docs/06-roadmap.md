@@ -27,3 +27,6 @@ No dates or budget committed. Dependency-ordered gates.
 Next: Q121–130 accepted; M1 mobile-first feasibility spike approved for testing only. See docs/09-mobile-spike.md. Remaining production balance and stack approval pending.
 
 M2 next gate: post-v0.3 presentation refinement and localization infrastructure (FR-059–064/T40–45), after documentation review and explicit owner authorization. Critical-HP breathing BGM belongs to future music work. Actual-device acceptance, full production discovery/shop/campaign and engine approval remain separate gates.
+
+## Current M2 gate (supersedes historical next-task entries)
+PR20 corrective feedback fidelity and scoped combat module migration: see 32 and 33. Complete Q340–373 acceptance before M3, including actual device review. Future full-game engines/systems are not implementation scope; production stack approval still pending.

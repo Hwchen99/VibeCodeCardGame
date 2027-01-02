@@ -92,9 +92,9 @@ Owner approves the overall visual improvement on actual mobile portrait and land
 | RAID-UI-15 | Enemy HP bars display numeric remaining/max HP within the bar and smoothly animate the fill decrease in resolved hit order. See AV-001 for playback contract. |
 
 ### Revised composition
-![Raid portrait revision](ui-concepts/raid-portrait.svg)
+![Raid portrait revision](ui-concepts/presentation/raid/raid-portrait.svg)
 
-![Raid landscape revision](ui-concepts/raid-landscape.svg)
+![Raid landscape revision](ui-concepts/presentation/raid/raid-landscape.svg)
 
 Examples use illustrative HP/damage and dimensions. Exact sizes, number anchoring and animation timing are proposed, to be tuned by playtest. No gameplay change or new balance parameter. Owner feedback explicitly requests docs and UI design MD updates first.
 
@@ -164,3 +164,6 @@ Use empty header area for a room/window view rather than restore title header. P
 
 ## v0.3.4 accepted implementation scope
 Q340 equal action geometry; Q341/Q344 landscape equipment right of HP, horizontal scrolling/contextual arrows, portrait placement unchanged; Q345 wave text only and gentle glow; Q342 shared collectible inspection from drawer/deck/encyclopaedia. Q371 auto quality/manual override; Q372 empty arena tap skips animations only; Q373 acceptance gate. Future window/room view deferred, no weather/seed/level changes.
+
+## Current modular ownership and visual trace
+Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.

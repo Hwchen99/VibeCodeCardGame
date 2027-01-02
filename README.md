@@ -20,7 +20,7 @@ A single-player finite-deck combat roguelike with ordered attack sequences, elem
 | [Contributing](CONTRIBUTING.md) | Development workflow |
 | [Changelog](CHANGELOG.md) | Change history |
 
-Next: post-v0.3 raid refinement (documentation review before owner-authorized implementation); Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
+Next: PR20 corrective combat feedback and modularization acceptance; Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
 
 ## Gameplay specifications
 
@@ -55,3 +55,6 @@ Next: post-v0.3 raid refinement (documentation review before owner-authorized im
 - [Comparison scope and acceptance](docs/11-engine-comparison.md)
 
 - Combat Alpha: after merge/deploy, /alpha/ (separate experimental build). Before merge, use the Combat Alpha CI artifact or run `node alpha/build.mjs` and open `alpha/dist/combat-alpha-offline.html`. See [alpha notes](alpha/README.md).
+
+## Current development scope
+PR #20 corrective Combat Alpha feedback and modularization; the combat engine entry point is `alpha/combat/combat-engine.ts`, not a whole-game engine. See [source ownership map](docs/33-source-ownership.md) and [open acceptance audit](docs/32-feedback-acceptance-audit.md). Future progression, inventory, economy, world and generation implementations are not authorized by this refactor. Code ownership is declared in [.github/CODEOWNERS](.github/CODEOWNERS).

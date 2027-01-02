@@ -379,3 +379,7 @@ Q370 B accepted significant-impact haptics with very faint heartbeat at extremel
 Q371 D accepted auto quality with manual override, independent of speed. Q372 B accepted empty arena tap skips playback, final state/log intact; settings/inspection available where safe. Q373 acceptance gate accepted. Owner explicitly authorizes documentation then implementation on PR19; no merge or new mechanics. Q374 next.
 
 Owner architecture direction after Q373: split experimental engine into system classes with smaller subcategory modules; SAD-001 records proposed boundaries. Keep facade/save and deterministic parity. Separate refactor from feedback changes to isolate regressions; no production stack approval. Q374 next unused.
+
+PR20 corrective audit: [Q340–373 implementation and verification gaps](32-feedback-acceptance-audit.md). No requirement downgraded; owner requests refactor and regression tests. Acceptance remains open.
+
+Owner approves combat-engine naming, subsystem folders, repository-wide documentation reconciliation and CODEOWNERS under PR20. Source map 33; implementation verification 32. No new mechanics, production engine choice, or merge authorization.

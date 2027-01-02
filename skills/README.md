@@ -8,3 +8,6 @@ These are version-controlled workflow instructions, not game rules. Read AGENTS.
 | [implementation](implementation/SKILL.md) | Approved feature implementation, tests and PR delivery |
 
 Authoritative gameplay values remain in docs, not duplicated in skill files.
+
+## Modular ownership navigation
+Use docs/33-source-ownership.md for current code and subsystem gallery paths. Update relevant visual references, requirements, tests and ownership with any changed approved design.

@@ -79,3 +79,12 @@ For any UI/presentation decision or implementation, update docs/ui-concepts/READ
 
 ## Owner authorization v0.3.4 (2027-01-02)
 Owner approves Q371–373 and explicitly requests documentation then implementation on open PR19. Implement approved combat presentation Q340–373, FR-083–088/T65–70, without changing simulation arithmetic, v1 save compatibility or production engine. Deferred room/window, weather, campaign seed/level, Drawer Pen and production acquisition remain out of scope. No merge authorization. Record partial implementation and actual checks.
+
+## PR20 corrective acceptance gate
+Owner reports PR19 visual mismatch; audit all Q340–373 against actual code, existing concepts and executable tests. Use docs/32-feedback-acceptance-audit.md as open trace. Separate code-present, automated pass and actual device acceptance. No merge based on compilation alone; no new mechanics.
+
+## PR20 naming and documentation reconciliation
+Owner approves scoped combat engine name, subsystem folders, repo-wide document alignment and CODEOWNERS. Read docs/33-source-ownership.md before editing; `alpha/combat/combat-engine.ts` is combat-only. Do not create a catch-all engine or empty future systems. Maintain all affected docs/tests/imports and distinguish historical paths. CODEOWNERS is not authorization to bypass owner review. Q374 remains unused.
+
+## Branch preparation and CI queue control
+Owner requires preparing the full feature branch before opening its PR: finish logically grouped commits, review owning specifications, visual concepts, code, imports and executable tests together, then create the PR. Do not open a PR prematurely or request repeated workflow runs. For an existing PR, prepare corrections on a staging branch based on its current head, then fast-forward it once after review. Never force-push. Report actual CI evidence, do not equate test success with device acceptance.

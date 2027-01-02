@@ -234,3 +234,7 @@ Universal gear slot; provisional 11 actually played cards per activation, 15 bas
 
 ## GEAR-012 Drawer Pen (Q329–339)
 Universal gear (one slot), hidden Painter Set component; guaranteed Drawer Zombie loot credited on successful raid. Cleanses all stacks of highest-count eligible elemental debuff only (Burn/Shock/Chill/Drench); random among ties using seeded RNG; no eligible debuff wastes activation. Duplicate copies independent, resolve equipped order. Trigger 11 played cards proposed, not finally confirmed; alternate 10% full cleanse previously proposed, not approved. No implementation until clarified. Excludes reaction/special statuses. Counter/reset details, flavour, rarity, price, set composition and bonus TBD; red ink strike-through proposed. See 28–31 and 27.
+
+
+## Implementation navigation (PR20)
+Equipment ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.

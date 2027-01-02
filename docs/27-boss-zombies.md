@@ -17,3 +17,6 @@ Use shared record conventions in 24.
 | Production stats, encounter placement, resistances, loot, flavour and sound | TBD |
 
 Guaranteed Drawer Pen is approved design only; no runtime loot implementation. See 18/20/21 for shared rules and 13 for Painter Set concept.
+
+## Modular ownership navigation
+See [source ownership](33-source-ownership.md) for current implementation paths, gallery categories and verification. Existing approved content and deferred mechanics remain unchanged.

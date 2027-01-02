@@ -9,7 +9,7 @@ Experimental increment under Q280–285. Production engine approval remains defe
 - All items are loaned in this sandbox, including seasonal items. Duplicate gear can be selected. The 30-instance safety ceiling and 24 available card instances are demo content/implementation bounds, not production capacity limits.
 
 ## Provisional fixture decisions
-See content.ts and engine.ts for exact values. Starting HP 100, hand 8, 24 supplied cards, damage 8+2*rank, three stacks per element, combo length scaling 1/1.2/1.5/2/3 with provisional consecutive premium, shock +5% per stack (player shock amplification capped at 3x before electrocution), burn 1/stack and 5% healing reduction per stack, drench 5%/stack with minimum 10% outgoing factor, freeze threshold 6 (boss 12), up to 2 frozen cards next hand leaving at least 3 playable, reaction damage 3/paired stack, steam 50% next attack, electrocution 1.5x next hit, deep freeze adds twice consumed stacks as chill. Dual element direct damage tagged with both elements, not split; electrical reactions Overload and Shatter tagged Electric; Electrocution is a modifier rather than direct damage. Rounding uses BigInt floor at defined stages. These coefficients and ordering details are test fixtures, not production balance.
+See `content.ts` and the modules under `combat/` for exact values. Starting HP 100, hand 8, 24 supplied cards, damage 8+2*rank, three stacks per element, combo length scaling 1/1.2/1.5/2/3 with provisional consecutive premium, shock +5% per stack (player shock amplification capped at 3x before electrocution), burn 1/stack and 5% healing reduction per stack, drench 5%/stack with minimum 10% outgoing factor, freeze threshold 6 (boss 12), up to 2 frozen cards next hand leaving at least 3 playable, reaction damage 3/paired stack, steam 50% next attack, electrocution 1.5x next hit, deep freeze adds twice consumed stacks as chill. Dual element direct damage tagged with both elements, not split; electrical reactions Overload and Shatter tagged Electric; Electrocution is a modifier rather than direct damage. Rounding uses BigInt floor at defined stages. These coefficients and ordering details are test fixtures, not production balance.
 - Frying Pan every 3 direct hits; Katana <=15% remaining HP, selected boss immune; Christmas Tree Trunk direct-hit 25% proc, boss immune.
 - Lid -3, percentage reduction -20%, Wedding Rings x1.5, Arrh9 x1.5, Empty Wallet x2 at zero, Piggy Bank $1/round capped $5, Bag of Fruit 10 heal/5 uses, Backpack +2 slots, Recycling Bin recovers up to 3 spent cards on exhaustion. Discount and Ugly Necklace persistence isolated fixtures. No production prices invented.
 - Gear disabled by theft retains occupied slot. Simplified boss theft of ordinary gear only; full weapon theft, pot transformation, Painter Set loot, variant definitions, curses, hidden sets, temporary gear from encounters, seasonal calendar, and other unspecified content still pending. Ugly Necklace combat effect and Squishy Rubber Slippers effect are undefined and explicitly marked pending. No full eShop, crate upgrades, campaign, account unlocks or production art.
@@ -19,8 +19,9 @@ See content.ts and engine.ts for exact values. Starting HP 100, hand 8, 24 suppl
 From repo root:
 ```sh
 node alpha/build.mjs
-node --test alpha/engine.test.mjs
+node --test alpha/engine.test.mjs alpha/localization.test.mjs alpha/feedback.test.mjs
 node --check alpha/ui.js
+node --check alpha/presentation/feedback/feedback.js
 npm install --prefix alpha --no-save --package-lock=false playwright@1.56.1
 npx --prefix alpha playwright install chromium
 node alpha/browser-smoke.mjs
@@ -43,3 +44,9 @@ PR #16 Combat Alpha run 52795408802 failed after TypeScript compilation: validat
 
 ## v0.3.2 refinement
 Combat and currency units remain whole BigInt; v1 saves unchanged. Q305 supersedes proposed fixed-point migration. Rusty Pipe starts +20, decreases by 2 per completed round, becomes Broken Pipe +1 after ten completed rounds. Q292–304 implementation includes proportional cards, side controls, portrait gear, animation feedback, necklace and pipe prototype. Pipe state persists in raid saves and in-memory sandbox home checkpoint, not a full persistent campaign inventory. Plumber Zombie is documented concept, encounter fixture pending. Actual device and CI acceptance pending. Avoidance animation hook only; no new immunity or dodge rule.
+
+## Current module organization (PR #20)
+`combat/combat-engine.ts` is the combat facade; see `../docs/33-source-ownership.md` for the subsystem paths. Run the full build and all three `.test.mjs` suites plus browser smoke. PR20 previous head 68257aa: build, engine/localization/feedback tests and syntax checks passed; browser smoke failed awaiting discard selection after skip. Migration head requires new verification. No device or final presentation acceptance.
+
+## Offline module regression correction
+Combat Alpha run 53215965544 proved `ReferenceError: applyStatus is not defined` in the offline HTML: manual import stripping removed an alias and collapsed module scopes. Replace concatenation with pinned esbuild 0.25.12 IIFE bundling; retain original TypeScript module exports and v1 saves. Add `alpha/offline-bundle.test.mjs` for executable six-reaction and round parity, keep browser smoke for actual HTML. Fresh CI and device acceptance pending.

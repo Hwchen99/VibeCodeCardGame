@@ -16,3 +16,7 @@ AV-004 owns general animation contract: actual attack uses its archetype-specifi
 ## Unclassified enemy concepts
 ### ENM-005 Plumber Zombie
 Owner concept associated with Rusty Pipe/Broken Pipe (Q302–305). Tier, encounter placement, HP, attack/actions, resistances, loot probability/guarantee, flavour and sound TBD. Shared shake fallback if implemented without approved profile. No approved pipe swing or guaranteed drop. See weapon register 14.
+
+
+## Implementation navigation (PR20)
+Enemies ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.

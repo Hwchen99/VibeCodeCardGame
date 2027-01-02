@@ -11,3 +11,9 @@ description: Implement approved Zombie Heist mechanics in milestone order with d
 
 ## Language and localization gate
 Read docs/22-localization.md for every UI/content increment. Review touched player-facing terms, description accuracy, dynamic parameters, stable keys/placeholders, layout at supported viewports and accessibility. Record coverage and untranslated/migration gaps. Resource format is not mandated; do not rewrite functioning resource infrastructure solely for format preference. No claim of localization or player comprehension testing without evidence.
+
+## Current modular ownership and visual trace
+Read docs/33-source-ownership.md for scoped module ownership; reconcile all affected specs, subsystem gallery links, imports, tests, build scripts and CODEOWNERS.
+
+## CI queue discipline
+Finish and review the branch before creating a PR; multiple logical commits are allowed. For corrections on an open PR, stage fixes from the exact head and fast-forward it once, without force or unrelated changes. Do not manually dispatch duplicate workflows.

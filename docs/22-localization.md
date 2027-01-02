@@ -61,3 +61,7 @@ Use stable semantic JSON keys for phase-specific actions, sorting accessibility,
 
 ## Status terminology Q338–339
 Status is umbrella label for mixed conditions; elemental debuff means Burn/Shock/Chill/Drench only. Reaction status means Frozen/Steam/Electrocution; instant reactions are events. Special status future category. Use exact category in gear descriptions and generic Status for mixed UI lists. Preserve stable resource keys where compatible; review actual meanings, no indiscriminate Debuff-to-Status substitution.
+
+
+## Implementation navigation (PR20)
+Localization ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
