@@ -225,3 +225,14 @@ body.inraid #combat .enemy-art .layer-Frozen path{fill:#79c9ef18!important}
 body[data-quality=low] .element-layer,body.instant .element-layer{animation:none!important}
 @media(prefers-reduced-motion:reduce){.element-layer{animation:none!important}}
 #pass.pass-armed{background:#eac16f;color:#101010;border-color:#eac16f;font-weight:800}
+
+/* v036 playtest correction */
+.selection-combo{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#ffe09b;white-space:nowrap;font-size:clamp(11px,2.8vw,16px)}.selection-combo .combo-glyph{font-size:1.35em;line-height:1}.selection-combo strong{font-variant-numeric:tabular-nums}.selection-combo small{font-weight:800}
+.wave-arrival{top:44%;font-size:clamp(28px,8vw,64px);z-index:15;letter-spacing:.035em;transform:translate(-50%,-50%);text-shadow:0 3px 2px #000,0 0 16px #98763c}
+.wave-breathe{animation:wave-grow-v036 2.4s ease-in-out infinite;display:inline-block;transform-origin:left center}@keyframes wave-grow-v036{50%{transform:scale(1.12);color:#ffe2a1;text-shadow:0 0 7px #eac16f}}
+.severed-art{position:absolute!important;inset:0!important;pointer-events:none;z-index:3}.execution-slash{height:5px;box-shadow:0 0 4px 2px #fff4e8,0 0 13px 4px #ff977b}
+.impact-entry.impact-critical{font-weight:1000;font-size:clamp(28px,7vw,49px);-webkit-text-stroke:.7px #35120e}.impact-entry.impact-overkill{font-weight:1000;color:#ff9b7c;font-size:clamp(26px,6vw,46px)}.impact-entry.impact-reaction{font-weight:900;font-size:clamp(17px,4vw,29px)}
+.gear-transfer{width:16px;height:5px;border-radius:60%;box-shadow:0 0 7px 3px #eac16f}
+body.inraid #combat .enemy-art .element-layer{stroke-width:2.8}
+@media(prefers-reduced-motion:reduce){.wave-breathe{animation:none!important}}
+body.instant .wave-breathe{animation:none!important}
