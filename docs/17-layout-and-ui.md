@@ -178,3 +178,5 @@ v036: single Pass tap converts attack selection into discard selection; End Roun
 Q382–385: recognizable outlined object/character art with selective colour; upgraded gear outline + subtle glow, upgraded cards only receive upgrade outline while elemental identity stays readable; Q324 top-upgrade Ice snowfall remains required. Elite/boss outline treatment only; exact palette TBD. Replace head/portrait target ring with stationary ground reticle at feet/bottom of avatar. Shared collectible inspection for cards, weapons, gear, sets and normal/elite/boss zombies; same tilt, reflection, parallax, spring return; category-specific details and discovery restrictions. See 36 and gallery.
 
 Q387 D: same art asset across surfaces, size-aware outline weight and detail visibility. No change to layout dimensions, element identity, upgrade/class colours or target reticle.
+
+Q388: ordinary collectibles and characters minimal-fill outline rendering; Legendary collectibles or top-upgraded cards gain material shading and highlights. Same asset framework and adaptive stroke; preserve actual discovery/upgrade data, element cues and Q324 snowfall.
