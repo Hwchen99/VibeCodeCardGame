@@ -1,0 +1,10 @@
+# Art direction, collectible presentation and combat laboratory
+
+## Accepted Q382–385
+Bold illustrated outlines and selective colour; recognizable object silhouettes and distinct enemy anatomy, not status glyph substitutes. Q383 gear upgrade outline colour with subtle glow. Q384 upgraded cards only receive upgrade outline; preserve element cues and Q324 high-upgrade Ice snowfall, milestone TBD (no finite cap). Q385 elite and boss class outline treatment only. Palette and precise glow budget TBD. Ground reticle fixed beneath avatar; no head ring. All categories share tilt, reflection, parallax and spring return; preserve actual identity, discovery restrictions and category-specific data.
+
+## Combat laboratory owner requirement
+Configure isolated valid combat state for player/enemy HP, statuses, gear, card and seed; execute actual combat commands and render actual structured events using shared playback. Deterministic replay, event inspector and timing evidence. No mock damage, fabricated events or live save/discovery/reward mutation. Existing supported normal, critical, overkill, execution, reactions, Burn, Freeze, mitigation, low HP, defeat and wave scenarios. Unsupported buff/avoidance/immunity mechanics explicitly unavailable until implemented. Access/navigation and fixture editing details pending grilling.
+
+## Trace
+FR094–095/T76–77; specs 04,10,16,17,21,24,33. Gallery current art/lab concepts supersede old head reticle and generic glyph art, historical layouts retained as references. No runtime authorization or visual acceptance.
