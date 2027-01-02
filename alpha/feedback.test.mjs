@@ -53,3 +53,10 @@ test('T72 elemental intensity stages, shared cap, frozen override and expiration
  const c=FeedbackSystem.statusLevels({stacks:{Fire:20,Electric:20,Ice:20,Water:20},freeze:0});assert(c.Fire.opacity<b.Fire.opacity);assert.equal(c.Water.level,3);
  const d=FeedbackSystem.statusLevels({stacks:{Fire:0,Electric:0,Ice:20,Water:0},freeze:1});assert.equal(d.Ice.level,0);assert.equal(d.Frozen.level,3);assert.equal(d.Fire.level,0);
 });
+
+test('v036 final impact callback fires once with exact final counter',async()=>{
+ const values=[],durations=[];let impacts=0;
+ const row={set textContent(v){values.push(BigInt(v))},animate(frames,options){durations.push(options.duration);return {finished:Promise.resolve()}}};
+ await FeedbackSystem.count(row,126n,String,true,false,1,()=>true,()=>impacts++,'critical');
+ assert.equal(impacts,1);assert.equal(values.at(-1),126n);assert.equal(durations.at(-1),320);assert(durations[0]>durations[1]);
+});
