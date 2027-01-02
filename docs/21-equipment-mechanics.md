@@ -74,3 +74,5 @@ See [recording correction register](35-recording-corrections.md) for Q377–380 
 
 ## Q382–385 art and laboratory design
 Q383 C: upgraded gear uses coloured art silhouette outline and subtle glow; no new upgrade mechanics, tiers or palette approved. Share collectible inspection renderer with weapons, cards, sets and enemy entries; retain category data and actual identity.
+
+Q388: ordinary gear/weapon art remains minimal-fill outline; Legendary collectibles may use enhanced material shading/highlights. Upgrade outline and subtle glow Q383 independent; no inferred rarity tiers or new mechanics.
