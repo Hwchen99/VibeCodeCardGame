@@ -151,3 +151,5 @@ T76 extension Q386: six reaction identities use distinct layered vector artwork;
 T76 Q387: compare same asset at small gear slot, card, combat avatar and enlarged inspection; silhouette remains readable, fine details appear at larger sizes, no clipping or changed upgrade/class semantics.
 
 T76 Q388: ordinary art minimal-fill; enhanced material shading only for actual Legendary or top-upgraded card presentation fixtures. Verify independent outline colour/glow, adaptive strokes, normal/elite/boss class semantics, top-upgrade Ice snowfall and reduced-motion/quality handling; no discovery leaks.
+
+T76 Q389: ordinary collectible idle static, premium glow without idle transform, prior upgrade outline glow and Ice snowfall retained; zombie idle independent of HUD/reticle, reduced motion/instant static, no fake attack cues.
