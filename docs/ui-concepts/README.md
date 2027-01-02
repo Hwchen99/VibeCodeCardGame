@@ -225,3 +225,7 @@ Existing [attack rhythm](combat/attack-impact-v034.svg), [impact cluster](combat
 ## Q386 reaction artwork
 ![Layered vector reaction artwork](combat/statuses/reaction-art-v037.svg)
 Supersedes generic glyph art in reaction-identities-v034 as the artwork target. All six use independent vector components; no frame-by-frame requirement. Static concept, not final production assets or runtime proof.
+
+## Q387 adaptive outlines
+![Same artwork at three scales](inventory/adaptive-outlines-v037.svg)
+Size-dependent contour emphasis and internal detail, independent of upgrade colour. Stroke weights illustrative, not production values. Remaining gallery redesign open.
