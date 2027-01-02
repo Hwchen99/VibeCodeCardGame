@@ -57,3 +57,7 @@ GEAR-012 Drawer Pen: [gear register](15-gear.md), [Drawer Zombie](27-boss-zombie
 
 ## Modular ownership navigation
 See [source ownership](33-source-ownership.md) for current implementation paths, gallery categories and verification. Existing approved content and deferred mechanics remain unchanged.
+
+
+## Current baseline: v0.3.6 / PR22
+See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
