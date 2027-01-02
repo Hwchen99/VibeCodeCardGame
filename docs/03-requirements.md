@@ -164,3 +164,5 @@ FR-093: Q377–380 high-base Physical cards and original element combo eligibili
 FR-094: recognizable outlined selective-colour collectible art, upgrade outline/glow, Q324 snowfall, elite/boss class distinction, shared inspection and ground target reticle. FR-095: isolated real-engine combat laboratory, player/enemy viewpoints and scenario configuration, actual command/events/playback, deterministic replay and no live progression mutation. Design accepted; exact palette, milestones and laboratory control details TBD. T76–77.
 
 FR-095 Q392–393 extension: reusable presets/custom fixtures, independent validated actor statuses, deterministic seed/replay, normal controls and automatic/manual step playback, pause/resume and restart; preserve simulation parity and live-state isolation.
+
+FR-095 Q394: four selectable stepping granularities (action, card/enemy attack, actual event, presentation stage), with deterministic parity and no duplicate side effects.

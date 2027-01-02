@@ -31,3 +31,6 @@ Preset library and advanced fixture editor, reusable custom configurations, dete
 
 ## Q393 D: execution controls
 Normal combat controls, automatic playback, single-step execution, pause, resume, restart and deterministic replay of identical fixture/seed/commands. Playback stepping must not change simulation results, consume extra RNG or duplicate effects. Exact step granularity and layout pending.
+
+## Q394 D: selectable step granularity
+Action: complete combat action. Card: individual resolved card or enemy attack. Event: individual actual structured engine event (including equipment activation, status, reaction and damage). Presentation: individual visual/audio choreography stage. All modes preserve identical simulation outcome, event causality, RNG and final state; presentation stepping never mutates simulation or duplicates effects.

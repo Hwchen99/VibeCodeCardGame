@@ -99,3 +99,5 @@ Owner authorizes v036 recording corrections and Q377–380 Physical +50% base ba
 Owner requires each grill answer recorded in owning specs, decision register, requirements/tests and affected gallery visuals before asking next question. Q382–385 accepted; preserve Q324 top-upgrade Ice snowfall (threshold TBD). Design branch docs/v037-art-laboratory; no runtime authorization yet. Prepare branch before PR; explicit create PR request must actually create it. Q381 pending, next new Q386.
 
 Q386–393 accepted on docs/v037-art-laboratory; see 36 and decision register. Q394 next unused; Q381 deferred. Continue incremental documentation/gallery updates; no runtime authorization.
+
+Q394 D accepted; Q395 next unused. Documentation only.

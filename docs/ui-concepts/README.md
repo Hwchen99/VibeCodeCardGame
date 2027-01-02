@@ -247,3 +247,5 @@ Developer Tools and standalone webpage share one real-engine laboratory controll
 ## Q392–393 laboratory fixture and execution controls
 ![Fixture editor and playback controls](presentation/laboratory/fixture-editor-v037.svg)
 Illustrative preset/custom fixture controls, independent actor status selection and actual-engine playback controls. Exact layout and step granularity TBD; not runtime evidence.
+
+Q394: fixture-editor-v037 includes selectable stepping granularity; controls illustrative, no runtime evidence.
