@@ -71,3 +71,6 @@ See [correction register](34-playtest-corrections.md) for current requirements F
 
 ## Current baseline: v0.3.6 / PR22
 See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.
+
+## Q382–385 art and laboratory design
+Q383 C: upgraded gear uses coloured art silhouette outline and subtle glow; no new upgrade mechanics, tiers or palette approved. Share collectible inspection renderer with weapons, cards, sets and enemy entries; retain category data and actual identity.
