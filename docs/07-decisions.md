@@ -415,3 +415,6 @@ Q396–401 all D accepted: adaptive lab layout; live presentation tuning; isolat
 
 ## Current decision boundary — documentation reconciliation
 PR22 is merged; Q376 extra Pass confirmation is superseded by the v036 owner correction: a single Pass tap transfers selected IDs to discard selection; End Round commits. Earlier double-tap descriptions are historical. Q382–401 are confirmed on the v037 design branch; [36](36-art-collectibles-laboratory.md) is the authoritative cross-cutting specification. Q381 stays deferred; Q402 is the next unused number, not an obligation to ask a question. Owner requests full Markdown impact review and affected gallery reconciliation. See [37](37-v037-documentation-audit.md). Implementation requires explicit authorization.
+
+## v037 implementation checkpoint
+PR23 merged; Q382–401 implementation authorized on feat/alpha-v037-art-laboratory. No new design decisions; Q381 deferred, Q402 unused. See [38](38-v037-implementation-status.md).

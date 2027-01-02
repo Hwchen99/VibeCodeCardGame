@@ -60,3 +60,9 @@ PR22 merged on 2027-01-02. [Recording correction register](../docs/35-recording-
 
 ## Planned v0.3.7 (not in this runtime)
 Q382–401 / FR-094–095/T76–77: shared art/inspection and ground reticle; layered reaction artwork and idle motion; isolated Combat Laboratory and Artwork Laboratory using actual engine and presentation, not the legacy comparison spike. See [design](../docs/36-art-collectibles-laboratory.md), [pre-cook review](../docs/23-pre-cook-review.md) and [documentation audit](../docs/37-v037-documentation-audit.md). No standalone laboratory URL or runtime module is available yet. Preserve exact BigInt, v1 saves, normal play and prior feedback acceptance gates.
+
+## v037 implementation branch
+`node alpha/build.mjs` packages shared art and laboratory modules and produces `alpha/dist/laboratory.html` from the same offline shell. Safehouse Settings entry and direct lab page are present in code; fixture JSON configures actors. `alpha/laboratory.test.mjs` is included in npm test and Combat Alpha CI. See [implementation status](../docs/38-v037-implementation-status.md). Build/tests/device checks not yet executed for this checkpoint.
+
+## PR24 CI correction and laboratory expansion
+At prior head `0b427b9c` Combat Alpha run 53268961122 passed build, all six Node test suites and syntax checks; browser smoke failed at line 45 because Overload now contains three paths rather than one. Mobile WASM run 53268961120 passed. Correction asserts three independently animated layers and original outer duration. Added actual-command scoped controlled RNG, actor form, presentation stage gates, replay/autoplay, four inspector views, lab-only tuning/profile controls and corresponding Node tests. New head CI is not yet verified; previous passes do not transfer. Final SVG reconciliation, complete documentation review and device acceptance remain open.

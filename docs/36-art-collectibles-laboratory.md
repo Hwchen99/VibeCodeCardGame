@@ -48,3 +48,6 @@ Q401: artwork laboratory for cards, weapons, gear, sets, zombies, status icons a
 
 ## Implementation readiness and precedence
 Q382–401 are accepted; Q381 remains deferred, Q402 unused. This document owns the v037 cross-cutting design and supersedes conflicting earlier artwork/targeting/idle references; retain applicable event, layout, accessibility, hidden-content and simulation rules. See [M2 implementation plan](12-combat-implementation-plan.md), [pre-cook gate](23-pre-cook-review.md), [requirements](03-requirements.md), [tests](05-test-plan.md) and [repository audit](37-v037-documentation-audit.md). No mandatory grilling remains. Exact palette, premium milestone, stroke widths, motion timing and tuning bounds remain proposals/TBD, not a finite upgrade cap. Complete real artwork/renderer, lab implementation, affected gallery redraws and executable/device verification after explicit owner authorization. No new engine, progression, conversion, status mechanics or save-schema approval.
+
+## v037 implementation checkpoint
+PR23 merged and implementation authorized. Normative Q382–401 unchanged. Initial art/lab code and regression wiring exist; remaining implementation limitations and acceptance tracked in [38](38-v037-implementation-status.md).

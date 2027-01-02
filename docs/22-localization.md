@@ -72,3 +72,6 @@ PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, singl
 
 ## v037 art and laboratory terminology gate
 Use semantic resource keys and accessible names for new player-visible entry, inspection and lab controls. Status is the umbrella; distinguish elemental debuffs, reaction statuses, special statuses and instantaneous events. Diagnostics retain stable machine IDs, exact values, units and build identity; distinguish unsupported, measured and controlled RNG. Do not disclose hidden content in normal play. See [36](36-art-collectibles-laboratory.md). Migration and viewport/accessibility checks remain implementation work.
+
+## v037 implementation checkpoint
+Lab.Title resource added; remaining new developer labels are hardcoded. Full resource and accessibility review remains. See [38](38-v037-implementation-status.md).

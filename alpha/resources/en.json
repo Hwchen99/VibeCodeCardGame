@@ -618,5 +618,10 @@
     "key": "Action.ConfirmPass",
     "text": "Confirm Pass",
     "maxChars": 24
+  },
+  {
+    "key": "Lab.Title",
+    "text": "Combat Laboratory",
+    "maxChars": 40
   }
 ]

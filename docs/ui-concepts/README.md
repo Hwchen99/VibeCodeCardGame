@@ -288,3 +288,6 @@ Same renderer/asset identity across categories; actual content/discovery metadat
 - v037 laboratory drawings: current illustrative interface/architecture only. No standalone page, real assets, motion tests or measured performance established by these SVGs.
 
 Full production artwork redraw and all affected historical SVG artwork reconciliation remain implementation work. Do not treat a gallery index audit as finished artwork or actual device acceptance. See [37](../37-v037-documentation-audit.md).
+
+## v037 implementation checkpoint
+Initial shared runtime SVG motifs and ground marker exist in alpha/presentation/art/art.js and alpha/style.css. Six reaction motifs shared with actual playback. Existing diagrams remain design references. Full affected SVG redraw and device acceptance pending; see [38](../38-v037-implementation-status.md).

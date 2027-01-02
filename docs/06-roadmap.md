@@ -37,3 +37,6 @@ PR22 merged on 2027-01-02. [Recording correction register](35-recording-correcti
 
 ## Current M2 increment — v0.3.7
 Approved design Q382–401 / FR-094–095 / T76–77. On explicit implementation authorization: establish shared art/renderer and ground reticle; build isolated real-engine laboratory and actual event/playback controls; add tuning, profiles, diagnostics and artwork workspace; reconcile all gallery references and run regression/device gates. Stage the complete feature branch before PR. M3 remains gated by M2 acceptance, not by more speculative grilling. Q381, exact premium milestone/palette, production engine/Android device acceptance and future progression remain deferred; tuning choices may be reviewed in the lab. See [pre-cook review](23-pre-cook-review.md) and [audit](37-v037-documentation-audit.md).
+
+## v037 implementation checkpoint
+PR23 merged; cooking authorized. Initial art and lab integration and regression wiring present; see [38](38-v037-implementation-status.md). Full scope and verification remain before PR.
