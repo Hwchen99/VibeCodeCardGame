@@ -233,3 +233,6 @@ Size-dependent contour emphasis and internal detail, independent of upgrade colo
 ## Q388 artwork lighting hierarchy
 ![Ordinary outlines and premium depth](inventory/artwork-depth-v037.svg)
 Ordinary minimal-fill outline; upgraded outline colour/glow independent; Legendary or top-upgraded cards gain material shading/highlights, with Q324 Ice snowfall retained. Colours illustrative, no thresholds or finite upgrade cap approved. This supersedes filled ordinary artwork examples in earlier references; remaining gallery reconciliation outstanding.
+
+## Q389 idle treatment
+Existing [artwork hierarchy](inventory/artwork-depth-v037.svg) remains the static reference. Ordinary collectibles do not idle animate; premium ambient glow only, with prior Q383 static outline glow and Q324 specific Ice snowfall retained. Zombie idle motion leaves HUD/ground reticle stationary. No new static image required for timing-only clarification; actual motion acceptance pending. Full gallery reconciliation remains open.
