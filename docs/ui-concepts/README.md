@@ -239,3 +239,7 @@ Existing [artwork hierarchy](inventory/artwork-depth-v037.svg) remains the stati
 
 ## Q390 zombie idle motion
 Existing [enemy action storyboard](combat/enemies/enemy-actions.svg) remains the actual attack reference, not an idle sequence. Shared subtle breathing and occasional character-specific idle gestures are motion-only additions; keep ground reticle and HUD stationary. No new static illustration required for cadence; full artwork/ground-reticle gallery reconciliation remains open.
+
+## Q391 laboratory entry points
+![Shared laboratory entry points](presentation/laboratory/entry-points-v037.svg)
+Developer Tools and standalone webpage share one real-engine laboratory controller and raid presentation. No live progression writes. Navigation concept only; full laboratory interface and gallery reconciliation remain open.
