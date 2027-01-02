@@ -33,7 +33,7 @@ try{
  const expected=attack(fx,[{card:fire,target:'a'}]);
  await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='1';p.quality='high';p.haptics=true;localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(fx));
  await page.reload();await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
- await page.locator('.reaction-fx[data-reaction="Overload"] svg path').waitFor({state:'attached'});
+ await page.locator('.reaction-fx[data-reaction="Overload"] svg path').waitFor({state:'attached'});assert.equal(await page.locator('.reaction-ingredients svg').count(),2);assert.equal(await page.locator('.reaction-result svg').count(),1);
  await page.locator('.impact-cluster [data-lane="reaction-damage"]').waitFor();
  await page.locator('.impact-cluster [data-lane="direct"]').waitFor();
  assert.equal(await page.locator('.impact-cluster [data-lane="reaction-damage"]').count(),1);
@@ -41,6 +41,25 @@ try{
  await skipArena();
  const resolved=load(await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1')));
  assert.equal(resolved.enemies[0].hp,expected.enemies[0].hp);assert.equal(resolved.rng,expected.rng);
+ // Katana passive: a real qualifying survivor must receive the execution event.
+ let kat=start({...defaultSetup(),scenario:'solo',weapon:'WPN-003',gear:[]});
+ const bladeCard=kat.setup.deck.find(id=>cardById(id).elements.length===1);
+ kat.hand=[bladeCard];kat.draw=kat.setup.deck.filter(id=>id!==bladeCard);kat.spent=[];kat.enemies[0].hp=cardById(bladeCard).damage+1n;
+ const cut=attack(kat,[{card:bladeCard,target:'a'}]);assert(cut.events.some(e=>e.source==='execute'));assert.equal(cut.phase,'victory');
+ await page.evaluate(raw=>localStorage.setItem('zombie-heist-alpha-v1',raw),save(kat));await page.reload();
+ await page.locator('.hand [data-card="'+bladeCard+'"]').click();
+ assert.equal(await page.locator('.hand .selected').evaluate(el=>getComputedStyle(el).borderTopColor),await page.locator('.hand .selected').evaluate(el=>{const c=document.createElement('span');c.style.color=getComputedStyle(el).getPropertyValue('--element');el.append(c);const v=getComputedStyle(c).color;c.remove();return v}));
+ await page.locator('#commit').click();await page.locator('.execution-slash').waitFor({state:'attached'});await page.locator('#earned').waitFor();
+ // Fatal actual incoming damage, casual retry and classic terminal reload.
+ const {endRound}=await import('./dist/combat/combat-engine.js');
+ for(const mode of ['casual','classic']){
+  let dying=start({...defaultSetup(),scenario:'solo',mode,gear:[]});dying.hp=1n;
+  const dead=endRound(dying,[]);assert.equal(dead.phase,'defeat');
+  await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='0';localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(dying));await page.reload();
+  await page.locator('#pass').click();const n=await page.locator('.hand .card').count();for(let k=0;k<n;k++)await page.locator('.hand .card').nth(k).click();await page.locator('#end').click();
+  await page.locator('.defeat-dialog').waitFor();assert.equal(await page.locator('[data-defeat-retry]').count(),mode==='casual'?1:0);assert.equal(load(await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1'))).hp,0n);
+  await page.reload();await page.locator('.defeat-dialog').waitFor();if(mode==='casual'){await page.locator('[data-defeat-retry]').click();await page.locator('#pass').waitFor();assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('raid-defeated')),false)}
+ }
  // A deterministic victory fixture is created by the real engine, not by the UI.
  let s=start({...defaultSetup(),scenario:'solo'});s.enemies[0].hp=1n;s=attack(s,[{card:s.hand[0],target:'a'}]);assert.equal(s.phase,'victory');
  await page.evaluate(raw=>localStorage.setItem('zombie-heist-alpha-v1',raw),save(s));await page.reload();
