@@ -173,3 +173,6 @@ FR-095 Q396–400: adaptive laboratory layout with clean raid mode; supported li
 
 ## Current v037 requirements trace (Q382–401)
 FR-094 / T76: Q382–390 art identity, adaptive outlines, separate upgrade/class/element signals, premium depth and idle restrictions, Q324 Ice snowfall, ground reticle, shared inspection and Q386 six layered reaction artworks. FR-094/095 / T76–77: Q401 artwork laboratory uses actual shared assets. FR-095 / T77: Q391–400 dual entry, presets/custom actor statuses, deterministic replay/step, synchronized inspector, adaptive layout, isolated presentation tuning/profiles, labelled controlled RNG and reproducible export. See [36](36-art-collectibles-laboratory.md) for the normative design. All v037 implementation and acceptance checks pending; v036 regression obligations remain.
+
+## v037 implementation trace checkpoint
+FR-094–095 partially implemented; see [implementation status](38-v037-implementation-status.md). Do not mark satisfied until remaining scope and T76–77 evidence are complete.

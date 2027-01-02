@@ -181,3 +181,6 @@ Q390 D: shared subtle breathing plus sparse character-specific idle gestures, su
 
 ## v037 presentation instrumentation and tuning (Q393–401)
 Laboratory uses actual shared playback, art, audio and haptics; action/card/event/presentation-stage stepping and synchronized event inspector preserve event causality. Record real timing, frame duration, FPS and supported cue outcomes, not fabricated physical vibration evidence. Lab-only parameter tuning and profiles may compare current defaults; no automatic baseline change. Preserve speed, instant/reduced-motion, bounded layers, rate budgets, actual event attribution and independent toggles. Artwork preview uses the same actual supported animation paths; see [36](36-art-collectibles-laboratory.md), T76–77. No runtime implementation yet.
+
+## v037 implementation checkpoint
+Shared reaction renderer with three independently animated SVG groups per reaction is connected to existing FeedbackSystem. Full stage metrics, tuning and device verification pending. See [38](38-v037-implementation-status.md).

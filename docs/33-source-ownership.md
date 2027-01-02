@@ -34,3 +34,12 @@ Planned ownership (not runtime paths): presentation collectible renderer and art
 | Real playback controls, inspector, metrics, tuning/profile and diagnostic export | 36, 10, 17 | FR-095/T77 |
 | Artwork Laboratory shared preview | 36, 17; category registers | FR-094/095/T76–77 |
 The existing combat facade and source table above remain the current runtime; no paths invented or new modules created. Planned ownership is not a production architecture migration. See [documentation audit](37-v037-documentation-audit.md).
+
+## v037 actual source paths (supersedes planned-only section)
+| Source path (under alpha/) | Responsibility | Owning specs | Verification |
+|---|---|---|---|
+| presentation/art/art.js | Shared collectible and zombie artwork, layered reaction motifs | 36,17,10 | laboratory.test.mjs |
+| laboratory/session.js | Fixture validation, isolated real engine commands, trace and deterministic replay | 36,04,20,28–31 | laboratory.test.mjs |
+| ui.js | Shared raid playback and initial lab controller | 36,17,10 | browser-smoke.mjs |
+| build.mjs | Shared offline application and standalone lab packaging | 04,36 | laboratory.test.mjs |
+Partial implementation; full controlled RNG and tuning modules not yet present. See [38](38-v037-implementation-status.md).

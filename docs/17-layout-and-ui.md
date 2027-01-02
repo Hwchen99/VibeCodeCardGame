@@ -195,3 +195,6 @@ Q396–401: adaptive lab sidebar/mobile drawer/clean raid, tuning and profiles, 
 
 ## Current v037 layout and reference precedence
 The approved [art and laboratories design](36-art-collectibles-laboratory.md) supersedes older concept art showing generic collectible glyphs, head/enclosing target rings, or animated ordinary collectibles; retain historical layout geometry only where still approved. Target indication is one stationary ground reticle at feet/avatar bottom, independent of moving art, HP and statuses. Shared inspection spans all collectible categories, preserving their real identity and discovery. Lab sidebar/mobile drawer/clean mode mount shared raid UI; live tuning/profiles and diagnostic tools remain lab-only. See [gallery](ui-concepts/README.md) for current concepts and historical/reference boundaries; no runtime or device acceptance implied.
+
+## v037 implementation checkpoint
+Actual raid renderer uses shared artwork and ground marker styling; Settings and standalone lab entry present. JSON fixture editor and overlay panel are initial implementations; full adaptive layout, visual actor controls and premium art acceptance pending. See [38](38-v037-implementation-status.md).

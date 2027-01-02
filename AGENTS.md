@@ -111,3 +111,6 @@ Before each implementation increment/PR or requested full documentation review, 
 
 ## Current task — v0.3.7 design baseline (supersedes historical next tasks)
 PR22 v0.3.6 merged 2027-01-02; one-tap Pass enters discard selection, End Round commits. Q382–401 accepted; use docs/36-art-collectibles-laboratory.md, FR-094–095/T76–77 and docs/37-v037-documentation-audit.md. Q381 deferred; Q402 unused and no mandatory design question remains. Design branch docs/v037-art-laboratory. Owner requested repository-wide documentation reconciliation, not runtime implementation. Wait for explicit cooking authorization; prepare full feature branch before opening PR. No merge, deploy, production engine, new mechanics or save-schema authorization.
+
+## Current implementation checkpoint (supersedes pre-authorization instructions)
+PR23 merged; owner explicitly authorized v037 implementation. Feature branch `feat/alpha-v037-art-laboratory`. Initial shared art and isolated real-engine laboratory code present; test and build wiring added. Continue remaining Q382–401 scope, validate all .mjs suites and browser smoke, reconcile all documentation and gallery before opening implementation PR. No merge/deploy authorization.

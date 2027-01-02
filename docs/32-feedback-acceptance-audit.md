@@ -32,3 +32,6 @@ PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, singl
 
 ## v037 follow-up acceptance boundary
 The original PR20 audit remains open for actual-device feel, timing, artwork and cue fidelity. PR22 merged; final Combat Alpha and Mobile WASM success is historical evidence recorded in [35](35-recording-corrections.md). Q382–401 add shared artwork, ground reticle, real-engine Combat Laboratory and Artwork Laboratory under FR-094–095/T76–77. Use actual fixture/commands, event IDs, playback instrumentation and diagnostic exports to investigate outstanding feedback; old synthetic demonstration frames are not valid laboratory evidence. Full gallery redraw, v037 runtime tests and device acceptance remain open. See [36](36-art-collectibles-laboratory.md), [37](37-v037-documentation-audit.md).
+
+## v037 implementation checkpoint
+Initial runtime commits and authored tests recorded in [38](38-v037-implementation-status.md); no v037 test/device pass claimed.

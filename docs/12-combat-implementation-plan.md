@@ -39,3 +39,6 @@ PR22 merged on 2027-01-02. [Recording correction register](35-recording-correcti
 
 ## Next authorized-design increment: v0.3.7 (implementation authorization pending)
 Use [36](36-art-collectibles-laboratory.md), Q382–401 and FR-094–095/T76–77. Proposed dependency order: (1) audit existing assets/rendering, actual engine/playback and baseline tests; (2) shared collectible/art/status/reaction rendering and stationary ground reticle; (3) isolated real-engine fixtures, controlled RNG and deterministic replay with both entry points; (4) step controls, actual timeline/inspector, tuning profiles and diagnostic exports; (5) shared Artwork Laboratory; (6) complete gallery reconciliation, localization, offline/browser/device acceptance and full documentation review. Each stage preserves current mechanics, normal raid behavior, exact whole numbers and v1 saves. No fabricated effects, duplicate engine or live progression writes. Prepare the complete branch before PR. No additional speculative grilling or runtime changes without owner authorization. See [pre-cook review](23-pre-cook-review.md).
+
+## v037 implementation checkpoint
+Initial art registry, shared UI and isolated session present. Complete controlled RNG, replay playback, stage controls, tuning profiles, diagnostics and gallery reconciliation before PR. See [38](38-v037-implementation-status.md).

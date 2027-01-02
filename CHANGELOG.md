@@ -53,3 +53,6 @@ PR22 merged on 2027-01-02. [Recording correction register](docs/35-recording-cor
 - Q382–401: shared outline art, premium/static collectible hierarchy, fixed ground reticle, six layered reaction artworks, zombie idle motion, real-engine Combat Laboratory and shared Artwork Laboratory.
 - FR-094–095/T76–77; isolated fixtures, deterministic replay, stepped playback, actual instrumentation, lab-only tuning/RNG and diagnostic exports.
 - Repository-wide documentation and gallery-reference reconciliation; see [audit](docs/37-v037-documentation-audit.md) and [design](docs/36-art-collectibles-laboratory.md). No runtime implementation, v037 test execution, release or device acceptance claimed.
+
+## Unreleased v0.3.7 implementation checkpoint
+Added original outline art, four enemy variants, six layered reactions, ground marker, inspection/idle treatment, isolated engine fixtures, standalone lab build entry and initial replay/inspector/export/artwork workspace. Added partial T76–77 assertions and CI wiring. Full tuning, controlled RNG, step granularity, artwork hierarchy and acceptance incomplete. No release or verified test pass.

@@ -64,3 +64,6 @@ Q396–401: isolate lab presentation profiles, controlled RNG and diagnostic exp
 
 ## Current v037 architecture boundary (Q382–401)
 The [art and laboratory design](36-art-collectibles-laboratory.md) is authoritative for the shared collectible renderer, adaptive artwork, ground reticle, isolated actual-engine laboratory, replay and stepping, inspector, tuning and diagnostic profiles. Lab entry points share one composition root and actual presentation modules. Lab fixtures, controlled RNG, profile edits and exports are isolated from live progression and persistence; no invented combat outcomes, duplicated simulator or synthetic event playback. Design only; Q402 unused, explicit implementation authorization required. See [source ownership](33-source-ownership.md), [pre-cook gate](23-pre-cook-review.md) and [requirements](03-requirements.md).
+
+## v037 physical implementation checkpoint
+`alpha/presentation/art/art.js` owns shared artwork; `alpha/laboratory/session.js` calls the existing compiled combat facade with validated fixture state and command recording. `alpha/ui.js` integrates laboratory mode and normal raid playback; `alpha/build.mjs` produces both offline entries. Controlled RNG injection and full stage-level playback pending. See [38](38-v037-implementation-status.md).

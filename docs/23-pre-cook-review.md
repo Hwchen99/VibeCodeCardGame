@@ -50,3 +50,6 @@ PR22 merged 2027-01-02. See [35](35-recording-corrections.md): Q377–380, singl
 
 ## Current pre-cook gate — v0.3.7
 Q382–401 accepted; no mandatory design questions remain. PR22 merged 2027-01-02; final Combat Alpha run 53243756347 and Mobile WASM run 53243756273 succeeded at head 943d23f10b76059b6db2f130081385acfc56b423deea2d067638b3a3f4b3fe56. Historical runtime evidence, not v037 acceptance. On explicit cook authorization, implement FR-094–095/T76–77 per [36](36-art-collectibles-laboratory.md) and [M2 plan](12-combat-implementation-plan.md); inspect renderer/assets, event/command/RNG paths, playback and persistence first. Preserve mechanics, v1 saves, single-tap Pass and discovery/reward isolation. Complete affected SVGs, automated regression and device gates. Exact palette, upgrade milestone and timing remain TBD/tunable; no invented progression. Q381 deferred, Q402 unused. Full Markdown review: [37](37-v037-documentation-audit.md). Documentation only; no PR, implementation, merge or deploy requested.
+
+## v037 implementation checkpoint
+PR23 merged and explicit owner cooking authorization received; pre-cook design gate closed, runtime completeness and verification open. See [38](38-v037-implementation-status.md).

@@ -81,3 +81,6 @@ Retain existing gallery SVGs as historical layout/choreography references or cur
 - On explicit owner authorization, implement in the dependency order in [12](12-combat-implementation-plan.md), preserving actual engine rules, v1 saves, finite deck, hidden discovery, exact arithmetic and event order.
 - Verify actual lab isolation, deterministic fixtures/replay, controlled RNG eligibility, actual shared renderer/playback, reduced motion/instant, portrait/landscape, local/offline builds, accessibility, diagnostic exports and device acceptance under T76–77. Exact palette, premium milestone and tuning ranges remain TBD/proposed.
 - Prepare and review the entire feature branch before opening a PR. Do not merge, deploy or start implementation on documentation approval alone.
+
+## v037 implementation checkpoint
+The preceding audit records merged PR23 design reconciliation. Implementation now authorized; current checkpoint is [38](38-v037-implementation-status.md). Final full audit remains required before implementation PR.
