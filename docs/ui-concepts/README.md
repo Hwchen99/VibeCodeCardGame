@@ -229,3 +229,7 @@ Supersedes generic glyph art in reaction-identities-v034 as the artwork target. 
 ## Q387 adaptive outlines
 ![Same artwork at three scales](inventory/adaptive-outlines-v037.svg)
 Size-dependent contour emphasis and internal detail, independent of upgrade colour. Stroke weights illustrative, not production values. Remaining gallery redesign open.
+
+## Q388 artwork lighting hierarchy
+![Ordinary outlines and premium depth](inventory/artwork-depth-v037.svg)
+Ordinary minimal-fill outline; upgraded outline colour/glow independent; Legendary or top-upgraded cards gain material shading/highlights, with Q324 Ice snowfall retained. Colours illustrative, no thresholds or finite upgrade cap approved. This supersedes filled ordinary artwork examples in earlier references; remaining gallery reconciliation outstanding.
