@@ -29,3 +29,7 @@ CI run 52725484647: checkout, native Rust unit tests, WASM and TypeScript builds
 | Retention/pass, victory/defeat, other browser/device matrix | Not explicitly verified |
 
 Disposition: promising feasibility evidence; production stack approval pending owner decision. Next: explicit combo/damage fixtures and event playback, further mobile testing. Do not claim full combat conformance.
+
+
+## Current baseline: v0.3.6 / PR22
+Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
