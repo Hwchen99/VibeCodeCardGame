@@ -149,3 +149,5 @@ T76: art/reticle and shared inspection across card, weapon, gear, set, normal/el
 T76 extension Q386: six reaction identities use distinct layered vector artwork; independently animated components, real event activation, no fake damage, instant/reduced motion and quality cleanup; visual acceptance separate.
 
 T76 Q387: compare same asset at small gear slot, card, combat avatar and enlarged inspection; silhouette remains readable, fine details appear at larger sizes, no clipping or changed upgrade/class semantics.
+
+T76 Q388: ordinary art minimal-fill; enhanced material shading only for actual Legendary or top-upgraded card presentation fixtures. Verify independent outline colour/glow, adaptive strokes, normal/elite/boss class semantics, top-upgrade Ice snowfall and reduced-motion/quality handling; no discovery leaks.
