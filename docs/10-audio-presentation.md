@@ -172,3 +172,5 @@ Q382–385: art is not a generic UI icon; strong silhouette, internal details, s
 Q386 C: independently animated vector layers for Overload combustion/arcs/sparks, Thermal Shock heat distortion and frost fracture, Shatter faceted shards, Steam vapour lobes/wisps, Electrocution branching arcs, Deep Freeze growing crystals. Use actual events only; no damage for non-damaging reactions. Keep persistent status art distinct, speed/reduced motion/quality respected, decorative layers capped and target readable.
 
 Q387 D: adapt artwork outline weight to rendered size; maintain recognizable silhouette at small scale, finer interior details in inspection. Do not thicken status or targeting layers as a side effect.
+
+Q388: baseline minimal-fill outline art; hybrid shaded/highlighted material treatment only for Legendary collectibles or top-upgraded cards. Preserve element/upgrade/class outline colours and bounded local status/reaction effects; top-upgrade Ice snowfall unchanged. Reaction artwork Q386 remains independently layered and is not reclassified as collectible rarity art.
