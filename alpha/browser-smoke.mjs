@@ -56,10 +56,15 @@ try{
  const bladeCard=kat.setup.deck.find(id=>cardById(id).elements.length===1);
  kat.hand=[bladeCard];kat.draw=kat.setup.deck.filter(id=>id!==bladeCard);kat.spent=[];kat.enemies[0].hp=cardById(bladeCard).damage+1n;
  const cut=attack(kat,[{card:bladeCard,target:'a'}]);assert(cut.events.some(e=>e.source==='execute'));assert.equal(cut.phase,'victory');
- await page.evaluate(raw=>localStorage.setItem('zombie-heist-alpha-v1',raw),save(kat));await page.reload();
+ await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='1';localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(kat));await page.reload();
  await page.locator('.hand [data-card="'+bladeCard+'"]').click();
  assert.equal(await page.locator('.hand .selected').evaluate(el=>getComputedStyle(el).borderTopColor),await page.locator('.hand .selected').evaluate(el=>{const c=document.createElement('span');c.style.color=getComputedStyle(el).getPropertyValue('--element');el.append(c);const v=getComputedStyle(c).color;c.remove();return v}));
- await page.locator('#commit').click();await page.locator('.execution-slash').waitFor({state:'attached'});await page.locator('#earned').waitFor();
+ assert.equal(await page.locator('#speed').inputValue(),'1','execution fixture must use normal animation speed');
+ await page.evaluate(()=>{window.__executionAnimations=[];const animate=Element.prototype.animate;Element.prototype.animate=function(frames,options){const animation=animate.call(this,frames,options);if(this.classList.contains('execution-slash'))window.__executionAnimations.push({duration:animation.effect.getTiming().duration,target:this.closest('[data-victim]')?.dataset.victim,frames:animation.effect.getKeyframes().map(f=>({opacity:f.opacity,transform:f.transform}))});return animation}});
+ await page.locator('#commit').click();await page.locator('#earned').waitFor();
+ const slashes=await page.evaluate(()=>window.__executionAnimations);
+ assert.equal(slashes.length,1,'exactly one real execution slash animation');assert.equal(slashes[0].duration,110);assert.equal(slashes[0].target,'a');assert(slashes[0].frames.some(f=>f.opacity==='1'||f.opacity===1),'slash reaches visible opacity');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1')),save(cut),'execution playback must preserve resolved save');
  // Fatal actual incoming damage, casual retry and classic terminal reload.
  const {endRound}=await import('./dist/combat/combat-engine.js');
  for(const mode of ['casual','classic']){
