@@ -165,3 +165,6 @@ Restore severity-dependent whole-screen shake synchronized with actual heavy/cri
 
 ## v0.3.6 recording correction
 v036 recording correction: accelerating counter with stronger final squash and synchronized impact, distinct critical/overkill/reaction/execute typography, execution clipped split artwork and fast 110ms slash, larger growing wave announcement and slide-in, selection combo icon and actual base-to-combo direct subtotal preview excluding equipment/reactions. Shorter overlapping gear and reaction presentation delays; no event arithmetic changes except approved Physical card baseline. Proposed timing tunable; no claim of complete timeline refactor or device acceptance.
+
+## Q382–385 art and laboratory design
+Q382–385: art is not a generic UI icon; strong silhouette, internal details, selective colour. Preserve meaningful animated parts and actual reaction/impact choreography. Upgrade colour and subtle glow on gear art outline; upgraded cards only, preserve element colour separately. Q324 highest-upgrade Ice snowfall reaffirmed, milestone TBD because upgrades unbounded. Elite/boss class outline only, normal base outline. Ground reticle independent of hit motion. Shared collectible inspection effects across all categories.
