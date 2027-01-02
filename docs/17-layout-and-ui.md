@@ -180,3 +180,5 @@ Q382–385: recognizable outlined object/character art with selective colour; up
 Q387 D: same art asset across surfaces, size-aware outline weight and detail visibility. No change to layout dimensions, element identity, upgrade/class colours or target reticle.
 
 Q388: ordinary collectibles and characters minimal-fill outline rendering; Legendary collectibles or top-upgraded cards gain material shading and highlights. Same asset framework and adaptive stroke; preserve actual discovery/upgrade data, element cues and Q324 snowfall.
+
+Q389: idle collectible art static; Legendary or top-upgraded card ambient glow only. Existing upgrade outline glow and Ice snowfall retained as distinct cues. Zombie idle movement does not move HP, target reticle or status indicators.
