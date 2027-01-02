@@ -26,3 +26,7 @@ M2 implements combat foundations, cards, elements, gear, enemies and presentatio
 
 ## Current modular ownership and visual trace
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
+
+
+## Current baseline: v0.3.6 / PR22
+Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.
