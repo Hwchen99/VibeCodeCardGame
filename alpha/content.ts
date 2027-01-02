@@ -4,7 +4,7 @@ export type Card = {id:number; name:string; rank:number; elements:Element[]; dam
 export const elements:Element[]=['Fire','Electric','Ice','Water','Physical'];
 const templates:{name:string;elements:Element[]}[]=[
 {name:'Chilli Powder',elements:['Fire']},{name:'Faulty Battery',elements:['Electric']},{name:'Ice Cubes',elements:['Ice']},{name:'Water Balloon',elements:['Water']},{name:'Brick',elements:['Physical']},{name:'Wet Socket',elements:['Water','Electric']},{name:'Frozen Spark',elements:['Ice','Electric']},{name:'Boiling Kettle',elements:['Fire','Water']}];
-export const cards:Card[]=Array.from({length:24},(_,id)=>{const t=templates[id%templates.length],rank=1+id%9;return {id,...t,rank,damage:BigInt(8+2*rank),stacks:3}});
+export const cards:Card[]=Array.from({length:24},(_,id)=>{const t=templates[id%templates.length],rank=1+id%9;return {id,...t,rank,damage:BigInt(8+2*rank)*(t.elements.includes('Physical')?3n:2n)/2n,stacks:3}});
 export type Item={id:string;name:string;description:string;icon:string;kind:'weapon'|'gear';capacity?:number;pending?:boolean;flavour?:string};
 export const items:Item[]=[
 {id:'WPN-001',name:'Christmas Tree Trunk',description:'25% chance to stun on direct hit.',icon:'tree',kind:'weapon'},
