@@ -173,3 +173,6 @@ Attack selected cards stay raised with element border unchanged and numbered ord
 
 ## v0.3.6 recording correction
 v036: single Pass tap converts attack selection into discard selection; End Round confirms, retain limit unchanged. Remove extra confirmation Q376. Live qualifying combo glyphs and base-to-combo subtotal excluding gear/reactions; brighten selected cards on strengthening, remove icons when broken. Growing wave arrival plus small breathing HUD text. Existing split-art/counter/wave and selection concepts remain target.
+
+## Q382–385 art and laboratory design
+Q382–385: recognizable outlined object/character art with selective colour; upgraded gear outline + subtle glow, upgraded cards only receive upgrade outline while elemental identity stays readable; Q324 top-upgrade Ice snowfall remains required. Elite/boss outline treatment only; exact palette TBD. Replace head/portrait target ring with stationary ground reticle at feet/bottom of avatar. Shared collectible inspection for cards, weapons, gear, sets and normal/elite/boss zombies; same tilt, reflection, parallax, spring return; category-specific details and discovery restrictions. See 36 and gallery.
