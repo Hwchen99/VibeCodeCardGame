@@ -81,3 +81,7 @@ Equipment ownership, current code paths, related visual references and verificat
 
 ## WPN-003 Alpha execution verification correction
 Current Alpha threshold inclusive <=15% after actual direct damage to surviving target, equipped active Katana. Current Drawer boss fixture immune; implementation uses boss flag, while production design specifies selected boss resistance, so per-archetype resistance remains a tracked future discrepancy, not authorized balance change. Actual execution distinct from direct lethal hit. Fast clean slash, immediate numeral, no ordinary count-up or delayed gear ceremony (Q351); T71 covers real qualifying target and presentation, threshold, disabled weapon, resistance and direct lethal. Owner reports passive feels absent; cause of specific encounter not confirmed.
+
+
+## Current baseline: v0.3.6 / PR22
+See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.

@@ -67,3 +67,7 @@ Equipment ownership, current code paths, related visual references and verificat
 
 ## v0.3.5 owner playtest corrections
 See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
+
+
+## Current baseline: v0.3.6 / PR22
+See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.

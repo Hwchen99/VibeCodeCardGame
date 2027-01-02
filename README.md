@@ -20,7 +20,7 @@ A single-player finite-deck combat roguelike with ordered attack sequences, elem
 | [Contributing](CONTRIBUTING.md) | Development workflow |
 | [Changelog](CHANGELOG.md) | Change history |
 
-Next: PR20 corrective combat feedback and modularization acceptance; Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
+Next: PR22 recording-driven combat feedback and Physical balance acceptance; Android device feasibility and production engine approval remain pending. No release, license, budget or schedule is committed. This baseline is not an ISO certification claim.
 
 ## Gameplay specifications
 
@@ -57,7 +57,11 @@ Next: PR20 corrective combat feedback and modularization acceptance; Android dev
 - Combat Alpha: after merge/deploy, /alpha/ (separate experimental build). Before merge, use the Combat Alpha CI artifact or run `node alpha/build.mjs` and open `alpha/dist/combat-alpha-offline.html`. See [alpha notes](alpha/README.md).
 
 ## Current development scope
-PR #20 corrective Combat Alpha feedback and modularization; the combat engine entry point is `alpha/combat/combat-engine.ts`, not a whole-game engine. See [source ownership map](docs/33-source-ownership.md) and [open acceptance audit](docs/32-feedback-acceptance-audit.md). Future progression, inventory, economy, world and generation implementations are not authorized by this refactor. Code ownership is declared in [.github/CODEOWNERS](.github/CODEOWNERS).
+PR #22 corrective Combat Alpha feedback; the combat engine entry point is `alpha/combat/combat-engine.ts`, not a whole-game engine. See [source ownership map](docs/33-source-ownership.md) and [open acceptance audit](docs/32-feedback-acceptance-audit.md). Future progression, inventory, economy, world and generation implementations are not authorized by this refactor. Code ownership is declared in [.github/CODEOWNERS](.github/CODEOWNERS).
 
 ## Current owner playtest correction
-PR20 merged; v0.3.5 corrective feature branch in preparation. See [playtest correction register](docs/34-playtest-corrections.md). Existing audit stays open, no new PR or verified deployment yet.
+PR20 and PR21 merged; PR22 v0.3.6 recording correction is open. See [playtest correction register](docs/34-playtest-corrections.md). Existing visual acceptance audit stays open; PR22 CI and device acceptance pending.
+
+
+## Current baseline: v0.3.6 / PR22
+Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](docs/35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.

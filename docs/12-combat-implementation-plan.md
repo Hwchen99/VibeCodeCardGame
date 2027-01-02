@@ -32,3 +32,7 @@ See [pre-cook review](23-pre-cook-review.md), UI-SPEC-001, AV-001 and LOC-SPEC-0
 
 ## Current modular ownership and visual trace
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
+
+
+## Current baseline: v0.3.6 / PR22
+See [recording correction register](35-recording-corrections.md) for Q377–380 Physical +50% base damage, original-element combos, two-step Pass and current feedback acceptance. Historical fixture values and prior PR statuses are not current requirements. No new conversion gear or upgrade engine authorized.

@@ -28,3 +28,7 @@ Status taxonomy ownership: 28 shared status system, 29 elemental debuffs, 30 rea
 
 ## PR preparation gate
 Owner-approved workflow: complete and review documentation, UI references, code and tests on the feature branch before opening its PR. For corrections to an open PR, stage related commits and publish a consolidated fast-forward update. CI is requested only by the resulting PR/update; report actual run evidence and do not repeatedly dispatch checks.
+
+
+## Current baseline: v0.3.6 / PR22
+Complete all affected documents, SVGs, code and tests on the feature branch; create the requested PR once. For an existing PR use one staged fast-forward update after review; configure same-PR workflow concurrency to cancel obsolete runs where supported. Never weaken tests or merge without owner approval. [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.

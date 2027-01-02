@@ -44,3 +44,7 @@ Rename experimental engine to combat-engine and group combat, shared, and feedba
 
 ## Unreleased v0.3.5 corrective branch
 Owner device feedback after merged PR20: restore shake, Katana execution, reaction icons, stronger connected gear activation, no redundant yellow selected-card outline, vibration diagnostic (Firefox/Chrome no physical vibration reported), terminal defeat presentation. Q374–376: raised-only selection and two-tap Pass with selected cards carried into discard. Documentation and visual trace 34; implementation partial, tests/device acceptance outstanding. No new balance or save rules.
+
+
+## Current baseline: v0.3.6 / PR22
+Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](docs/35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.

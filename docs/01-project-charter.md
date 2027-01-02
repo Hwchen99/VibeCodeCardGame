@@ -15,3 +15,7 @@ Complete run playable; browser and desktop share rules; identical seed and actio
 
 ## Constraints and approvals
 KISS, data-driven systems, no needless complexity. Public repository; license and engine pending. No schedule/budget commitment. Owner reviews design baseline, engine selection, vertical slice and release readiness.
+
+
+## Current baseline: v0.3.6 / PR22
+Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.

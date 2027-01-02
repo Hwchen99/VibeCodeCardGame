@@ -48,3 +48,7 @@ Owner requests replacing the growing monolithic experimental engine with distinc
 
 ## Approved scoped naming and source layout
 Combat engine is the experimental simulation facade at `alpha/combat/combat-engine.ts`, not the whole-game engine. Physical module paths and spec ownership: [source ownership map](33-source-ownership.md). A future top-level game coordinator and progression/economy/inventory/world/generation subsystems remain design-only. Current partial extraction is not a completed architecture migration; damage, raid and persistence still reside in combat facade and UI remains partly monolithic.
+
+
+## Current baseline: v0.3.6 / PR22
+Current approved changes and outstanding acceptance are centralized in [v0.3.6 correction register](35-recording-corrections.md). Historical sections preserve prior evidence and are not current requirements. Q377–380 and revised two-step Pass supersede earlier balance/confirmation descriptions; no new conversion gear or upgrade engine authorized.

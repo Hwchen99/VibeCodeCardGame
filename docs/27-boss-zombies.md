@@ -20,3 +20,7 @@ Guaranteed Drawer Pen is approved design only; no runtime loot implementation. S
 
 ## Modular ownership navigation
 See [source ownership](33-source-ownership.md) for current implementation paths, gallery categories and verification. Existing approved content and deferred mechanics remain unchanged.
+
+
+## Current baseline: v0.3.6 / PR22
+See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.

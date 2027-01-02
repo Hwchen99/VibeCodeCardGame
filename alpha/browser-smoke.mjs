@@ -25,12 +25,10 @@ try{
  await page.setViewportSize({width:360,height:780});await page.locator('#drawer').click();await page.locator('[data-drawer="settings"]').click();await page.locator('#layout').selectOption('auto');await page.locator('[data-close]').click();await within('#pass');await noOverflow();assert(await page.locator('.combatgear').evaluate(el=>el.getBoundingClientRect().top>=document.querySelector('.enemies').getBoundingClientRect().bottom-1),'portrait gear below enemies');
  await page.locator('.hand').evaluate(el=>el.scrollLeft=el.scrollWidth);const offset=await page.locator('.hand').evaluate(el=>el.scrollLeft);assert(offset>0);await page.locator('.hand .card:not(:disabled)').last().click();assert.equal(await page.locator('.hand').evaluate(el=>el.scrollLeft),offset);await page.locator('#cancel').click();assert.equal(await page.locator('.hand').evaluate(el=>el.scrollLeft),offset);
  await page.reload();await page.locator('#pass').waitFor();assert((await page.locator('.raid-title').textContent()).includes('Round 2'));
- // Pass confirmation preserves selected IDs and never mutates the save before End Round.
+ // Pass preserves selected IDs and never mutates the save before End Round.
  const prePass=await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1'));
  await page.locator('.hand .card:not(:disabled)').nth(0).click();await page.locator('.hand .card:not(:disabled)').nth(1).click();
  const picks=await page.locator('.hand .selected').evaluateAll(nodes=>nodes.map(n=>n.dataset.card));
- await page.locator('#pass').click();assert.equal(await page.locator('#pass').innerText(),'Confirm Pass');
- assert.equal(await page.locator('.discard-pick').count(),0);assert.equal(await page.locator('#commit').count(),1);
  await page.locator('#pass').click();assert.deepEqual(await page.locator('.discard-pick').evaluateAll(nodes=>nodes.map(n=>n.dataset.card)),picks);
  assert.deepEqual(await page.locator('.discard-pick .order').allTextContents(),['×','×']);
  assert.equal(await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1')),prePass);
@@ -38,12 +36,13 @@ try{
  // Corrective feedback regression: real engine reaction plus direct damage must coexist.
  let fx=start({...defaultSetup(),scenario:'solo',gear:['GEAR-003'],weapon:'WPN-002'});
  const {cardById}=await import('./dist/content.js');
- const fire=fx.hand.find(id=>cardById(id).elements.includes('Fire'));
+ const fire=fx.setup.deck.find(id=>cardById(id).elements.length===1&&cardById(id).elements[0]==='Fire');
+ fx.hand=[fire];fx.draw=fx.setup.deck.filter(id=>id!==fire);fx.spent=[];
  assert(fire!==undefined);fx.enemies[0].hp=1000n;fx.enemies[0].max=1000n;fx.enemies[0].status.stacks.Electric=3;fx.enemies[0].status.order=['Electric'];
- const expected=attack(fx,[{card:fire,target:'a'}]);
+ const expected=attack(fx,[{card:fire,target:'a'}]);assert(expected.events.some(e=>e.kind==='reaction'&&e.reactionName==='Overload'),'fixture must actually trigger Overload');
  await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='1';p.quality='high';p.haptics=true;localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(fx));
- await page.reload();await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
- await page.locator('.reaction-fx[data-reaction="Overload"] svg path').waitFor({state:'attached'});assert.equal(await page.locator('.reaction-ingredients svg').count(),2);assert.equal(await page.locator('.reaction-result svg').count(),1);
+ await page.reload();assert.equal(await page.locator('#speed').inputValue(),'1');await page.evaluate(()=>{window.__reactionAnimations=[];const original=Element.prototype.animate;Element.prototype.animate=function(frames,options){const a=original.call(this,frames,options);if(this.classList.contains('reaction-fx'))window.__reactionAnimations.push({name:this.dataset.reaction,paths:this.querySelectorAll('svg path').length,duration:a.effect.getTiming().duration});return a}});await page.locator('.hand [data-card="'+fire+'"]').click();await page.locator('#commit').click();
+ await page.locator('.reaction-result svg').waitFor({state:'attached'});assert.equal(await page.locator('.reaction-ingredients svg').count(),2);assert.equal(await page.locator('.reaction-result svg').count(),1);assert.deepEqual(await page.evaluate(()=>window.__reactionAnimations),[{name:'Overload',paths:1,duration:340}]);
  await page.locator('.impact-cluster [data-lane="reaction-damage"]').waitFor();
  await page.locator('.impact-cluster [data-lane="direct"]').waitFor();assert.equal(await page.locator('.impact-cluster').evaluate(el=>getComputedStyle(el).display),'block');assert.equal(await page.locator('.impact-entry[data-collision="overflow"]').count(),0);
  assert.equal(await page.locator('.impact-cluster [data-lane="reaction-damage"]').count(),1);
@@ -71,7 +70,7 @@ try{
   let dying=start({...defaultSetup(),scenario:'solo',mode,gear:[]});dying.hp=1n;
   const dead=endRound(dying,[]);assert.equal(dead.phase,'defeat');
   await page.evaluate(raw=>{localStorage.setItem('zombie-heist-alpha-v1',raw);const p=JSON.parse(localStorage.getItem('alpha-prefs')||'{}');p.speed='0';localStorage.setItem('alpha-prefs',JSON.stringify(p))},save(dying));await page.reload();
-  await page.locator('#pass').click();await page.locator('#pass').click();const n=await page.locator('.hand .card').count();for(let k=0;k<n;k++)await page.locator('.hand .card').nth(k).click();await page.locator('#end').click();
+  await page.locator('#pass').click();const n=await page.locator('.hand .card').count();for(let k=0;k<n;k++)await page.locator('.hand .card').nth(k).click();await page.locator('#end').click();
   await page.locator('.defeat-dialog').waitFor();assert.equal(await page.locator('[data-defeat-retry]').count(),mode==='casual'?1:0);assert.equal(load(await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1'))).hp,0n);
   await page.reload();await page.locator('.defeat-dialog').waitFor();if(mode==='casual'){await page.locator('[data-defeat-retry]').click();await page.locator('#pass').waitFor();assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('raid-defeated')),false)}
  }
