@@ -12,3 +12,5 @@ See [correction register](34-playtest-corrections.md) for current requirements F
 
 ## Current baseline: v0.3.6 / PR22
 See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
+
+Q386 C: reaction artwork uses individually animated vector components, visual identities in [reaction art](ui-concepts/combat/statuses/reaction-art-v037.svg). No change to application, consumption, damage or persistent status rules.
