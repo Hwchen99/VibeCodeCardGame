@@ -91,3 +91,6 @@ Owner requires preparing the full feature branch before opening its PR: finish l
 
 ## Owner playtest corrective scope v0.3.5
 Owner requests fixing post-PR20 feedback regressions and documenting everything. Q374–376 record card selection/Pass refinements; FR-089–092/T71–74. Existing Q340–373 requirements remain authoritative. Prepare all docs, subsystem SVGs, code and executable checks before opening one PR. Current request is documentation consolidation; outstanding implementation and verification remain explicitly open. No production engine, new mechanics, save schema change, merge or deployment authorization.
+
+## v0.3.6 recording correction
+Owner authorizes v036 recording corrections and Q377–380 Physical +50% base balance; remove redundant Pass confirmation, preserve discard picks. Q381 and concrete conversion/upgrade mechanics remain deferred. Review all owning docs and SVGs, .mjs suites, create PR after branch preparation, monitor exact head CI and correct failures; no merge/deploy.
