@@ -61,3 +61,5 @@ Q377–380: Physical remains a high-base-damage card category, +50% versus equiv
 
 ## Q382–385 art and laboratory design
 Q384 C: upgraded cards only receive upgrade-coloured art outline. Preserve original element cues and raised-only selection. Q324 high/top-upgrade Ice snowfall reaffirmed; no finite maximum or exact milestone approved. Shared collectible effects and actual instance identity.
+
+Q388: top-upgraded cards receive enhanced material shading/highlights in addition to approved upgrade outline and Ice snowfall where applicable. Ordinary cards retain minimal-fill outlines; Legendary exception applies only if content actually qualifies. No top milestone or maximum level defined.
