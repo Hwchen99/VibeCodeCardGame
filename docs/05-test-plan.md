@@ -153,3 +153,5 @@ T76 Q387: compare same asset at small gear slot, card, combat avatar and enlarge
 T76 Q388: ordinary art minimal-fill; enhanced material shading only for actual Legendary or top-upgraded card presentation fixtures. Verify independent outline colour/glow, adaptive strokes, normal/elite/boss class semantics, top-upgrade Ice snowfall and reduced-motion/quality handling; no discovery leaks.
 
 T76 Q389: ordinary collectible idle static, premium glow without idle transform, prior upgrade outline glow and Ice snowfall retained; zombie idle independent of HUD/reticle, reduced motion/instant static, no fake attack cues.
+
+T76 Q390: breathing and occasional archetype gesture on living idle zombie only; verify interruption on actual actions/impacts, Frozen and defeat, no damage/status/audio/haptic events, stationary reticle and HUD, reduced motion/instant and background cleanup.
