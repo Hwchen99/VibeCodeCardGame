@@ -188,3 +188,5 @@ Q391 D: expose Combat Laboratory through Safehouse Settings Developer Tools and 
 Q392–393 D: laboratory preset/custom fixture editor with independent player/enemy status selectors and normal/auto/step/pause/resume/restart/replay controls. See 36; exact layout illustrative.
 
 Q394 D: selectable laboratory stepping granularity (Action / Card or enemy attack / Event / Presentation); see 36.
+
+Q395 D: laboratory unified inspector with synchronized Combat, Presentation, Performance and Timeline views; see 36.

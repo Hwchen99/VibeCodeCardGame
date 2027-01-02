@@ -166,3 +166,5 @@ FR-094: recognizable outlined selective-colour collectible art, upgrade outline/
 FR-095 Q392–393 extension: reusable presets/custom fixtures, independent validated actor statuses, deterministic seed/replay, normal controls and automatic/manual step playback, pause/resume and restart; preserve simulation parity and live-state isolation.
 
 FR-095 Q394: four selectable stepping granularities (action, card/enemy attack, actual event, presentation stage), with deterministic parity and no duplicate side effects.
+
+FR-095 Q395: unified synchronized actual combat, presentation, performance and timeline inspector; read-only instrumentation without simulation side effects.

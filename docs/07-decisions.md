@@ -408,3 +408,5 @@ Q391 D accepted: Combat Laboratory accessible through Safehouse Settings → Dev
 Q392 D accepted: presets and advanced reusable fixtures, independent player/per-enemy debuff and status selection, deterministic seed/replay. Q393 D accepted: normal controls, automatic playback, single-step, pause/resume, restart and identical replay. See 36, FR-095/T77. Q394 next unused; documentation only.
 
 Q394 D accepted: selectable action/card (or enemy attack)/engine event/presentation stage stepping, identical simulation outcomes. See 36, FR-095/T77. Q395 next unused.
+
+Q395 D accepted: synchronized combat, presentation, performance and event/playback timeline inspector. See 36, FR-095/T77. Owner requests subsequent grilling in batches of five or six unresolved questions. Q396 next unused.

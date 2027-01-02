@@ -34,3 +34,6 @@ Normal combat controls, automatic playback, single-step execution, pause, resume
 
 ## Q394 D: selectable step granularity
 Action: complete combat action. Card: individual resolved card or enemy attack. Event: individual actual structured engine event (including equipment activation, status, reaction and damage). Presentation: individual visual/audio choreography stage. All modes preserve identical simulation outcome, event causality, RNG and final state; presentation stepping never mutates simulation or duplicates effects.
+
+## Q395 D: unified laboratory inspector
+Provide synchronized Combat (actual damage calculations, HP changes, RNG, equipment triggers and status changes), Presentation (artwork/animation, particles, audio and haptic timing), Performance (FPS, frame duration and playback bottlenecks), and Timeline (actual engine events aligned with presentation stages) views. Instrument real engine and playback; never fabricate values or consume RNG for inspection. Exact metrics instrumentation and layout pending.

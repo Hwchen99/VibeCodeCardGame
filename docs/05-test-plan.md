@@ -161,3 +161,5 @@ T77 Q391: open lab via both Developer Tools and standalone URL; equivalent fixtu
 T77 Q392–393: customize player and each enemy independently, validate applicable stacks/durations, reject unsupported/invalid states, save/reload custom fixtures; compare normal, automatic, paused/stepped and replay execution for identical actual events and final state with same seed/commands. Restart restores fixture. No duplicate effects, extra RNG or live progress mutation. Pending implementation.
 
 T77 Q394: replay the same fixture/seed/commands in all four stepping modes; compare event order, final state and RNG, inspect stage boundaries and verify no duplicate effects or premature state mutation. Pending implementation.
+
+T77 Q395: compare inspector calculations, HP/status changes, RNG and equipment attribution against actual engine trace; align presentation stages and measured performance with event IDs; distinguish unavailable metrics from measured values; verify inspection does not alter RNG, state or playback outcomes. Pending implementation.

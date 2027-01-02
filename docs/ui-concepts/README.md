@@ -249,3 +249,7 @@ Developer Tools and standalone webpage share one real-engine laboratory controll
 Illustrative preset/custom fixture controls, independent actor status selection and actual-engine playback controls. Exact layout and step granularity TBD; not runtime evidence.
 
 Q394: fixture-editor-v037 includes selectable stepping granularity; controls illustrative, no runtime evidence.
+
+## Q395 laboratory inspector
+![Unified laboratory inspector](presentation/laboratory/inspector-v037.svg)
+Illustrative synchronized views of actual combat and presentation evidence, with measured performance and event timeline. Values/layout illustrative, not runtime measurements.

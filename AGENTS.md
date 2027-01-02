@@ -101,3 +101,5 @@ Owner requires each grill answer recorded in owning specs, decision register, re
 Q386–393 accepted on docs/v037-art-laboratory; see 36 and decision register. Q394 next unused; Q381 deferred. Continue incremental documentation/gallery updates; no runtime authorization.
 
 Q394 D accepted; Q395 next unused. Documentation only.
+
+Q395 D accepted; Q396 next unused. Owner requests batches of five or six unresolved design questions, recording confirmed answers before next batch. Documentation only.
