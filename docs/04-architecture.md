@@ -59,3 +59,5 @@ Design Q382–385 and owner laboratory request: plan shared collectible renderer
 Q391 D: two entry points to one laboratory composition root, importing existing combat facade and shared presentation. Standalone build must use same source modules, not copied logic. Isolate live persistence and progression side effects.
 
 Q392–393: validated actor-specific initial status fixtures and deterministic seed/command replay; separate playback controls from simulation mutation. See 36; no runtime authorization.
+
+Q396–401: isolate lab presentation profiles, controlled RNG and diagnostic exports from live gameplay; use injected lab-only RNG inputs through real rules, actual shared presentation/assets and measured instrumentation. See 36. No runtime authorization.

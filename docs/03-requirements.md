@@ -168,3 +168,5 @@ FR-095 Q392–393 extension: reusable presets/custom fixtures, independent valid
 FR-095 Q394: four selectable stepping granularities (action, card/enemy attack, actual event, presentation stage), with deterministic parity and no duplicate side effects.
 
 FR-095 Q395: unified synchronized actual combat, presentation, performance and timeline inspector; read-only instrumentation without simulation side effects.
+
+FR-095 Q396–400: adaptive laboratory layout with clean raid mode; supported live presentation tuning, isolated profiles/default comparison/export; labelled controlled RNG via actual rules; reproducible diagnostic export. FR-094/095 Q401: shared artwork preview laboratory covering all collectible, enemy, status and reaction categories with supported size/treatment/inspection/animation controls.

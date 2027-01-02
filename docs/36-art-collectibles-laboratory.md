@@ -37,3 +37,11 @@ Action: complete combat action. Card: individual resolved card or enemy attack. 
 
 ## Q395 D: unified laboratory inspector
 Provide synchronized Combat (actual damage calculations, HP changes, RNG, equipment triggers and status changes), Presentation (artwork/animation, particles, audio and haptic timing), Performance (FPS, frame duration and playback bottlenecks), and Timeline (actual engine events aligned with presentation stages) views. Instrument real engine and playback; never fabricate values or consume RNG for inspection. Exact metrics instrumentation and layout pending.
+
+## Q396–401 laboratory completion scope (all D)
+Q396: adaptive developer sidebar on wide screens, collapsible drawer on mobile, clean full-screen raid mode using actual raid layout.
+Q397: laboratory live tuning of supported presentation parameters: duration, easing, hitstop, recoil, shake, art scale, particles, damage typography, sound and haptics; never alter simulation.
+Q398: laboratory-only saved profiles, comparison against current game defaults, export configuration for review; no automatic production setting changes.
+Q399: natural RNG, deterministic seeds and explicitly labelled lab-only controlled RNG inputs routed through actual eligibility and calculation paths; no fabricated events or live RNG changes.
+Q400: export reproducible diagnostic package with fixture, seed, commands, actual event trace, presentation configuration, measured timings, build version and optional screenshots; no live save/private data by default.
+Q401: artwork laboratory for cards, weapons, gear, sets, zombies, status icons and reaction art, adjustable size, supported upgrade/class treatments, backgrounds, inspection and real animation previews; same assets and renderers, no invented progression semantics. Exact UI and tuning ranges delegated to implementation proposals, subject to acceptance. No runtime authorization implied.

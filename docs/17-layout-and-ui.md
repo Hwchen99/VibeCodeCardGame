@@ -190,3 +190,5 @@ Q392–393 D: laboratory preset/custom fixture editor with independent player/en
 Q394 D: selectable laboratory stepping granularity (Action / Card or enemy attack / Event / Presentation); see 36.
 
 Q395 D: laboratory unified inspector with synchronized Combat, Presentation, Performance and Timeline views; see 36.
+
+Q396–401: adaptive lab sidebar/mobile drawer/clean raid, tuning and profiles, RNG controls, diagnostic export and shared artwork preview mode. See 36 and gallery; layout illustrative.

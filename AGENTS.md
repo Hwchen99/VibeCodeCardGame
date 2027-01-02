@@ -103,3 +103,5 @@ Q386–393 accepted on docs/v037-art-laboratory; see 36 and decision register. Q
 Q394 D accepted; Q395 next unused. Documentation only.
 
 Q395 D accepted; Q396 next unused. Owner requests batches of five or six unresolved design questions, recording confirmed answers before next batch. Documentation only.
+
+Q396–401 all D accepted; Q402 next unused if a genuine blocker remains. Owner asks readiness for cooking; design documentation only until explicit implementation authorization. Preserve FR-094–095/T76–77, prepare full branch before PR.

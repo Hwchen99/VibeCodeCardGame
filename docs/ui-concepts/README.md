@@ -253,3 +253,7 @@ Q394: fixture-editor-v037 includes selectable stepping granularity; controls ill
 ## Q395 laboratory inspector
 ![Unified laboratory inspector](presentation/laboratory/inspector-v037.svg)
 Illustrative synchronized views of actual combat and presentation evidence, with measured performance and event timeline. Values/layout illustrative, not runtime measurements.
+
+## Q396–401 laboratory workspace
+![Adaptive workspace and artwork laboratory](presentation/laboratory/workspace-v037.svg)
+Illustrative wide sidebar, mobile drawer and clean raid modes; tuning/profile/RNG/export controls and shared artwork previews. Exact layout, tuning bounds and runtime evidence pending.

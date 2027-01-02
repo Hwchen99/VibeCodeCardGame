@@ -410,3 +410,5 @@ Q392 D accepted: presets and advanced reusable fixtures, independent player/per-
 Q394 D accepted: selectable action/card (or enemy attack)/engine event/presentation stage stepping, identical simulation outcomes. See 36, FR-095/T77. Q395 next unused.
 
 Q395 D accepted: synchronized combat, presentation, performance and event/playback timeline inspector. See 36, FR-095/T77. Owner requests subsequent grilling in batches of five or six unresolved questions. Q396 next unused.
+
+Q396–401 all D accepted: adaptive lab layout; live presentation tuning; isolated saved tuning profiles/default comparison/export; natural/seeded/controlled lab RNG; reproducible diagnostics export; shared artwork laboratory. See 36, FR-094–095/T76–77. Q402 next unused. Owner asks about readiness for implementation; no explicit runtime authorization yet.
