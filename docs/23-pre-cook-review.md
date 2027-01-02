@@ -43,3 +43,7 @@ Audit repository-wide active terminology across docs, skills, Alpha engine, UI, 
 
 ## Current modular ownership and visual trace
 Current PR20 navigation: [source ownership](33-source-ownership.md), [subsystem UI gallery](ui-concepts/README.md), and [open feedback acceptance audit](32-feedback-acceptance-audit.md). Historical implementation plans and visual references do not supersede later owner decisions. No new mechanics or completed acceptance implied.
+
+
+## Current baseline: v0.3.6 / PR22
+See [recording correction register](35-recording-corrections.md) for current feedback, Q377–380 and two-step Pass. Prior acceptance evidence remains historical; no new enemy, status, conversion or upgrade mechanics authorized.
