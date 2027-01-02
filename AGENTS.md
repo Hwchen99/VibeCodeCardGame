@@ -88,3 +88,6 @@ Owner approves scoped combat engine name, subsystem folders, repo-wide document 
 
 ## Branch preparation and CI queue control
 Owner requires preparing the full feature branch before opening its PR: finish logically grouped commits, review owning specifications, visual concepts, code, imports and executable tests together, then create the PR. Do not open a PR prematurely or request repeated workflow runs. For an existing PR, prepare corrections on a staging branch based on its current head, then fast-forward it once after review. Never force-push. Report actual CI evidence, do not equate test success with device acceptance.
+
+## Owner playtest corrective scope v0.3.5
+Owner requests fixing post-PR20 feedback regressions and documenting everything. Q374–376 record card selection/Pass refinements; FR-089–092/T71–74. Existing Q340–373 requirements remain authoritative. Prepare all docs, subsystem SVGs, code and executable checks before opening one PR. Current request is documentation consolidation; outstanding implementation and verification remain explicitly open. No production engine, new mechanics, save schema change, merge or deployment authorization.
