@@ -55,3 +55,5 @@ Current approved changes and outstanding acceptance are centralized in [v0.3.6 c
 
 ## Q382–385 art and laboratory design
 Design Q382–385 and owner laboratory request: plan shared collectible renderer and art asset registry separate from simulation, and isolated laboratory fixture/controller using actual combat commands and shared raid playback, no synthetic events or progress writes. See 36. No empty runtime modules or implementation yet.
+
+Q391 D: two entry points to one laboratory composition root, importing existing combat facade and shared presentation. Standalone build must use same source modules, not copied logic. Isolate live persistence and progression side effects.
