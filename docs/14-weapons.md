@@ -78,3 +78,6 @@ Primary weapon, separate Meatball and Slaughter instances. Meatball adds floor(e
 
 ## Implementation navigation (PR20)
 Equipment ownership, current code paths, related visual references and verification are indexed in [source ownership](33-source-ownership.md). Current feedback acceptance is tracked in [audit](32-feedback-acceptance-audit.md); existing gameplay rules and content approvals are unchanged.
+
+## WPN-003 Alpha execution verification correction
+Current Alpha threshold inclusive <=15% after actual direct damage to surviving target, equipped active Katana. Current Drawer boss fixture immune; implementation uses boss flag, while production design specifies selected boss resistance, so per-archetype resistance remains a tracked future discrepancy, not authorized balance change. Actual execution distinct from direct lethal hit. Fast clean slash, immediate numeral, no ordinary count-up or delayed gear ceremony (Q351); T71 covers real qualifying target and presentation, threshold, disabled weapon, resistance and direct lethal. Owner reports passive feels absent; cause of specific encounter not confirmed.
