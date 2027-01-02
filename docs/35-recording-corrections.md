@@ -5,3 +5,5 @@ Q377–380: Physical base damage 150% of equal-rank elemental baseline; original
 Combat Alpha 53241536115 at 71bab28: build passed, 57/60 tests passed. Corrected three outdated Physical fixtures without removing passive or save assertions. Fresh CI pending. No merge/deploy. Prepare all docs/code/tests before creating a requested PR; existing PR receives a single staged fast-forward. Cancel superseded same-PR runs through workflow concurrency.
 
 [Decisions](07-decisions.md) · [Requirements](03-requirements.md) · [Tests](05-test-plan.md) · [Gallery](ui-concepts/README.md) · [Ownership](33-source-ownership.md).
+
+CI head 02aecc8: Mobile WASM 53242471073 passed; Combat Alpha 53242471086 failed transient Overload selector after Node checks. Explicit single Fire fixture now asserts actual engine Overload before browser playback and records animation identity, geometry and duration before attack; retains cluster and saved-state assertions. Timeout cause not yet conclusively established.
