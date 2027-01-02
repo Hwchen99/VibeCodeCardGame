@@ -58,3 +58,6 @@ Attack picks become the initial discard picks on confirmed Pass; retain identity
 
 ## v0.3.6 recording correction
 Q377–380: Physical remains a high-base-damage card category, +50% versus equivalent elemental base at equal rank. Original committed elements determine combo. Future gear/upgrade effect-specific conversion/additional damage/debuffs; Q381 pending. Pass directly enters discard selection with selected IDs; End Round is the confirmation. Supersedes Q376 extra tap.
+
+## Q382–385 art and laboratory design
+Q384 C: upgraded cards only receive upgrade-coloured art outline. Preserve original element cues and raised-only selection. Q324 high/top-upgrade Ice snowfall reaffirmed; no finite maximum or exact milestone approved. Shared collectible effects and actual instance identity.
