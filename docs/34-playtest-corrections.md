@@ -16,3 +16,6 @@ New/updated browser-smoke and feedback tests are committed on branch for some ro
 
 ## Final branch preparation
 Counter plan now accelerates and holds final impact; measured staggered cluster placement and separate stack-scaled SVG status layers implemented. Seven isolated JavaScript logic tests passed in the connector execution environment, not the complete Node/browser suite. Full CI, actual timing, collision geometry and device acceptance pending. Open corrective PR now per owner instruction.
+
+## PR21 first CI follow-up
+At head 81ec65e, Combat Alpha run 53234633404 passed build, all five Node suites and syntax checks; browser smoke timed out awaiting the transient 110ms execution slash. Mobile WASM run 53234633459 passed. No Android run was returned for this head at check time. The timeout does not prove whether the animation was absent or missed by observation. Strengthen fixture by explicitly selecting 1× and recording the actual Web Animations call before attack, then asserting exactly one visible slash on the correct target, 110ms duration and complete deterministic save equality. No runtime timing or mechanics changed. Fresh CI and device review required.
