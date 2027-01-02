@@ -10,3 +10,6 @@ Configure isolated valid combat state for player/enemy HP, statuses, gear, card 
 FR094–095/T76–77; specs 04,10,16,17,21,24,33. Gallery current art/lab concepts supersede old head reticle and generic glyph art, historical layouts retained as references. No runtime authorization or visual acceptance.
 
 Q386 C: independently animated layered vector artwork for all reactions. Distinct motifs and colours, actual event-driven activation, persistent status appearance separate; static concept in gallery. No runtime implementation authorized.
+
+## Q387 adaptive outline thickness
+Use size-aware stroke weights for the same vector artwork across inventory, raid, deck and inspection. Strengthen outer contour at small sizes and simplify subpixel detail; retain finer interior strokes at larger sizes. Keep upgrade glow/colour and enemy class cues independent. Exact stroke thresholds are proposed tuning, not approved fixed values.
