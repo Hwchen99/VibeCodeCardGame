@@ -184,3 +184,5 @@ Q388: ordinary collectibles and characters minimal-fill outline rendering; Legen
 Q389: idle collectible art static; Legendary or top-upgraded card ambient glow only. Existing upgrade outline glow and Ice snowfall retained as distinct cues. Zombie idle movement does not move HP, target reticle or status indicators.
 
 Q391 D: expose Combat Laboratory through Safehouse Settings Developer Tools and a standalone webpage; shared interface and implementation. Keep normal raid controls/navigation unchanged, preserve safehouse state on return.
+
+Q392–393 D: laboratory preset/custom fixture editor with independent player/enemy status selectors and normal/auto/step/pause/resume/restart/replay controls. See 36; exact layout illustrative.

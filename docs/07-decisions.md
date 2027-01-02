@@ -404,3 +404,5 @@ Q389 C with owner clarification: zombies may have subtle idle movement; ordinary
 Q390 D accepted: shared subtle zombie breathing with occasional character-specific idle movement; idle is not an attack, reaction or status event. Ground reticle, HP, name and status indicators stationary. Q391 next unused.
 
 Q391 D accepted: Combat Laboratory accessible through Safehouse Settings → Developer Tools and a standalone testing webpage, both sharing one implementation and real combat/presentation systems. No live raid progression mutation. Q392 next unused.
+
+Q392 D accepted: presets and advanced reusable fixtures, independent player/per-enemy debuff and status selection, deterministic seed/replay. Q393 D accepted: normal controls, automatic playback, single-step, pause/resume, restart and identical replay. See 36, FR-095/T77. Q394 next unused; documentation only.

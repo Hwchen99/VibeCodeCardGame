@@ -157,3 +157,5 @@ T76 Q389: ordinary collectible idle static, premium glow without idle transform,
 T76 Q390: breathing and occasional archetype gesture on living idle zombie only; verify interruption on actual actions/impacts, Frozen and defeat, no damage/status/audio/haptic events, stationary reticle and HUD, reduced motion/instant and background cleanup.
 
 T77 Q391: open lab via both Developer Tools and standalone URL; equivalent fixture and seed yield identical resolved state/event sequence; both use actual raid renderer and playback, no live save/discovery/reward mutation, safe return, offline/mobile packaging as applicable.
+
+T77 Q392–393: customize player and each enemy independently, validate applicable stacks/durations, reject unsupported/invalid states, save/reload custom fixtures; compare normal, automatic, paused/stepped and replay execution for identical actual events and final state with same seed/commands. Restart restores fixture. No duplicate effects, extra RNG or live progress mutation. Pending implementation.

@@ -25,3 +25,9 @@ Shared gentle breathing plus occasional archetype-specific idle gestures. Propos
 
 ## Q391 laboratory entry points
 Safehouse Settings → Developer Tools → Combat Laboratory, plus a standalone testing webpage for direct mobile and automated browser access. Both mount the same laboratory controller, fixture editor and real raid presentation, using identical engine commands, assets, audio and haptics. Isolate laboratory state, preferences where appropriate, progression, discovery and rewards from live raids. Exact URL/build packaging TBD; no duplicate engine or mock animation page.
+
+## Q392 D: scenario configuration
+Preset library and advanced fixture editor, reusable custom configurations, deterministic seeds and replay. Independently select supported elemental debuffs, reaction statuses and special statuses for player and each enemy instance, including applicable stacks and durations. Validate actual state rules; instantaneous reactions must arise from real commands, not injected events. Unsupported mechanics explicitly unavailable. No live progression writes.
+
+## Q393 D: execution controls
+Normal combat controls, automatic playback, single-step execution, pause, resume, restart and deterministic replay of identical fixture/seed/commands. Playback stepping must not change simulation results, consume extra RNG or duplicate effects. Exact step granularity and layout pending.

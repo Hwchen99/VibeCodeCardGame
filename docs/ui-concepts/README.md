@@ -243,3 +243,7 @@ Existing [enemy action storyboard](combat/enemies/enemy-actions.svg) remains the
 ## Q391 laboratory entry points
 ![Shared laboratory entry points](presentation/laboratory/entry-points-v037.svg)
 Developer Tools and standalone webpage share one real-engine laboratory controller and raid presentation. No live progression writes. Navigation concept only; full laboratory interface and gallery reconciliation remain open.
+
+## Q392–393 laboratory fixture and execution controls
+![Fixture editor and playback controls](presentation/laboratory/fixture-editor-v037.svg)
+Illustrative preset/custom fixture controls, independent actor status selection and actual-engine playback controls. Exact layout and step granularity TBD; not runtime evidence.
