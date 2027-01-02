@@ -156,3 +156,6 @@ FR-089/T71: restore actual severity shake, clean fast execution and per-instance
 FR-090/T72: actual reaction ingredient/result icon choreography, correct persistent counts, no fake events (FR-085).
 FR-091/T73: haptic diagnostic, significant impact/heartbeat cleanup, terminal defeat presentation and existing Casual/Classic rules (FR-086/087).
 FR-092/T74: raised-only attack selection, confirmed Pass transfers selected IDs into discard, adjustable until End Round, timeout/cancellation and no premature state mutation (FR-081/083). Exact confirmation interval proposed. See 34; no visual/device acceptance claimed.
+
+## v0.3.6 recording correction
+FR-093: Q377–380 high-base Physical cards and original element combo eligibility; effect-specific future conversion/upgrade definitions, Q381 pending. FR-092 revised two-step Pass. FR-084/085/089: recording-driven live combo cue, stronger wave arrival, counter final impact, execution split art and distinct reaction/critical/overkill; retain deterministic event order. T75 recording correction regression.
