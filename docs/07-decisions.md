@@ -396,3 +396,5 @@ Q382 C approved: bold, recognizable object/character outlines with selective col
 Q386 C accepted: all six reaction artworks use layered vector illustration with independently animated components, not frame-by-frame sprites or significance-dependent hybrid art. Preserve actual reaction event identity, distinct colours, status transformation, timing and performance. Q387 next unused.
 
 Q387 D accepted: outline thickness adapts to displayed artwork size. Small slots emphasize silhouette; larger inspection preserves fine details. Same underlying artwork, independent of upgrade/class colour. Q388 next unused.
+
+Q388 A with D exception accepted: ordinary collectible and character art uses pure outlined shapes with minimal fill; material-specific shading, highlights and depth reserved for Legendary collectibles or top-upgraded cards. Supersedes general D recommendation, preserves Q382 selective colour, Q383–385 outline cues, Q387 adaptive stroke and Q324 Ice snowfall. Legendary designation and top-upgrade milestone remain explicit content/progression rules, not inferred from colour or a finite level cap. Q389 next unused.
