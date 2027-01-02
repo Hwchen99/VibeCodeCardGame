@@ -159,3 +159,6 @@ FR-092/T74: raised-only attack selection, confirmed Pass transfers selected IDs 
 
 ## v0.3.6 recording correction
 FR-093: Q377–380 high-base Physical cards and original element combo eligibility; effect-specific future conversion/upgrade definitions, Q381 pending. FR-092 revised two-step Pass. FR-084/085/089: recording-driven live combo cue, stronger wave arrival, counter final impact, execution split art and distinct reaction/critical/overkill; retain deterministic event order. T75 recording correction regression.
+
+## Q382–385 art and laboratory design
+FR-094: recognizable outlined selective-colour collectible art, upgrade outline/glow, Q324 snowfall, elite/boss class distinction, shared inspection and ground target reticle. FR-095: isolated real-engine combat laboratory, player/enemy viewpoints and scenario configuration, actual command/events/playback, deterministic replay and no live progression mutation. Design accepted; exact palette, milestones and laboratory control details TBD. T76–77.
