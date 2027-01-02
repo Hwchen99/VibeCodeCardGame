@@ -221,3 +221,7 @@ Actual fatal impact, 0 HP and terminal dialog; Casual Retry only, instant bypass
 
 ## v036 recording correction
 Existing [attack rhythm](combat/attack-impact-v034.svg), [impact cluster](combat/impact-cluster-v034.svg), [damage typography](combat/damage-typography-v034.svg), [reaction identities](combat/statuses/reaction-identities-v034.svg), [layered statuses](presentation/feedback/clean-status-layers-v034.svg), [equipment choreography](combat/equipment/card-gear-choreography.svg) and [enemy defeat](combat/enemies/defeat-v034.svg) remain authoritative. New [selection and wave](combat/cards/selection-wave-v036.svg) supersedes extra Pass confirmation in pass-confirm-v035. New [impact rhythm](combat/impact-rhythm-v036.svg) clarifies final accent and clipped execution art. These are concepts, not runtime evidence.
+
+## Q386 reaction artwork
+![Layered vector reaction artwork](combat/statuses/reaction-art-v037.svg)
+Supersedes generic glyph art in reaction-identities-v034 as the artwork target. All six use independent vector components; no frame-by-frame requirement. Static concept, not final production assets or runtime proof.
