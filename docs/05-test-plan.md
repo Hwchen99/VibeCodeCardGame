@@ -142,3 +142,6 @@ T71: actual engine Katana qualifying survivor <=15%, above threshold, disabled a
 
 ## v0.3.6 recording correction
 v036 regression: Physical +50% equal rank, original card combo; two-step Pass preserved IDs and no premature save mutation; final counter callback once, exact final value and speed scaling; real slash observation retained. Add browser coverage for combo formation/break, wave growing keyframes, severed halves, critical/overkill and reaction synchronized outcomes; full visual/device acceptance still open.
+
+## Q382–385 art and laboratory design
+T76: art/reticle and shared inspection across card, weapon, gear, set, normal/elite/boss; upgrade outline/glow and preserved element cues, Ice top-upgrade snowfall, normal class baseline, stationary reticle during motion; discovery and reduced-motion checks. T77: real-engine lab fixture parity against actual commands and structured events, player/enemy burn, reactions, critical, overkill, execute, mitigation, defeat, health, replay, save/discovery isolation; unsupported mechanics explicitly unavailable; no mock event injection. Device visual acceptance separate.
