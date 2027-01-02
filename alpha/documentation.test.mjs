@@ -11,8 +11,8 @@ test('documentation: every gallery SVG is categorized and indexed, every gallery
  assert(files.length>=30,'approved gallery inventory cannot silently disappear');
  const index=readFileSync(join(gallery,'README.md'),'utf8');
  for(const p of files){assert.notEqual(dirname(p),gallery,'flat gallery asset '+p);assert(mdLinks(index).includes(relative(gallery,p).replaceAll('\\','/')),'unindexed '+p)}
- const docs=[...walk(join(root,'docs')),...walk(join(root,'skills')),join(root,'README.md'),join(root,'AGENTS.md'),join(root,'CONTRIBUTING.md'),join(root,'CHANGELOG.md'),join(root,'alpha/README.md')].filter(p=>p.endsWith('.md'));
- for(const file of docs){for(const link of mdLinks(readFileSync(file,'utf8'))){if(/^(?:[a-z]+:|#)/i.test(link))continue;if(!link.includes('ui-concepts')&&!link.endsWith('.svg')&&!link.includes('33-source-ownership'))continue;assert(existsSync(resolve(dirname(file),link.split('#')[0])),'broken reference '+relative(root,file)+' -> '+link)}}
+ const docs=walk(root).filter(p=>p.endsWith('.md')&&!relative(root,p).split(/[\\/]/).some(x=>['.git','node_modules','dist','target'].includes(x)));
+ for(const file of docs){for(const link of mdLinks(readFileSync(file,'utf8'))){if(/^(?:[a-z]+:|#)/i.test(link))continue;if(link.startsWith('//'))continue;assert(existsSync(resolve(dirname(file),link.split('#')[0])),'broken reference '+relative(root,file)+' -> '+link)}}
 });
 test('documentation: named combat source and ownership map resolve',()=>{
  const map=readFileSync(join(root,'docs/33-source-ownership.md'),'utf8');

@@ -34,7 +34,9 @@ jobs:
         with:
           node-version: '24'
       - run: node alpha/build.mjs
-      - run: node --test alpha/engine.test.mjs alpha/localization.test.mjs alpha/feedback.test.mjs alpha/documentation.test.mjs alpha/offline-bundle.test.mjs
+      - run: node --test alpha/engine.test.mjs alpha/localization.test.mjs alpha/feedback.test.mjs alpha/documentation.test.mjs alpha/offline-bundle.test.mjs alpha/laboratory.test.mjs
+      - run: node --check alpha/laboratory/session.js
+      - run: node --check alpha/presentation/art/art.js
       - run: node --check alpha/ui.js
       - run: node --check alpha/presentation/feedback/feedback.js
       - run: npm install --prefix alpha --no-save --package-lock=false playwright@1.56.1

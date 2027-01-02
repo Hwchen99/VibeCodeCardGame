@@ -80,5 +80,18 @@ try{
  await page.locator('#earned').waitFor();assert.equal(await page.locator('#earned').innerText(),'$'+s.reward);
  const before=await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1'));await page.locator('[data-reward-skip]').click();assert.equal(await page.locator('#earned').innerText(),'$'+s.reward);assert.equal(await page.evaluate(()=>localStorage.getItem('zombie-heist-alpha-v1')),before);assert.equal(load(before).money,s.money);
  await page.locator('[data-reward-continue]').click();await page.locator('#depart').waitFor();assert.deepEqual(errors,[]);
+ // T76–77: direct offline lab and actual raid renderer; live save/discovery unchanged.
+ const snapshot=await page.evaluate(()=>({save:localStorage.getItem('zombie-heist-alpha-v1'),discovery:localStorage.getItem('alpha-discovery-v03')}));
+ await page.goto(pathToFileURL(resolve('alpha/dist/laboratory.html')).href);
+ await page.locator('#lab-fixture').waitFor();
+ await page.locator('#lab-start').click();
+ await page.locator('#combat .hand .card').first().waitFor();
+ await page.locator('#lab-clean').click();
+ assert.equal(await page.locator('.enemy-art .zombie-art').count(),2);
+ assert.equal(await page.locator('.target-marker').count(),1);
+ await page.locator('.hand .card').first().click();await page.locator('#commit').click();
+ await page.locator('#combat[aria-busy="false"][data-phase="retain"]').waitFor({timeout:15000});
+ assert.deepEqual(await page.evaluate(()=>({save:localStorage.getItem('zombie-heist-alpha-v1'),discovery:localStorage.getItem('alpha-discovery-v03')})),snapshot);
+ assert.deepEqual(errors,[]);
  console.log('T26–29/T54–55/T63 portrait/landscape viewport, inspection, sorting, draw drawer, reload, victory reward and no duplicate payout smoke PASS');
 }finally{await browser.close()}
