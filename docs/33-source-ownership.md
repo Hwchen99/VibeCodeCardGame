@@ -22,3 +22,6 @@ Review affected specifications, gallery links, imports, tests, scripts and workf
 
 ## v0.3.5 owner playtest corrections
 See [correction register](34-playtest-corrections.md) for current requirements FR-089–092/T71–74, subsystem visual references and implementation/verification status. Existing mechanics and approved design remain authoritative.
+
+## Q382–385 art and laboratory design
+Planned ownership (not runtime paths): presentation collectible renderer and art registry; laboratory fixture/controller calls combat facade and shared playback. Owning design 36, requirements FR094–095/T76–77. Gallery presentation/collectibles and laboratory plus raid targeting. No new modules until implementation authorized.
