@@ -8,3 +8,5 @@ Configure isolated valid combat state for player/enemy HP, statuses, gear, card 
 
 ## Trace
 FR094–095/T76–77; specs 04,10,16,17,21,24,33. Gallery current art/lab concepts supersede old head reticle and generic glyph art, historical layouts retained as references. No runtime authorization or visual acceptance.
+
+Q386 C: independently animated layered vector artwork for all reactions. Distinct motifs and colours, actual event-driven activation, persistent status appearance separate; static concept in gallery. No runtime implementation authorized.
