@@ -145,3 +145,5 @@ v036 regression: Physical +50% equal rank, original card combo; two-step Pass pr
 
 ## Q382–385 art and laboratory design
 T76: art/reticle and shared inspection across card, weapon, gear, set, normal/elite/boss; upgrade outline/glow and preserved element cues, Ice top-upgrade snowfall, normal class baseline, stationary reticle during motion; discovery and reduced-motion checks. T77: real-engine lab fixture parity against actual commands and structured events, player/enemy burn, reactions, critical, overkill, execute, mitigation, defeat, health, replay, save/discovery isolation; unsupported mechanics explicitly unavailable; no mock event injection. Device visual acceptance separate.
+
+T76 extension Q386: six reaction identities use distinct layered vector artwork; independently animated components, real event activation, no fake damage, instant/reduced motion and quality cleanup; visual acceptance separate.
