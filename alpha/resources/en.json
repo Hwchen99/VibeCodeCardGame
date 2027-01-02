@@ -613,5 +613,10 @@
     "key": "Combat.DefeatBody",
     "text": "Your health reached zero.",
     "maxChars": 64
+  },
+  {
+    "key": "Action.ConfirmPass",
+    "text": "Confirm Pass",
+    "maxChars": 24
   }
 ]
